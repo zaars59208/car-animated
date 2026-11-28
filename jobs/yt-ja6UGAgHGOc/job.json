@@ -1,0 +1,716 @@
+{
+  "version": 1,
+  "title": "貨物自動車",
+  "tagline": "",
+  "vehicleType": "truck",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "貨物自動車",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Ice_cream_truck_beach.jpg/1920px-Ice_cream_truck_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/61/Ice_cream_truck_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/111-SC-9717_-_Mobile_searchlight%2C_Fortress_Monroe%2C_Va._36%22_light-mast_being_elevated_by_means_of_cable_attached_to_a_winch_run_by_the_one_engine_that_is_used_for_hauling_truck._-_NARA_-_55179765.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c8/111-SC-9717_-_Mobile_searchlight%2C_Fortress_Monroe%2C_Va._36%22_light-mast_being_elevated_by_means_of_cable_attached_to_a_winch_run_by_the_one_engine_that_is_used_for_hauling_truck._-_NARA_-_55179765.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Blue_elephant_truck_in_Don_Det.jpg/1920px-Blue_elephant_truck_in_Don_Det.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Blue_elephant_truck_in_Don_Det.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/A_British_Bedford_TM_4-4_4x4_truck_leaves_the_Danish_cargo_ship_Dana_Cimbria_during_Operation_Desert_Shield.JPEG/1920px-A_British_Bedford_TM_4-4_4x4_truck_leaves_the_Danish_cargo_ship_Dana_Cimbria_during_Operation_Desert_Shield.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/38/A_British_Bedford_TM_4-4_4x4_truck_leaves_the_Danish_cargo_ship_Dana_Cimbria_during_Operation_Desert_Shield.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bedford_MK_4x4_truck_leaves_the_Danish_cargo_ship_Dana_Cimbria_during_Operation_Desert_Shield.JPEG/1920px-Bedford_MK_4x4_truck_leaves_the_Danish_cargo_ship_Dana_Cimbria_during_Operation_Desert_Shield.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Bedford_MK_4x4_truck_leaves_the_Danish_cargo_ship_Dana_Cimbria_during_Operation_Desert_Shield.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bedford_MK_4x4_truck.JPEG/1920px-Bedford_MK_4x4_truck.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/40/Bedford_MK_4x4_truck.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/A_British_Scammell_Commander_6x4_tractor_truck_leaves_the_Danish_cargo_ship_Dana_Cimbria_during_Operation_Desert_Shield.JPEG/1920px-A_British_Scammell_Commander_6x4_tractor_truck_leaves_the_Danish_cargo_ship_Dana_Cimbria_during_Operation_Desert_Shield.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/65/A_British_Scammell_Commander_6x4_tractor_truck_leaves_the_Danish_cargo_ship_Dana_Cimbria_during_Operation_Desert_Shield.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/AATruckI-06641.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/38/AATruckI-06641.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ghost_Truck_on_the_Interstate.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ghost_Truck_on_the_Interstate.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Suzuki_CARRY_DA16T_Cockpit_at_Japan_Truck_Show_2018.jpg/1920px-Suzuki_CARRY_DA16T_Cockpit_at_Japan_Truck_Show_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Suzuki_CARRY_DA16T_Cockpit_at_Japan_Truck_Show_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Akitu-Go_A-2_FACM.jpg/1920px-Akitu-Go_A-2_FACM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Akitu-Go_A-2_FACM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/At_Parque_Buenos_Aires_2023_027.jpg/1920px-At_Parque_Buenos_Aires_2023_027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8d/At_Parque_Buenos_Aires_2023_027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/At_the_Cradle_of_Aviation_Museum_2023_172.jpg/1920px-At_the_Cradle_of_Aviation_Museum_2023_172.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0b/At_the_Cradle_of_Aviation_Museum_2023_172.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Oslavany%2C_parn%C3%AD_vlak_06.jpg/1920px-Oslavany%2C_parn%C3%AD_vlak_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/51/Oslavany%2C_parn%C3%AD_vlak_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Red_loose_wheel_nut_indicators_arranged_point-to-point_on_a_Scania_lorry_wheel.jpg/1920px-Red_loose_wheel_nut_indicators_arranged_point-to-point_on_a_Scania_lorry_wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Red_loose_wheel_nut_indicators_arranged_point-to-point_on_a_Scania_lorry_wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Mercedes-Benz_Zetros_Spezial_Pioniere.jpg/1920px-Mercedes-Benz_Zetros_Spezial_Pioniere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Mercedes-Benz_Zetros_Spezial_Pioniere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Les_camions_%2814114665888%29.jpg/1920px-Les_camions_%2814114665888%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/40/Les_camions_%2814114665888%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/18_meter_lang_mobiel_ziekenhuis_%28carrosserie_bouwer_ECK_uit_Lexmond%29%2C_Bestanddeelnr_932-8515.jpg/1920px-18_meter_lang_mobiel_ziekenhuis_%28carrosserie_bouwer_ECK_uit_Lexmond%29%2C_Bestanddeelnr_932-8515.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4b/18_meter_lang_mobiel_ziekenhuis_%28carrosserie_bouwer_ECK_uit_Lexmond%29%2C_Bestanddeelnr_932-8515.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/20111110-OC-AMW-0024_-_Flickr_-_USDAgov.jpg/1920px-20111110-OC-AMW-0024_-_Flickr_-_USDAgov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/51/20111110-OC-AMW-0024_-_Flickr_-_USDAgov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Any_ideas%3F%3F_%2818855250111%29.jpg/1920px-Any_ideas%3F%3F_%2818855250111%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Any_ideas%3F%3F_%2818855250111%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/A_British_Foden_6x6_recovery_vehicle_leaves_the_Danish_cargo_ship_Dana_Cimbria_during_Operation_Desert_Shield.JPEG/1920px-A_British_Foden_6x6_recovery_vehicle_leaves_the_Danish_cargo_ship_Dana_Cimbria_during_Operation_Desert_Shield.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6f/A_British_Foden_6x6_recovery_vehicle_leaves_the_Danish_cargo_ship_Dana_Cimbria_during_Operation_Desert_Shield.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Tatra_T_815-7_Kabine_STANAG_4569.jpg/1920px-Tatra_T_815-7_Kabine_STANAG_4569.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Tatra_T_815-7_Kabine_STANAG_4569.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/US_Navy_061209-N-7770P-055_Workers_from_the_United_Nations_High_Commissioner_for_Refugees%2C_UNHCR%2C_and_CARE_gather_bundles_of_shelters_and_mosquito_nets_that_have_been_dropped_from_a_U.S._Air_Force_C-130_cargo_plane_onto_a_field.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b6/US_Navy_061209-N-7770P-055_Workers_from_the_United_Nations_High_Commissioner_for_Refugees%2C_UNHCR%2C_and_CARE_gather_bundles_of_shelters_and_mosquito_nets_that_have_been_dropped_from_a_U.S._Air_Force_C-130_cargo_plane_onto_a_field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/UNHCR_in_Kenya.jpg/1920px-UNHCR_in_Kenya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/52/UNHCR_in_Kenya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Bungle_Bungles_%282051697535%29.jpg/1920px-Bungle_Bungles_%282051697535%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Bungle_Bungles_%282051697535%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ebro_E70.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ebro_E70.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Interstate_Batteries_Ford_E250_cargo_van.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/61/Interstate_Batteries_Ford_E250_cargo_van.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://live.staticflickr.com/8107/8552290490_cebe5d6dee_b.jpg",
+      "fallback": "https://live.staticflickr.com/8107/8552290490_cebe5d6dee_b.jpg"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://live.staticflickr.com/4143/4902483491_d7993888dc_b.jpg",
+      "fallback": "https://live.staticflickr.com/4143/4902483491_d7993888dc_b.jpg"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://live.staticflickr.com/5511/11467218163_2f0698d752_b.jpg",
+      "fallback": "https://live.staticflickr.com/5511/11467218163_2f0698d752_b.jpg"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/On_an_axle_and_a_prayer_%28364089576%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/50/On_an_axle_and_a_prayer_%28364089576%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://live.staticflickr.com/2426/4091625039_4352ef3f80_b.jpg",
+      "fallback": "https://live.staticflickr.com/2426/4091625039_4352ef3f80_b.jpg"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Steam_Whistle_Mack_truck_20110613-IMG_3584.JPG/1920px-Steam_Whistle_Mack_truck_20110613-IMG_3584.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Steam_Whistle_Mack_truck_20110613-IMG_3584.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/111-SC-9711_-_Enlisted_specialists_school%2C_chauffeurs_course%2C_Fortress_Monroe%2C_Va._Group_of_trucks_which_are_to_haul_mobile_field_artillery%2C_in_review._-_NARA_-_55179753.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/17/111-SC-9711_-_Enlisted_specialists_school%2C_chauffeurs_course%2C_Fortress_Monroe%2C_Va._Group_of_trucks_which_are_to_haul_mobile_field_artillery%2C_in_review._-_NARA_-_55179753.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/111-SC-9712_-_Enlisted_specialists_school%2C_chauffeurs_course%2C_Fortress_Monroe%2C_Va._Group_of_trucks_which_are_to_haul_field_artillery%2C_in_review._-_NARA_-_55179755.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2c/111-SC-9712_-_Enlisted_specialists_school%2C_chauffeurs_course%2C_Fortress_Monroe%2C_Va._Group_of_trucks_which_are_to_haul_field_artillery%2C_in_review._-_NARA_-_55179755.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Mobile_chicken_and_fish_kitchen_truck.jpg/1920px-Mobile_chicken_and_fish_kitchen_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/96/Mobile_chicken_and_fish_kitchen_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Naissaar_Military_Museum%2C_ZiL-157_truck.jpg/1920px-Naissaar_Military_Museum%2C_ZiL-157_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Naissaar_Military_Museum%2C_ZiL-157_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Nikyob_dancers_posing_for_a_snap_behind_truck_at_SK_Fest_2024.jpg/1920px-Nikyob_dancers_posing_for_a_snap_behind_truck_at_SK_Fest_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Nikyob_dancers_posing_for_a_snap_behind_truck_at_SK_Fest_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Suzuki_Carry_DA63T_pickup_truck.jpg/1920px-Suzuki_Carry_DA63T_pickup_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/07/Suzuki_Carry_DA63T_pickup_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Xe_b%C3%A1n_t%E1%BA%A3i_Suzuki_truck_500kg.jpg/1920px-Xe_b%C3%A1n_t%E1%BA%A3i_Suzuki_truck_500kg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Xe_b%C3%A1n_t%E1%BA%A3i_Suzuki_truck_500kg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Cement_truck.jpg/1920px-Cement_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Cement_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Truck_stuck_in_an_erosion.jpg/1920px-Truck_stuck_in_an_erosion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Truck_stuck_in_an_erosion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Federal_truck_VA1.jpg/1920px-Federal_truck_VA1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Federal_truck_VA1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Old_truck_with_a_loose_tarpaulin._Vibrant_colors_%2851170247859%29.jpg/1920px-Old_truck_with_a_loose_tarpaulin._Vibrant_colors_%2851170247859%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Old_truck_with_a_loose_tarpaulin._Vibrant_colors_%2851170247859%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Truck_in_Parque_nacional_natural_Purac%C3%A9.jpg/1920px-Truck_in_Parque_nacional_natural_Purac%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Truck_in_Parque_nacional_natural_Purac%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Chevrolet_truck_in_Parque_Nacional_del_Chicamocha.jpg/1920px-Chevrolet_truck_in_Parque_Nacional_del_Chicamocha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/59/Chevrolet_truck_in_Parque_Nacional_del_Chicamocha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Autonomous_truck_cab_on_display_%2844825419221%29.jpg/1920px-Autonomous_truck_cab_on_display_%2844825419221%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/66/Autonomous_truck_cab_on_display_%2844825419221%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Truck_in_Bhutan_03.jpg/1920px-Truck_in_Bhutan_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/70/Truck_in_Bhutan_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Truck_in_Rangpo%2C_Sikkim.jpg/1920px-Truck_in_Rangpo%2C_Sikkim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Truck_in_Rangpo%2C_Sikkim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Recology_Lodal_Garbage_Truck_14425_in_San_Francisco.jpg/1920px-Recology_Lodal_Garbage_Truck_14425_in_San_Francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Recology_Lodal_Garbage_Truck_14425_in_San_Francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/20171110_old_truck_Pak_Beng_0630_DxO.jpg/1920px-20171110_old_truck_Pak_Beng_0630_DxO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/39/20171110_old_truck_Pak_Beng_0630_DxO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kaohsiung_Taiwan_Cement-mixer-truck-01.jpg/1920px-Kaohsiung_Taiwan_Cement-mixer-truck-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/19/Kaohsiung_Taiwan_Cement-mixer-truck-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Truck_load_%2819552515521%29.jpg/1920px-Truck_load_%2819552515521%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Truck_load_%2819552515521%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Bullion_truck_Federal_State_Central_Bank_Germany_MAN_gl_Achleitner.jpg/1920px-Bullion_truck_Federal_State_Central_Bank_Germany_MAN_gl_Achleitner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/04/Bullion_truck_Federal_State_Central_Bank_Germany_MAN_gl_Achleitner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/District-Tawau_Sabah_Logging-Trucks-01.jpg/1920px-District-Tawau_Sabah_Logging-Trucks-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e4/District-Tawau_Sabah_Logging-Trucks-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Penang_Malaysia_Truck-in-Georgetown-01.jpg/1920px-Penang_Malaysia_Truck-in-Georgetown-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Penang_Malaysia_Truck-in-Georgetown-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Paginatan_Sabah_Abandoned-truck-01.jpg/1920px-Paginatan_Sabah_Abandoned-truck-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/be/Paginatan_Sabah_Abandoned-truck-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Pensiangan_Sabah_Logging-trucks-01.jpg/1920px-Pensiangan_Sabah_Logging-trucks-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Pensiangan_Sabah_Logging-trucks-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Wanima_advertising_truck.JPG/1920px-Wanima_advertising_truck.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Wanima_advertising_truck.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/A.E._Beitzell_%26_Co._autocar_truck_LCCN2016851724.jpg/1920px-A.E._Beitzell_%26_Co._autocar_truck_LCCN2016851724.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7e/A.E._Beitzell_%26_Co._autocar_truck_LCCN2016851724.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "スズキ6輪トラック解禁！業界を震撼させた新車!",
+  "hashtags": [
+    "#貨物自動車",
+    "#Truck",
+    "#SuzukiTruck",
+    "#Suzuki",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Daniel Schwen (Wikimedia Commons): CC BY-SA 4.0",
+    "Unknown authorUnknown author or not provided (Wikimedia Commons): Public domain ×3",
+    "Basile Morin (Wikimedia Commons): CC BY-SA 4.0",
+    "Gunnery Sgt. C. Archuleta (Wikimedia Commons): Public domain ×5",
+    "Daniel A. Eide (1893–1974) (Wikimedia Commons): CC BY-SA 3.0",
+    "DahliaDahlMPK (Wikimedia Commons): CC BY 4.0",
+    "Comyu (Wikimedia Commons): CC BY-SA 4.0",
+    "TTTNIS (Wikimedia Commons): CC0",
+    "Photograph by Mike Peel (www.mikepeel.net). (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Michal Gregor (Wikimedia Commons): CC BY-SA 4.0",
+    "Blood Red Sandman (Wikimedia Commons): CC BY 4.0",
+    "Marseille77 (Wikimedia Commons): CC BY-SA 4.0",
+    "jacme31 (Wikimedia Commons): CC BY-SA 2.0",
+    "Rob Croes / Anefo (Wikimedia Commons): CC0",
+    "U.S. Department of Agriculture (Wikimedia Commons): Public domain",
+    "Riley from Christchurch, New Zealand (Wikimedia Commons): CC BY 2.0",
+    "Reise Reise (Wikimedia Commons): CC BY-SA 4.0",
+    "U.S. Navy photo by Chief Mass Communication Specialist Rober (Wikimedia Commons): Public domain",
+    "Robert Palomares, U.S. Navy (Wikimedia Commons): Public domain",
+    "Phil Whitehouse from London, United Kingdom (Wikimedia Commons): CC BY 2.0",
+    "Schumi4ever (Wikimedia Commons): CC BY-SA 3.0",
+    "MobiusDaXter (Wikimedia Commons): CC BY-SA 3.0",
+    "vetaturfumare - thanks for 4 MILLION views!!! (Flickr): CC BY-SA 2.0",
+    "dave_7 (Flickr): CC BY 2.0",
+    "charles cars (Flickr): CC BY 2.0",
+    "Vince Alongi from Delta, B.C., Canada (Wikimedia Commons): CC BY 2.0",
+    "Hugo-90 (Flickr): CC BY 2.0",
+    "Matti Blume (Wikimedia Commons): CC BY-SA 4.0",
+    "Oleg Yunakov (Wikimedia Commons): CC BY-SA 4.0",
+    "Photographer: Mosbatho (Wikimedia Commons): CC BY 4.0",
+    "Kambai Akau (Wikimedia Commons): CC BY-SA 4.0",
+    "Ethan Llamas (Wikimedia Commons): CC BY-SA 4.0",
+    "Suzuki binh duong (Wikimedia Commons): CC BY-SA 4.0",
+    "Klandhood (Wikimedia Commons): CC BY-SA 4.0",
+    "Tunesh247 (Wikimedia Commons): CC BY-SA 4.0",
+    "Acroterion (Wikimedia Commons): CC BY-SA 4.0",
+    "Ivan Radic (Wikimedia Commons): CC BY 2.0",
+    "Bernard Gagnon (Wikimedia Commons): CC BY-SA 4.0 ×4",
+    "Oregon Department of Transportation (Wikimedia Commons): CC BY 2.0",
+    "Dllu (Wikimedia Commons): CC BY-SA 4.0",
+    "Jakub Hałun (Wikimedia Commons): CC BY-SA 4.0",
+    "CEphoto, Uwe Aranas (Wikimedia Commons): CC BY-SA 3.0 ×5",
+    "Barnabe Freixo (Wikimedia Commons): CC BY 2.0",
+    "ChristianSchd (Wikimedia Commons): CC BY-SA 4.0",
+    "Syced (Wikimedia Commons): CC0",
+    "National Photo Company Collection (Wikimedia Commons): Public domain",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-ja6UGAgHGOc/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "ja6UGAgHGOc",
+  "youtube": {
+    "queueId": "ja6UGAgHGOc",
+    "title": "スズキ6輪トラック解禁！業界を震撼させた新車!",
+    "tags": [
+      "貨物自動車",
+      "Truck",
+      "SuzukiTruck",
+      "Suzuki",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-11-30T09:00:00Z"
+  }
+}

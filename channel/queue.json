@@ -119,8 +119,14 @@
    "title": "史上初公開！スズキが6輪軽トレーラーをついに解禁、業界に激震が走った",
    "url": "https://www.youtube.com/watch?v=ja6UGAgHGOc",
    "durationSec": 646,
-   "status": "queued",
-   "publishAt": "2026-11-30T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-11-30T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-ja6UGAgHGOc",
+   "startedAt": "2026-11-28T20:28:25+00:00",
+   "car": "Suzuki Truck",
+   "myTitle": "スズキ6輪トラック解禁！業界を震撼させた新車!",
+   "note": ""
   },
   {
    "id": "KTq3M4Ah6CQ",
@@ -3197,5 +3203,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 349
  },
- "updated": "2026-11-28T20:15:50+00:00"
+ "updated": "2026-11-28T20:28:25+00:00"
 }
