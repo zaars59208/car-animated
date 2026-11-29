@@ -136,8 +136,9 @@
    "title": "ついに公開！新型ルーミー2026年モデル完全解説｜誰も知らなかった驚愕の真実が明らかに！",
    "url": "https://www.youtube.com/watch?v=KTq3M4Ah6CQ",
    "durationSec": 800,
-   "status": "queued",
-   "publishAt": "2026-12-01T09:00:00Z"
+   "status": "failed",
+   "publishAt": "2026-12-01T09:00:00Z",
+   "note": "SystemExit: only 0 free photos of Honda Rumy found"
   },
   {
    "id": "KvFAHHBJ9mU",
@@ -3205,5 +3206,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 349
  },
- "updated": "2026-11-29T20:39:36+00:00"
+ "updated": "2026-11-29T20:42:16+00:00"
 }
