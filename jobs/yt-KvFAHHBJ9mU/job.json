@@ -1,0 +1,683 @@
+{
+  "version": 1,
+  "title": "トヨタ ライズ",
+  "tagline": "",
+  "vehicleType": "suv",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "トヨタ ライズ",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "exterior"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Toyota_Raize_A250LA_1.0T_GR_Sport_White_Pearl_SE.jpg/1920px-Toyota_Raize_A250LA_1.0T_GR_Sport_White_Pearl_SE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/06/Toyota_Raize_A250LA_1.0T_GR_Sport_White_Pearl_SE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Toyota_Raize_A250LS_1.2_E_-_interior_view.jpg/1920px-Toyota_Raize_A250LS_1.2_E_-_interior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Toyota_Raize_A250LS_1.2_E_-_interior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Toyota_Raize_1.2E_2022_%2852203592554%29.jpg/1920px-Toyota_Raize_1.2E_2022_%2852203592554%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/29/Toyota_Raize_1.2E_2022_%2852203592554%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Toyota_Raize_G_%2719_%282%29.jpg/1920px-Toyota_Raize_G_%2719_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Toyota_Raize_G_%2719_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Toyota_Raize_G_%2719_%281%29.jpg/1920px-Toyota_Raize_G_%2719_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Toyota_Raize_G_%2719_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/The_interior_of_Toyota_RAIZE_Z_%285BA-A200A-GBSV%29.jpg/1920px-The_interior_of_Toyota_RAIZE_Z_%285BA-A200A-GBSV%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/50/The_interior_of_Toyota_RAIZE_Z_%285BA-A200A-GBSV%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/The_interior_of_Toyota_RAIZE_Z_2WD_%285BA-A200A-GBSV%29.jpg/1920px-The_interior_of_Toyota_RAIZE_Z_2WD_%285BA-A200A-GBSV%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/89/The_interior_of_Toyota_RAIZE_Z_2WD_%285BA-A200A-GBSV%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Toyota_RAIZE_X%22S%222WD_%285BA-A200A-GBLV%28S%29%29_interior.jpg/1920px-Toyota_RAIZE_X%22S%222WD_%285BA-A200A-GBLV%28S%29%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Toyota_RAIZE_X%22S%222WD_%285BA-A200A-GBLV%28S%29%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/The_alloy_wheel_of_Toyota_RAIZE_Z_%285BA-A200A-GBSV%29.jpg/1920px-The_alloy_wheel_of_Toyota_RAIZE_Z_%285BA-A200A-GBSV%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bb/The_alloy_wheel_of_Toyota_RAIZE_Z_%285BA-A200A-GBSV%29.jpg"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/The_tire_wheel_of_Toyota_RAIZE_Z_%285BA-A200A-GBSV%29.jpg/1920px-The_tire_wheel_of_Toyota_RAIZE_Z_%285BA-A200A-GBSV%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_tire_wheel_of_Toyota_RAIZE_Z_%285BA-A200A-GBSV%29.jpg"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/The_tire_wheel_of_Toyota_RAIZE_X%22S%222WD_%285BA-A200A-GBLV%28S%29%29.jpg/1920px-The_tire_wheel_of_Toyota_RAIZE_X%22S%222WD_%285BA-A200A-GBLV%28S%29%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5c/The_tire_wheel_of_Toyota_RAIZE_X%22S%222WD_%285BA-A200A-GBLV%28S%29%29.jpg"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/The_tire_wheel_of_Toyota_RAIZE_Z_2WD_%285BA-A200A-GBSV%29.jpg/1920px-The_tire_wheel_of_Toyota_RAIZE_Z_2WD_%285BA-A200A-GBSV%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/13/The_tire_wheel_of_Toyota_RAIZE_Z_2WD_%285BA-A200A-GBSV%29.jpg"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_Toyota_Safety_Sense_A250RA_interior_%2820211117%29.jpg/1920px-2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_Toyota_Safety_Sense_A250RA_interior_%2820211117%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/41/2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_Toyota_Safety_Sense_A250RA_interior_%2820211117%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_interior_%2820210521%29.jpg/1920px-2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_interior_%2820210521%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/95/2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_interior_%2820210521%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_1KR-VET_engine_%2820210521%29.jpg/1920px-2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_1KR-VET_engine_%2820210521%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/80/2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_1KR-VET_engine_%2820210521%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/2021_Toyota_Raize_1.0T_GR_Sport_%28Indonesia%29_interior.jpg/1920px-2021_Toyota_Raize_1.0T_GR_Sport_%28Indonesia%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/53/2021_Toyota_Raize_1.0T_GR_Sport_%28Indonesia%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_alloy_wheel_%2820210521%29.jpg/1920px-2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_alloy_wheel_%2820210521%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/11/2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_alloy_wheel_%2820210521%29.jpg"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_trunk_%2820210521%29.jpg/1920px-2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_trunk_%2820210521%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/eb/2021_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_trunk_%2820210521%29.jpg"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Daihatsu_Rocky_Premium_G_%2722_%282%29.jpg/1920px-Daihatsu_Rocky_Premium_G_%2722_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Daihatsu_Rocky_Premium_G_%2722_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2022_Daihatsu_Rocky_X_HEV_%28Japan%29_interior.jpg/1920px-2022_Daihatsu_Rocky_X_HEV_%28Japan%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9b/2022_Daihatsu_Rocky_X_HEV_%28Japan%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Daihatsu_Rocky_Premium_G_%2722_%281%29.jpg/1920px-Daihatsu_Rocky_Premium_G_%2722_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Daihatsu_Rocky_Premium_G_%2722_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Daihatsu_Rocky_L_%2719_%282%29.jpg/1920px-Daihatsu_Rocky_L_%2719_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Daihatsu_Rocky_L_%2719_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2021_Daihatsu_Rocky_1.2_X_ADS_Package_A251RS_WA-VE_engine_%2820211117%29.jpg/1920px-2021_Daihatsu_Rocky_1.2_X_ADS_Package_A251RS_WA-VE_engine_%2820211117%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/65/2021_Daihatsu_Rocky_1.2_X_ADS_Package_A251RS_WA-VE_engine_%2820211117%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2021_Daihatsu_Rocky_1.2_X_ADS_Package_A251RS_interior_%2820211117%29.jpg/1920px-2021_Daihatsu_Rocky_1.2_X_ADS_Package_A251RS_interior_%2820211117%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1a/2021_Daihatsu_Rocky_1.2_X_ADS_Package_A251RS_interior_%2820211117%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Toyota_Raize_A250LA_1.0_Turbo_White_Pearl_SE.jpg/1920px-Toyota_Raize_A250LA_1.0_Turbo_White_Pearl_SE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Toyota_Raize_A250LA_1.0_Turbo_White_Pearl_SE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Toyota_Raize_Z_rear.jpg/1920px-Toyota_Raize_Z_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/62/Toyota_Raize_Z_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Toyota_Raize_Z.jpg/1920px-Toyota_Raize_Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/18/Toyota_Raize_Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Toyota_Raize_1.0_Turbo_2023.jpg/1920px-Toyota_Raize_1.0_Turbo_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Toyota_Raize_1.0_Turbo_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/2024_Toyota_Raize_Z_in_Shining_White_Pearl%2C_front_left.jpg/1920px-2024_Toyota_Raize_Z_in_Shining_White_Pearl%2C_front_left.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b4/2024_Toyota_Raize_Z_in_Shining_White_Pearl%2C_front_left.jpg"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Toyota_Raize_1.2_i_2023.jpg/1920px-Toyota_Raize_1.2_i_2023.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Toyota_Raize_1.2_i_2023.jpg"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Toyota_raize_sede_open_doors.jpg/1920px-Toyota_raize_sede_open_doors.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/11/Toyota_raize_sede_open_doors.jpg"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Toyota_Raize_1.0_G_Turbo_2024_%2811%29.jpg/1920px-Toyota_Raize_1.0_G_Turbo_2024_%2811%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Toyota_Raize_1.0_G_Turbo_2024_%2811%29.jpg"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Toyota_Raize_1.0_G_Turbo_2024_%2810%29.jpg/1920px-Toyota_Raize_1.0_G_Turbo_2024_%2810%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/84/Toyota_Raize_1.0_G_Turbo_2024_%2810%29.jpg"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Toyota_Raize_1.0_G_Turbo_2023_%285%29.jpg/1920px-Toyota_Raize_1.0_G_Turbo_2023_%285%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Toyota_Raize_1.0_G_Turbo_2023_%285%29.jpg"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Toyota_Raize_1.2E_2023_%2852847098924%29.jpg/1920px-Toyota_Raize_1.2E_2023_%2852847098924%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/59/Toyota_Raize_1.2E_2023_%2852847098924%29.jpg"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Toyota_Raize_1.2E_2023_%2852570167715%29.jpg/1920px-Toyota_Raize_1.2E_2023_%2852570167715%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Toyota_Raize_1.2E_2023_%2852570167715%29.jpg"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Toyota_Raize_1.0_G_Turbo_2025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/1920px-Toyota_Raize_1.0_G_Turbo_2025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Toyota_Raize_1.0_G_Turbo_2025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/2023_Toyota_Raize_1.0T_GR_Sport%2C_Tunjungan_Plaza_6%2C_Central_Surabaya.jpg/1920px-2023_Toyota_Raize_1.0T_GR_Sport%2C_Tunjungan_Plaza_6%2C_Central_Surabaya.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/92/2023_Toyota_Raize_1.0T_GR_Sport%2C_Tunjungan_Plaza_6%2C_Central_Surabaya.jpg"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Toyota_Raize_1.2_G_2023_%281%29.jpg/1920px-Toyota_Raize_1.2_G_2023_%281%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/db/Toyota_Raize_1.2_G_2023_%281%29.jpg"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/2022_Toyota_Raize_1.0T_GR_Sport_Toyota_Safety_Sense%2C_IIMS_Hybrid%2C_Grand_City%2C_Central_Surabaya.jpg/1920px-2022_Toyota_Raize_1.0T_GR_Sport_Toyota_Safety_Sense%2C_IIMS_Hybrid%2C_Grand_City%2C_Central_Surabaya.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2022_Toyota_Raize_1.0T_GR_Sport_Toyota_Safety_Sense%2C_IIMS_Hybrid%2C_Grand_City%2C_Central_Surabaya.jpg"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Toyota_Raize_1.0_G_Turbo_2026_%282%29.jpg/1920px-Toyota_Raize_1.0_G_Turbo_2026_%282%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Toyota_Raize_1.0_G_Turbo_2026_%282%29.jpg"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Toyota_Raize_1.0_G_Turbo_2025.jpg/1920px-Toyota_Raize_1.0_G_Turbo_2025.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Toyota_Raize_1.0_G_Turbo_2025.jpg"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Toyota_Raize_1.2_G_2025.jpg/1920px-Toyota_Raize_1.2_G_2025.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Toyota_Raize_1.2_G_2025.jpg"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Toyota_Raize_1.2_G_2023.jpg/1920px-Toyota_Raize_1.2_G_2023.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Toyota_Raize_1.2_G_2023.jpg"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Toyota_Raize_1.0_G_Turbo_2022.jpg/1920px-Toyota_Raize_1.0_G_Turbo_2022.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/19/Toyota_Raize_1.0_G_Turbo_2022.jpg"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Toyota_Raize_1.0_G_Turbo_2024.jpg/1920px-Toyota_Raize_1.0_G_Turbo_2024.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/96/Toyota_Raize_1.0_G_Turbo_2024.jpg"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Toyota_Raize_1.2_E_2025_%283%29.jpg/1920px-Toyota_Raize_1.2_E_2025_%283%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/65/Toyota_Raize_1.2_E_2025_%283%29.jpg"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/2022_Toyota_Raize_1.0T_G_%28front%29%2C_West_Surabaya.jpg/1920px-2022_Toyota_Raize_1.0T_G_%28front%29%2C_West_Surabaya.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2e/2022_Toyota_Raize_1.0T_G_%28front%29%2C_West_Surabaya.jpg"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Toyota_Raize_1.2_G_2022_%284%29.jpg/1920px-Toyota_Raize_1.2_G_2022_%284%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Toyota_Raize_1.2_G_2022_%284%29.jpg"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Toyota_Raize_1.0_G_Turbo_2024_%2818%29.jpg/1920px-Toyota_Raize_1.0_G_Turbo_2024_%2818%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Toyota_Raize_1.0_G_Turbo_2024_%2818%29.jpg"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Toyota_Raize_1.0_G_Turbo_2024_%2812%29.jpg/1920px-Toyota_Raize_1.0_G_Turbo_2024_%2812%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/19/Toyota_Raize_1.0_G_Turbo_2024_%2812%29.jpg"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Toyota_Raize_1.0_G_Turbo_%287%29.jpg/1920px-Toyota_Raize_1.0_G_Turbo_%287%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Toyota_Raize_1.0_G_Turbo_%287%29.jpg"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/2023_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_%2820241013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/1920px-2023_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_%2820241013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ac/2023_Toyota_Raize_1.0_Turbo_S_GR_Sport_A250RA_%2820241013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Toyota_Raize_1.0_G_Turbo_2024_%2815%29.jpg/1920px-Toyota_Raize_1.0_G_Turbo_2024_%2815%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Toyota_Raize_1.0_G_Turbo_2024_%2815%29.jpg"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Toyota_Raize_rear_side.jpg/1920px-Toyota_Raize_rear_side.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Toyota_Raize_rear_side.jpg"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/2022_Toyota_Raize_1.0T_G_%28rear%29%2C_West_Surabaya.jpg/1920px-2022_Toyota_Raize_1.0T_G_%28rear%29%2C_West_Surabaya.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/75/2022_Toyota_Raize_1.0T_G_%28rear%29%2C_West_Surabaya.jpg"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Toyota_Raize_1.0_G_Turbo_2024_%285%29.jpg/1920px-Toyota_Raize_1.0_G_Turbo_2024_%285%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Toyota_Raize_1.0_G_Turbo_2024_%285%29.jpg"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Toyota_Raize_1.0_G_Turbo_%285%29.jpg/1920px-Toyota_Raize_1.0_G_Turbo_%285%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Toyota_Raize_1.0_G_Turbo_%285%29.jpg"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/2022_Toyota_Raize_1.0T_G_%28rear%29.jpg/1920px-2022_Toyota_Raize_1.0T_G_%28rear%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/61/2022_Toyota_Raize_1.0T_G_%28rear%29.jpg"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Toyota_Raize_1.0_Turbo_in_Yellow_SE%2C_front_right.jpg/1920px-2023_Toyota_Raize_1.0_Turbo_in_Yellow_SE%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2023_Toyota_Raize_1.0_Turbo_in_Yellow_SE%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "トヨタ・ライズ2026徹底解剖！",
+  "hashtags": [
+    "#トヨタライズ",
+    "#Raize",
+    "#ToyotaRaize",
+    "#Toyota",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Ethan Llamas (Wikimedia Commons): CC BY-SA 4.0 ×5",
+    "RL GNZLZ from Chile (Wikimedia Commons): CC BY-SA 2.0 ×3",
+    "Oq10pass (Wikimedia Commons): CC0 ×5",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC BY-SA 4.0 ×7",
+    "オーバードライブ83 (Wikimedia Commons): CC BY-SA 4.0 ×8",
+    "Andra Febrian (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "TTTNIS (Wikimedia Commons): CC0 ×2",
+    "Mr.choppers (Wikimedia Commons): CC BY-SA 4.0",
+    "RL GNZLZ (Wikimedia Commons): CC BY-SA 4.0",
+    "Myshelf reader (Wikimedia Commons): CC BY-SA 4.0",
+    "Captainmorlypogi1959 (Wikimedia Commons): CC BY-SA 4.0 ×19",
+    "Alex Neman (Wikimedia Commons): CC BY-SA 4.0 ×5",
+    "Ominae (Wikimedia Commons): CC BY-SA 4.0",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-KvFAHHBJ9mU/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "KvFAHHBJ9mU",
+  "youtube": {
+    "queueId": "KvFAHHBJ9mU",
+    "title": "トヨタ・ライズ2026徹底解剖！",
+    "tags": [
+      "トヨタライズ",
+      "Raize",
+      "ToyotaRaize",
+      "Toyota",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-02T09:00:00Z"
+  }
+}

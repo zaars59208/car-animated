@@ -146,8 +146,14 @@
    "title": "ついに解禁！新型トヨタ・ライズ2026 全て暴露します — デザイン、走り、価格まで完全レビュー！",
    "url": "https://www.youtube.com/watch?v=KvFAHHBJ9mU",
    "durationSec": 679,
-   "status": "queued",
-   "publishAt": "2026-12-02T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-02T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-KvFAHHBJ9mU",
+   "startedAt": "2026-12-01T02:39:45+00:00",
+   "car": "Toyota Raize",
+   "myTitle": "トヨタ・ライズ2026徹底解剖！",
+   "note": ""
   },
   {
    "id": "0111319lfes",
@@ -3206,5 +3212,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 349
  },
- "updated": "2026-12-01T02:28:18+00:00"
+ "updated": "2026-12-01T02:39:45+00:00"
 }
