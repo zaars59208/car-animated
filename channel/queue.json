@@ -146,14 +146,16 @@
    "title": "ついに解禁！新型トヨタ・ライズ2026 全て暴露します — デザイン、走り、価格まで完全レビュー！",
    "url": "https://www.youtube.com/watch?v=KvFAHHBJ9mU",
    "durationSec": 679,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-02T09:00:00Z",
    "refPublished": null,
    "job": "yt-KvFAHHBJ9mU",
    "startedAt": "2026-12-01T02:39:45+00:00",
    "car": "Toyota Raize",
    "myTitle": "トヨタ・ライズ2026徹底解剖！",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-KvFAHHBJ9mU",
+   "madeAt": "2026-12-01T03:06:48.256256+00:00"
   },
   {
    "id": "0111319lfes",
