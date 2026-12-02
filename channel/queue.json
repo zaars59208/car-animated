@@ -163,8 +163,14 @@
    "title": "ついに解禁！トヨタ アルファード2026 完全レビュー — 走る高級ホテルの全てを暴露します",
    "url": "https://www.youtube.com/watch?v=0111319lfes",
    "durationSec": 763,
-   "status": "queued",
-   "publishAt": "2026-12-03T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-03T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-0111319lfes",
+   "startedAt": "2026-12-02T03:07:07+00:00",
+   "car": "Toyota Alphard",
+   "myTitle": "2026 Toyota Alphard 新完全解禁！",
+   "note": ""
   },
   {
    "id": "6oWapvbHEvg",
@@ -3214,5 +3220,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 349
  },
- "updated": "2026-12-02T02:55:22+00:00"
+ "updated": "2026-12-02T03:07:07+00:00"
 }

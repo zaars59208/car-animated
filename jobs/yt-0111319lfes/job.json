@@ -1,0 +1,686 @@
+{
+  "version": 1,
+  "title": "トヨタ アルファード",
+  "tagline": "",
+  "vehicleType": "luxury",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "トヨタ アルファード",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/TOYOTA_ALPHARD_%28AH20%29_Canada.jpg/1920px-TOYOTA_ALPHARD_%28AH20%29_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0d/TOYOTA_ALPHARD_%28AH20%29_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Toyota_3BA-AGH40W_Alphard_Z_%2840%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%BC%E3%83%89_FORTE_SPECIAL%29_%28Ent_No.22502%29_%2824021012504%29.jpg/1920px-Toyota_3BA-AGH40W_Alphard_Z_%2840%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%BC%E3%83%89_FORTE_SPECIAL%29_%28Ent_No.22502%29_%2824021012504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/21/Toyota_3BA-AGH40W_Alphard_Z_%2840%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%BC%E3%83%89_FORTE_SPECIAL%29_%28Ent_No.22502%29_%2824021012504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Toyota_3BA-AGH40W_Alphard_Z_%28KFW_40_ALPHARD%29_%28Ent_No.22001%29_%2824021012524%29.jpg/1920px-Toyota_3BA-AGH40W_Alphard_Z_%28KFW_40_ALPHARD%29_%28Ent_No.22001%29_%2824021012524%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/30/Toyota_3BA-AGH40W_Alphard_Z_%28KFW_40_ALPHARD%29_%28Ent_No.22001%29_%2824021012524%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Toyota_5BA-TAHA40W_Vellfire_Z_Premier_%2840%E3%83%B4%E3%82%A7%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2_FORTE_SPECIAL%29_%28Ent_No.22503%29_-_Toyota_3BA-AGH40W_Alphard_Z_%2840%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%BC%E3%83%89_FORTE_SPECIAL%29_%28Ent_No.22502%29_%2824021012500%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Toyota_5BA-TAHA40W_Vellfire_Z_Premier_%2840%E3%83%B4%E3%82%A7%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2_FORTE_SPECIAL%29_%28Ent_No.22503%29_-_Toyota_3BA-AGH40W_Alphard_Z_%2840%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%BC%E3%83%89_FORTE_SPECIAL%29_%28Ent_No.22502%29_%2824021012500%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Toyota_DBA-AGH30W_Alphard_%28%E3%81%8A%E3%81%A3%E3%81%95%E3%82%93%E6%9C%80%E5%BE%8C%E3%81%AE%E6%82%AA%E3%81%82%E3%81%8C%E3%81%8D%29_%28Ent_No.20703%29_%2824021012370%29.jpg/1920px-Toyota_DBA-AGH30W_Alphard_%28%E3%81%8A%E3%81%A3%E3%81%95%E3%82%93%E6%9C%80%E5%BE%8C%E3%81%AE%E6%82%AA%E3%81%82%E3%81%8C%E3%81%8D%29_%28Ent_No.20703%29_%2824021012370%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/04/Toyota_DBA-AGH30W_Alphard_%28%E3%81%8A%E3%81%A3%E3%81%95%E3%82%93%E6%9C%80%E5%BE%8C%E3%81%AE%E6%82%AA%E3%81%82%E3%81%8C%E3%81%8D%29_%28Ent_No.20703%29_%2824021012370%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Toyota_Alphard%282023%29_interior_2.jpg/1920px-Toyota_Alphard%282023%29_interior_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Toyota_Alphard%282023%29_interior_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Parked_Alphard_white.jpg/1920px-Parked_Alphard_white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Parked_Alphard_white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Toyota_Alphard_Bahrain.jpg/1920px-Toyota_Alphard_Bahrain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Toyota_Alphard_Bahrain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/The_tire_wheel_of_Toyota_ALPHARD_Z_2WD_%283BA-AGH40W-PFXLK%29.jpg/1920px-The_tire_wheel_of_Toyota_ALPHARD_Z_2WD_%283BA-AGH40W-PFXLK%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/38/The_tire_wheel_of_Toyota_ALPHARD_Z_2WD_%283BA-AGH40W-PFXLK%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Toyota_ALPHARD_Z_2WD_%283BA-AGH40W-PFXLK%29_interior.jpg/1920px-Toyota_ALPHARD_Z_2WD_%283BA-AGH40W-PFXLK%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Toyota_ALPHARD_Z_2WD_%283BA-AGH40W-PFXLK%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Toyota_ALPHARD_HYBRID_Executive_Lounge_E-Four_%286AA-AAHH45W-PFXVB%29_interior.jpg/1920px-Toyota_ALPHARD_HYBRID_Executive_Lounge_E-Four_%286AA-AAHH45W-PFXVB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Toyota_ALPHARD_HYBRID_Executive_Lounge_E-Four_%286AA-AAHH45W-PFXVB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Toyota_ALPHARD_S%22A_Package%22_%28DBA-AGH30W-PFXSK%29_interior.jpg/1920px-Toyota_ALPHARD_S%22A_Package%22_%28DBA-AGH30W-PFXSK%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/83/Toyota_ALPHARD_S%22A_Package%22_%28DBA-AGH30W-PFXSK%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/The_tire_wheel_of_Toyota_ALPHARD_SA_%28DBA-GGH30W-PFTRK%29.jpg/1920px-The_tire_wheel_of_Toyota_ALPHARD_SA_%28DBA-GGH30W-PFTRK%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/80/The_tire_wheel_of_Toyota_ALPHARD_SA_%28DBA-GGH30W-PFTRK%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Toyota_ALPHARD_HYBRID_Executive_Lounge_%28AYH30W%29_interior.JPG/1920px-Toyota_ALPHARD_HYBRID_Executive_Lounge_%28AYH30W%29_interior.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Toyota_ALPHARD_HYBRID_Executive_Lounge_%28AYH30W%29_interior.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Toyota_ALPHARD_SA_%28DBA-GGH30W-PFTRK%29_interior.jpg/1920px-Toyota_ALPHARD_SA_%28DBA-GGH30W-PFTRK%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Toyota_ALPHARD_SA_%28DBA-GGH30W-PFTRK%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2011-2015_Toyota_Alphard_Interior_1.png/1920px-2011-2015_Toyota_Alphard_Interior_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7c/2011-2015_Toyota_Alphard_Interior_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/2011-2015_Toyota_Alphard_Interior_2.jpg/1920px-2011-2015_Toyota_Alphard_Interior_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a7/2011-2015_Toyota_Alphard_Interior_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2005-2008_Toyota_Alphard_Interior_1.png/1920px-2005-2008_Toyota_Alphard_Interior_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f6/2005-2008_Toyota_Alphard_Interior_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/2005-2008_Toyota_Alphard_Interior_2.png/1920px-2005-2008_Toyota_Alphard_Interior_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/53/2005-2008_Toyota_Alphard_Interior_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Toyota_Alphard_2.5_Hybrid_%282021%29_%2853322606451%29.jpg/1920px-Toyota_Alphard_2.5_Hybrid_%282021%29_%2853322606451%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/59/Toyota_Alphard_2.5_Hybrid_%282021%29_%2853322606451%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Toyota_Alphard_2.5_Hybrid_%282021%29_%2853323065735%29.jpg/1920px-Toyota_Alphard_2.5_Hybrid_%282021%29_%2853323065735%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Toyota_Alphard_2.5_Hybrid_%282021%29_%2853323065735%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Toyota_Alphard_%282008%29_AH20.jpg/1920px-Toyota_Alphard_%282008%29_AH20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Toyota_Alphard_%282008%29_AH20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Toyota_Alphard_%282008%29_AH20_%2849038154897%29.jpg/1920px-Toyota_Alphard_%282008%29_AH20_%2849038154897%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Toyota_Alphard_%282008%29_AH20_%2849038154897%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2007_Toyota_Alphard_ASG_Front_Interior.jpg/1920px-2007_Toyota_Alphard_ASG_Front_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a5/2007_Toyota_Alphard_ASG_Front_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Osaka_Auto_Messe_2022_%28533%29_-_Lexus_LM_350_%28GGH31%29_with_ADVAN_Racing_Oni2_wheel.jpg/1920px-Osaka_Auto_Messe_2022_%28533%29_-_Lexus_LM_350_%28GGH31%29_with_ADVAN_Racing_Oni2_wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/04/Osaka_Auto_Messe_2022_%28533%29_-_Lexus_LM_350_%28GGH31%29_with_ADVAN_Racing_Oni2_wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Osaka_Auto_Messe_2022_%28534%29_-_Lexus_LM_350_%28GGH31%29_with_ADVAN_Racing_Oni2_wheel.jpg/1920px-Osaka_Auto_Messe_2022_%28534%29_-_Lexus_LM_350_%28GGH31%29_with_ADVAN_Racing_Oni2_wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/73/Osaka_Auto_Messe_2022_%28534%29_-_Lexus_LM_350_%28GGH31%29_with_ADVAN_Racing_Oni2_wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Nissan_Note_e-POWER_SMART_ROOM_MIRROR.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/63/Nissan_Note_e-POWER_SMART_ROOM_MIRROR.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/TOYOTA_ALPHARD_%28AH20%29_Canada_%282%29.jpg/1920px-TOYOTA_ALPHARD_%28AH20%29_Canada_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0e/TOYOTA_ALPHARD_%28AH20%29_Canada_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/TOYOTA_ALPHARD_%28AH20%29_China_%2857%29.jpg/1920px-TOYOTA_ALPHARD_%28AH20%29_China_%2857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/87/TOYOTA_ALPHARD_%28AH20%29_China_%2857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/TOYOTA_ALPHARD_%28AH20%29_China_%2855%29.jpg/1920px-TOYOTA_ALPHARD_%28AH20%29_China_%2855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/34/TOYOTA_ALPHARD_%28AH20%29_China_%2855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/TOYOTA_ALPHARD_%28AH20%29_China_%2856%29.jpg/1920px-TOYOTA_ALPHARD_%28AH20%29_China_%2856%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/71/TOYOTA_ALPHARD_%28AH20%29_China_%2856%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/TOYOTA_ALPHARD_%28AH10%29_Canada.jpg/1920px-TOYOTA_ALPHARD_%28AH10%29_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8f/TOYOTA_ALPHARD_%28AH10%29_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Toyota_Alphard_%28AH20%29_spotted_in_Lansdowne_Mall%2C_Richmond%2C_British_Columbia%2C_Canada.jpg/1920px-Toyota_Alphard_%28AH20%29_spotted_in_Lansdowne_Mall%2C_Richmond%2C_British_Columbia%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/54/Toyota_Alphard_%28AH20%29_spotted_in_Lansdowne_Mall%2C_Richmond%2C_British_Columbia%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/TOYOTA_ALPHARD_%28AH20%29_China_%2854%29.jpg/1920px-TOYOTA_ALPHARD_%28AH20%29_China_%2854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/99/TOYOTA_ALPHARD_%28AH20%29_China_%2854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/TOYOTA_ALPHARD_%28AH20%29_China_%2852%29.jpg/1920px-TOYOTA_ALPHARD_%28AH20%29_China_%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3b/TOYOTA_ALPHARD_%28AH20%29_China_%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/TOYOTA_ALPHARD_%28AH20%29_China_%2853%29.jpg/1920px-TOYOTA_ALPHARD_%28AH20%29_China_%2853%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e7/TOYOTA_ALPHARD_%28AH20%29_China_%2853%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/TOYOTA_ALPHARD_%28AH30%29_China_%2854%29.jpg/1920px-TOYOTA_ALPHARD_%28AH30%29_China_%2854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b4/TOYOTA_ALPHARD_%28AH30%29_China_%2854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/TOYOTA_ALPHARD_%28AH30%29_China_%2855%29.jpg/1920px-TOYOTA_ALPHARD_%28AH30%29_China_%2855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f8/TOYOTA_ALPHARD_%28AH30%29_China_%2855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2023_Toyota_Alphard_Hybrid_Z.jpg/1920px-2023_Toyota_Alphard_Hybrid_Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a9/2023_Toyota_Alphard_Hybrid_Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/TOYOTA_ALPHARD_%28AH20%29_HONG_KONG_%2847%29.jpg/1920px-TOYOTA_ALPHARD_%28AH20%29_HONG_KONG_%2847%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ac/TOYOTA_ALPHARD_%28AH20%29_HONG_KONG_%2847%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/TOYOTA_ALPHARD_%28AH40%29_HONG_KONG_%2816%29.jpg/1920px-TOYOTA_ALPHARD_%28AH40%29_HONG_KONG_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e9/TOYOTA_ALPHARD_%28AH40%29_HONG_KONG_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/TOYOTA_ALPHARD_%28AH40%29_HONG_KONG_%2817%29.jpg/1920px-TOYOTA_ALPHARD_%28AH40%29_HONG_KONG_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6d/TOYOTA_ALPHARD_%28AH40%29_HONG_KONG_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/TOYOTA_CROWN_VELLFIRE_%28AH30%29%2C_TOYOTA_ALPHARD_HYBRID_%28AH30%29%2C_TOYOTA_ALPHARD_HYBRID_%28AH40%29_China.jpg/1920px-TOYOTA_CROWN_VELLFIRE_%28AH30%29%2C_TOYOTA_ALPHARD_HYBRID_%28AH30%29%2C_TOYOTA_ALPHARD_HYBRID_%28AH40%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ae/TOYOTA_CROWN_VELLFIRE_%28AH30%29%2C_TOYOTA_ALPHARD_HYBRID_%28AH30%29%2C_TOYOTA_ALPHARD_HYBRID_%28AH40%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Moscow%2C_Toyota_Alphard_G%2C_Yauzskie_Vorota%2C_May_2026_01.jpg/1920px-Moscow%2C_Toyota_Alphard_G%2C_Yauzskie_Vorota%2C_May_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Moscow%2C_Toyota_Alphard_G%2C_Yauzskie_Vorota%2C_May_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Moscow%2C_Toyota_Alphard_G%2C_Yauzskie_Vorota%2C_May_2026_02.jpg/1920px-Moscow%2C_Toyota_Alphard_G%2C_Yauzskie_Vorota%2C_May_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/19/Moscow%2C_Toyota_Alphard_G%2C_Yauzskie_Vorota%2C_May_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Toyota_Alphard_GGH20_3.5L_V6_White_Pearl_01.jpg/1920px-Toyota_Alphard_GGH20_3.5L_V6_White_Pearl_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Toyota_Alphard_GGH20_3.5L_V6_White_Pearl_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Toyota_Alphard_GGH20_3.5L_V6_White_Pearl_02.jpg/1920px-Toyota_Alphard_GGH20_3.5L_V6_White_Pearl_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/23/Toyota_Alphard_GGH20_3.5L_V6_White_Pearl_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/TOYOTA_ALPHARD_%28AH30%29_China_%2852%29.jpg/1920px-TOYOTA_ALPHARD_%28AH30%29_China_%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a8/TOYOTA_ALPHARD_%28AH30%29_China_%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/TOYOTA_ALPHARD_%28AH20%29_China_%2851%29.jpg/1920px-TOYOTA_ALPHARD_%28AH20%29_China_%2851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/42/TOYOTA_ALPHARD_%28AH20%29_China_%2851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/TOYOTA_ALPHARD_%28AH30%29_HONG_KONG_%2870%29.jpg/1920px-TOYOTA_ALPHARD_%28AH30%29_HONG_KONG_%2870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f9/TOYOTA_ALPHARD_%28AH30%29_HONG_KONG_%2870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/TOYOTA_ALPHARD_AH10_HONGKONG%289%29.jpg/1920px-TOYOTA_ALPHARD_AH10_HONGKONG%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/93/TOYOTA_ALPHARD_AH10_HONGKONG%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/TOYOTA_ALPHARD_%28AH30%29_China_%2849%29.jpg/1920px-TOYOTA_ALPHARD_%28AH30%29_China_%2849%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/75/TOYOTA_ALPHARD_%28AH30%29_China_%2849%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/TOYOTA_ALPHARD_%28AH30%29_China_%2850%29.jpg/1920px-TOYOTA_ALPHARD_%28AH30%29_China_%2850%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/84/TOYOTA_ALPHARD_%28AH30%29_China_%2850%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Moscow%2C_Toyota_Alphard_%28AH10%29_white%2C_Apr_2026_02.jpg/1920px-Moscow%2C_Toyota_Alphard_%28AH10%29_white%2C_Apr_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Moscow%2C_Toyota_Alphard_%28AH10%29_white%2C_Apr_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/TOYOTA_ALPHARD_%28AH20%29_HONG_KONG_%2846%29.jpg/1920px-TOYOTA_ALPHARD_%28AH20%29_HONG_KONG_%2846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e7/TOYOTA_ALPHARD_%28AH20%29_HONG_KONG_%2846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/TOYOTA_ALPHARD_%28AH30%29_China_%2847%29.jpg/1920px-TOYOTA_ALPHARD_%28AH30%29_China_%2847%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/58/TOYOTA_ALPHARD_%28AH30%29_China_%2847%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/TOYOTA_ALPHARD_%28AH30%29_China_%2848%29.jpg/1920px-TOYOTA_ALPHARD_%28AH30%29_China_%2848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/35/TOYOTA_ALPHARD_%28AH30%29_China_%2848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2025_Toyota_Alphard_Silver_Bird_taxi_rear_view.jpg/1920px-2025_Toyota_Alphard_Silver_Bird_taxi_rear_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4b/2025_Toyota_Alphard_Silver_Bird_taxi_rear_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/TOYOTA_ALPHARD_%28AH40%29_HONG_KONG_%2814%29.jpg/1920px-TOYOTA_ALPHARD_%28AH40%29_HONG_KONG_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/aa/TOYOTA_ALPHARD_%28AH40%29_HONG_KONG_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/TOYOTA_ALPHARD_%28AH40%29_HONG_KONG_%2815%29.jpg/1920px-TOYOTA_ALPHARD_%28AH40%29_HONG_KONG_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fc/TOYOTA_ALPHARD_%28AH40%29_HONG_KONG_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "2026 Toyota Alphard 新完全解禁！",
+  "hashtags": [
+    "#トヨタアルファード",
+    "#Alphard",
+    "#ToyotaAlphard",
+    "#Toyota",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Teriyaki Boyz-Tokyo Drift (Fast & Furious) (Wikimedia Commons): CC0 ×3, CC BY 4.0",
+    "先従隗始 (Wikimedia Commons): CC0 ×4",
+    "芯正 (Wikimedia Commons): CC BY-SA 4.0",
+    "Ominae (Wikimedia Commons): CC BY-SA 4.0",
+    "Mohammed Hamad (Wikimedia Commons): CC BY-SA 4.0",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC BY-SA 4.0 ×8, CC0",
+    "Kalmarle (Wikimedia Commons): CC BY-SA 4.0 ×4",
+    "Charles from Port Chester, New York (Wikimedia Commons): CC BY 2.0 ×2",
+    "Andrew Bone from Weymouth, England (Wikimedia Commons): CC BY 2.0 ×2",
+    "Darryl Oentoro (Wikimedia Commons): CC BY-SA 4.0",
+    "Project Kei (Wikimedia Commons): CC BY-SA 4.0",
+    "Dinkun Chen (Wikimedia Commons): CC BY-SA 4.0 ×23",
+    "TTTNIS (Wikimedia Commons): CC0",
+    "Retired electrician (Wikimedia Commons): CC0 ×3",
+    "Ethan Llamas (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "RasyaAbhirama13 (Wikimedia Commons): CC BY-SA 4.0",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-0111319lfes/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "0111319lfes",
+  "youtube": {
+    "queueId": "0111319lfes",
+    "title": "2026 Toyota Alphard 新完全解禁！",
+    "tags": [
+      "トヨタアルファード",
+      "Alphard",
+      "ToyotaAlphard",
+      "Toyota",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-03T09:00:00Z"
+  }
+}
