@@ -163,14 +163,16 @@
    "title": "ついに解禁！トヨタ アルファード2026 完全レビュー — 走る高級ホテルの全てを暴露します",
    "url": "https://www.youtube.com/watch?v=0111319lfes",
    "durationSec": 763,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-03T09:00:00Z",
    "refPublished": null,
    "job": "yt-0111319lfes",
    "startedAt": "2026-12-02T03:07:07+00:00",
    "car": "Toyota Alphard",
    "myTitle": "2026 Toyota Alphard 新完全解禁！",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-0111319lfes",
+   "madeAt": "2026-12-02T03:38:24.461569+00:00"
   },
   {
    "id": "6oWapvbHEvg",
