@@ -180,8 +180,9 @@
    "title": "ついに公開！2026年ダイハツ e-アトレイ — 誰も知らなかった衝撃の全貌をついに暴露",
    "url": "https://www.youtube.com/watch?v=6oWapvbHEvg",
    "durationSec": 684,
-   "status": "queued",
-   "publishAt": "2026-12-04T09:00:00Z"
+   "status": "failed",
+   "publishAt": "2026-12-04T09:00:00Z",
+   "note": "SystemExit: only 0 free photos of Daihatsu e-Atreya found"
   },
   {
    "id": "bvgFJbHB_RU",
@@ -3222,5 +3223,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 349
  },
- "updated": "2026-12-03T07:43:14+00:00"
+ "updated": "2026-12-03T07:46:07+00:00"
 }
