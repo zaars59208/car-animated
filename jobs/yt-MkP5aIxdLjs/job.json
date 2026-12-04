@@ -1,0 +1,689 @@
+{
+  "version": 1,
+  "title": "ケンタッキー州",
+  "tagline": "",
+  "vehicleType": "sedan",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "ケンタッキー州",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Berea_Kentucky_City_Hall.jpg/1920px-Berea_Kentucky_City_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Berea_Kentucky_City_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Grayson%2C_Kentucky_%2814311584230%29.jpg/1920px-Grayson%2C_Kentucky_%2814311584230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Grayson%2C_Kentucky_%2814311584230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Grayson%2C_Kentucky_%2814311780887%29.jpg/1920px-Grayson%2C_Kentucky_%2814311780887%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Grayson%2C_Kentucky_%2814311780887%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Grayson%2C_Kentucky_%2814494848591%29.jpg/1920px-Grayson%2C_Kentucky_%2814494848591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Grayson%2C_Kentucky_%2814494848591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Grayson%2C_Kentucky_%2814496936464%29.jpg/1920px-Grayson%2C_Kentucky_%2814496936464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Grayson%2C_Kentucky_%2814496936464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Greenup%2C_Kentucky%3B_Ironton%2C_Ohio%3B_Flatwoods%2C_Kentucky_on_the_Ohio_River_at_Kentucky-West_Virginia-Ohio_Border_%2814311628888%29.jpg/1920px-Greenup%2C_Kentucky%3B_Ironton%2C_Ohio%3B_Flatwoods%2C_Kentucky_on_the_Ohio_River_at_Kentucky-West_Virginia-Ohio_Border_%2814311628888%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/74/Greenup%2C_Kentucky%3B_Ironton%2C_Ohio%3B_Flatwoods%2C_Kentucky_on_the_Ohio_River_at_Kentucky-West_Virginia-Ohio_Border_%2814311628888%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Interstate_64_Near_Owingsville%2C_Kentucky_%2814518356793%29.jpg/1920px-Interstate_64_Near_Owingsville%2C_Kentucky_%2814518356793%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/59/Interstate_64_Near_Owingsville%2C_Kentucky_%2814518356793%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kentucky_Route_9_North_of_Grayson%2C_Kentucky_%2814311584650%29.jpg/1920px-Kentucky_Route_9_North_of_Grayson%2C_Kentucky_%2814311584650%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Kentucky_Route_9_North_of_Grayson%2C_Kentucky_%2814311584650%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Landscape_Just_West_of_Mount_Sterling%2C_Kentucky_%2814518359853%29.jpg/1920px-Landscape_Just_West_of_Mount_Sterling%2C_Kentucky_%2814518359853%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Landscape_Just_West_of_Mount_Sterling%2C_Kentucky_%2814518359853%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Mount_Sterling%2C_Kentucky_%2814311593050%29.jpg/1920px-Mount_Sterling%2C_Kentucky_%2814311593050%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/12/Mount_Sterling%2C_Kentucky_%2814311593050%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mount_Sterling%2C_Kentucky_%2814497058832%29.jpg/1920px-Mount_Sterling%2C_Kentucky_%2814497058832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/16/Mount_Sterling%2C_Kentucky_%2814497058832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Mount_Sterling%2C_Kentucky_%2814497059482%29.jpg/1920px-Mount_Sterling%2C_Kentucky_%2814497059482%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/20/Mount_Sterling%2C_Kentucky_%2814497059482%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Versailles%2C_Kentucky_%2814311799427%29.jpg/1920px-Versailles%2C_Kentucky_%2814311799427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Versailles%2C_Kentucky_%2814311799427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Winchester%2C_Kentucky_%2814311597270%29.jpg/1920px-Winchester%2C_Kentucky_%2814311597270%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Winchester%2C_Kentucky_%2814311597270%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Winchester%2C_Kentucky_%2814311645158%29.jpg/1920px-Winchester%2C_Kentucky_%2814311645158%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Winchester%2C_Kentucky_%2814311645158%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Winchester%2C_Kentucky_%2814494864721%29.jpg/1920px-Winchester%2C_Kentucky_%2814494864721%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Winchester%2C_Kentucky_%2814494864721%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Winchester%2C_Kentucky_%2814497061812%29.jpg/1920px-Winchester%2C_Kentucky_%2814497061812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Winchester%2C_Kentucky_%2814497061812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Miners_in_soda_fountain._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2_Mines%2C_Wheelwright%2C_Floyd_County%2C_Kentucky._-_NARA_-_541505.jpg/1920px-Miners_in_soda_fountain._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2_Mines%2C_Wheelwright%2C_Floyd_County%2C_Kentucky._-_NARA_-_541505.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/27/Miners_in_soda_fountain._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2_Mines%2C_Wheelwright%2C_Floyd_County%2C_Kentucky._-_NARA_-_541505.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Kentucky_Oaks_-_A_Thousand_Mile_Walk_to_the_Gulf.jpg/1920px-Kentucky_Oaks_-_A_Thousand_Mile_Walk_to_the_Gulf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/53/Kentucky_Oaks_-_A_Thousand_Mile_Walk_to_the_Gulf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Harry_Fain%2C_coal_loader._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2_Mines%2C_Wheelwright%2C_Floyd_County%2C_Kentucky._-_NARA_-_541452.jpg/1920px-Harry_Fain%2C_coal_loader._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2_Mines%2C_Wheelwright%2C_Floyd_County%2C_Kentucky._-_NARA_-_541452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Harry_Fain%2C_coal_loader._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2_Mines%2C_Wheelwright%2C_Floyd_County%2C_Kentucky._-_NARA_-_541452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Harry_Fain%2C_coal_loader._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2_Mines%2C_Wheelwright%2C_Floyd_County%2C_Kentucky._-_NARA_-_541452_-_cropped_and_restored.jpg/1920px-Harry_Fain%2C_coal_loader._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2_Mines%2C_Wheelwright%2C_Floyd_County%2C_Kentucky._-_NARA_-_541452_-_cropped_and_restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/87/Harry_Fain%2C_coal_loader._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2_Mines%2C_Wheelwright%2C_Floyd_County%2C_Kentucky._-_NARA_-_541452_-_cropped_and_restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/After_the_movies%2C_snack_bar_at_bowling_alleys_is_crowded_with_younger_generation._Inland_Steel_Company%2C_Wheelwright..._-_NARA_-_541509.jpg/1920px-After_the_movies%2C_snack_bar_at_bowling_alleys_is_crowded_with_younger_generation._Inland_Steel_Company%2C_Wheelwright..._-_NARA_-_541509.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2b/After_the_movies%2C_snack_bar_at_bowling_alleys_is_crowded_with_younger_generation._Inland_Steel_Company%2C_Wheelwright..._-_NARA_-_541509.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Harry_Fain%2C_coal_loader%2C_tamping_the_powder_charge_preparatory_to_ignition._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2..._-_NARA_-_541477.jpg/1920px-Harry_Fain%2C_coal_loader%2C_tamping_the_powder_charge_preparatory_to_ignition._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2..._-_NARA_-_541477.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Harry_Fain%2C_coal_loader%2C_tamping_the_powder_charge_preparatory_to_ignition._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2..._-_NARA_-_541477.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Harry_Fain%2C_coal_loader_assembles_auger_which_he_will_use_in_drilling_at_the_face._Inland_Steel_Company%2C_Wheelwright..._-_NARA_-_541459.jpg/1920px-Harry_Fain%2C_coal_loader_assembles_auger_which_he_will_use_in_drilling_at_the_face._Inland_Steel_Company%2C_Wheelwright..._-_NARA_-_541459.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Harry_Fain%2C_coal_loader_assembles_auger_which_he_will_use_in_drilling_at_the_face._Inland_Steel_Company%2C_Wheelwright..._-_NARA_-_541459.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Harry_Fain%2C_coal_loader%2C_checks_out_in_the_afternoon_after_cleaning_up_after_work._Inland_Steel_Company%2C_Wheelwright..._-_NARA_-_541444.jpg/1920px-Harry_Fain%2C_coal_loader%2C_checks_out_in_the_afternoon_after_cleaning_up_after_work._Inland_Steel_Company%2C_Wheelwright..._-_NARA_-_541444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Harry_Fain%2C_coal_loader%2C_checks_out_in_the_afternoon_after_cleaning_up_after_work._Inland_Steel_Company%2C_Wheelwright..._-_NARA_-_541444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Groups_of_miners_waiting_for_the_mantrip._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2_Mines%2C_Wheelwright%2C_Floyd_County..._-_NARA_-_541449.jpg/1920px-Groups_of_miners_waiting_for_the_mantrip._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2_Mines%2C_Wheelwright%2C_Floyd_County..._-_NARA_-_541449.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/61/Groups_of_miners_waiting_for_the_mantrip._Inland_Steel_Company%2C_Wheelwright_%5E1_%26_2_Mines%2C_Wheelwright%2C_Floyd_County..._-_NARA_-_541449.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/USACE_Laurel_River_Dam_and_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a3/USACE_Laurel_River_Dam_and_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/USACE_Martins_Fork_Dam_and_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e0/USACE_Martins_Fork_Dam_and_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sheehan_House_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sheehan_House_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Kentucky_Welcome_Center_Shelbyville_-_October_2023_-_Sarah_Stierch_11.jpg/1920px-Kentucky_Welcome_Center_Shelbyville_-_October_2023_-_Sarah_Stierch_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/29/Kentucky_Welcome_Center_Shelbyville_-_October_2023_-_Sarah_Stierch_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/U.S._Post_Office%2C_9121_Main_Street%2C_Livingston%2C_Kentucky%2C_40445_-_panoramio.jpg/1920px-U.S._Post_Office%2C_9121_Main_Street%2C_Livingston%2C_Kentucky%2C_40445_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fd/U.S._Post_Office%2C_9121_Main_Street%2C_Livingston%2C_Kentucky%2C_40445_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Cordia_School%2C_Knott_County%2C_Kentucky.jpg/1920px-Cordia_School%2C_Knott_County%2C_Kentucky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Cordia_School%2C_Knott_County%2C_Kentucky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/View_of_Kentucky_from_the_Air_%28October_2023%29.jpg/1920px-View_of_Kentucky_from_the_Air_%28October_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/37/View_of_Kentucky_from_the_Air_%28October_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Covington%2C_Kentucky.jpg/1920px-Covington%2C_Kentucky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Covington%2C_Kentucky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Cannonsburg%2C_Kentucky_%2814494845801%29.jpg/1920px-Cannonsburg%2C_Kentucky_%2814494845801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Cannonsburg%2C_Kentucky_%2814494845801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Confluence_of_Ohio_and_Big_Sandy_River%2C_South_Point%2C_Ohio%3B_Kenova%2C_West_Virginia%3B_Ashland%2C_Kentucky_%2814497039902%29.jpg/1920px-Confluence_of_Ohio_and_Big_Sandy_River%2C_South_Point%2C_Ohio%3B_Kenova%2C_West_Virginia%3B_Ashland%2C_Kentucky_%2814497039902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Confluence_of_Ohio_and_Big_Sandy_River%2C_South_Point%2C_Ohio%3B_Kenova%2C_West_Virginia%3B_Ashland%2C_Kentucky_%2814497039902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Confluence_of_Ohio_and_Big_Sandy_River%2C_South_Point%2C_Ohio%3B_Kenova%2C_West_Virginia%3B_Ashland%2C_Kentucky_%2814518341833%29.jpg/1920px-Confluence_of_Ohio_and_Big_Sandy_River%2C_South_Point%2C_Ohio%3B_Kenova%2C_West_Virginia%3B_Ashland%2C_Kentucky_%2814518341833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/63/Confluence_of_Ohio_and_Big_Sandy_River%2C_South_Point%2C_Ohio%3B_Kenova%2C_West_Virginia%3B_Ashland%2C_Kentucky_%2814518341833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Flatwoods%2C_Kentucky%3B_Ashland%2C_Kentucky%3B_South_Point%2C_Ohio%2C_Ohio_River_at_Kentucky-West_Virginia-Ohio_Border_%2814498235455%29.jpg/1920px-Flatwoods%2C_Kentucky%3B_Ashland%2C_Kentucky%3B_South_Point%2C_Ohio%2C_Ohio_River_at_Kentucky-West_Virginia-Ohio_Border_%2814498235455%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/81/Flatwoods%2C_Kentucky%3B_Ashland%2C_Kentucky%3B_South_Point%2C_Ohio%2C_Ohio_River_at_Kentucky-West_Virginia-Ohio_Border_%2814498235455%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Interstate_64%2C_Counts_Crossroads%2C_Kentucky_%2814311631729%29.jpg/1920px-Interstate_64%2C_Counts_Crossroads%2C_Kentucky_%2814311631729%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Interstate_64%2C_Counts_Crossroads%2C_Kentucky_%2814311631729%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Interstate_64%2C_Olive_Hill%2C_Kentucky_%2814311635338%29.jpg/1920px-Interstate_64%2C_Olive_Hill%2C_Kentucky_%2814311635338%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Interstate_64%2C_Olive_Hill%2C_Kentucky_%2814311635338%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Interstate_64%2C_Olive_Hill%2C_Kentucky_%2814498243205%29.jpg/1920px-Interstate_64%2C_Olive_Hill%2C_Kentucky_%2814498243205%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Interstate_64%2C_Olive_Hill%2C_Kentucky_%2814498243205%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Interstate_64%2C_Polksville%2C_Kentucky_%2814498247575%29.jpg/1920px-Interstate_64%2C_Polksville%2C_Kentucky_%2814498247575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Interstate_64%2C_Polksville%2C_Kentucky_%2814498247575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Interstate_64%2C_Polksville_and_Salt_Lick%2C_Kentucky_%2814518356103%29.jpg/1920px-Interstate_64%2C_Polksville_and_Salt_Lick%2C_Kentucky_%2814518356103%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/92/Interstate_64%2C_Polksville_and_Salt_Lick%2C_Kentucky_%2814518356103%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Interstate_64%2C_Salt_Lick%2C_Kentucky_%2814311637908%29.jpg/1920px-Interstate_64%2C_Salt_Lick%2C_Kentucky_%2814311637908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Interstate_64%2C_Salt_Lick%2C_Kentucky_%2814311637908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Interstate_64_West_of_Ashland%2C_Kentucky_%2814518346703%29.jpg/1920px-Interstate_64_West_of_Ashland%2C_Kentucky_%2814518346703%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Interstate_64_West_of_Ashland%2C_Kentucky_%2814518346703%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Landscape_Southeast_of_Lexington%2C_Kentucky_%2814518363713%29.jpg/1920px-Landscape_Southeast_of_Lexington%2C_Kentucky_%2814518363713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/88/Landscape_Southeast_of_Lexington%2C_Kentucky_%2814518363713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Outskirts_of_Lexington%2C_Kentucky_%2814497063772%29.jpg/1920px-Outskirts_of_Lexington%2C_Kentucky_%2814497063772%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/88/Outskirts_of_Lexington%2C_Kentucky_%2814497063772%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Fredonia_Quarry_%28Caldwell_County%2C_Kentucky%2C_USA%29.jpg/1920px-Fredonia_Quarry_%28Caldwell_County%2C_Kentucky%2C_USA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Fredonia_Quarry_%28Caldwell_County%2C_Kentucky%2C_USA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/US_Post_Office_Crittenden_Kentucky.JPG/1920px-US_Post_Office_Crittenden_Kentucky.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c5/US_Post_Office_Crittenden_Kentucky.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Walton_Kentucky_City_Hall.JPG/1920px-Walton_Kentucky_City_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/33/Walton_Kentucky_City_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Crittenden_Kentucky_City_Hall.JPG/1920px-Crittenden_Kentucky_City_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Crittenden_Kentucky_City_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Louisville%2C_Kentucky_bridge_crossings.jpg/1920px-Louisville%2C_Kentucky_bridge_crossings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Louisville%2C_Kentucky_bridge_crossings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Morrison_College%2C_Transylvania_University%2C_West_Third_Street%2C_between_Upper_Street_%26_Broadway%2C_Lexington_%28Fayette_County%2C_Kentucky%29.jpg/1920px-Morrison_College%2C_Transylvania_University%2C_West_Third_Street%2C_between_Upper_Street_%26_Broadway%2C_Lexington_%28Fayette_County%2C_Kentucky%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/90/Morrison_College%2C_Transylvania_University%2C_West_Third_Street%2C_between_Upper_Street_%26_Broadway%2C_Lexington_%28Fayette_County%2C_Kentucky%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Hazard-kentucky-coal-train1.jpg/1920px-Hazard-kentucky-coal-train1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/94/Hazard-kentucky-coal-train1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Scene_in_Smithland%2C_Kentucky%2C_man%2C_woman%2C_and_child.jpg/1920px-Scene_in_Smithland%2C_Kentucky%2C_man%2C_woman%2C_and_child.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Scene_in_Smithland%2C_Kentucky%2C_man%2C_woman%2C_and_child.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kentucky_State_Fair_Grounds-Pike_looking_east_from_horse_show_building_LCCN95509507.jpg/1920px-Kentucky_State_Fair_Grounds-Pike_looking_east_from_horse_show_building_LCCN95509507.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Kentucky_State_Fair_Grounds-Pike_looking_east_from_horse_show_building_LCCN95509507.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Pikeville%2C_Kentucky_aerial.jpg/1920px-Pikeville%2C_Kentucky_aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/82/Pikeville%2C_Kentucky_aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Louisville_Slugger_Field%2C_Kentucky.jpg/1920px-Louisville_Slugger_Field%2C_Kentucky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Louisville_Slugger_Field%2C_Kentucky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hon._J.J._Crittenden%2C_Kentucky_-_NARA_-_526653.jpg/1920px-Hon._J.J._Crittenden%2C_Kentucky_-_NARA_-_526653.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/86/Hon._J.J._Crittenden%2C_Kentucky_-_NARA_-_526653.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Nearest_town_to_P_V_%26_K_Coal_Company%2C_Clover_Gap_Mine._Evarts%2C_Harlan_County%2C_Kentucky._-_NARA_-_541389.jpg/1920px-Nearest_town_to_P_V_%26_K_Coal_Company%2C_Clover_Gap_Mine._Evarts%2C_Harlan_County%2C_Kentucky._-_NARA_-_541389.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/30/Nearest_town_to_P_V_%26_K_Coal_Company%2C_Clover_Gap_Mine._Evarts%2C_Harlan_County%2C_Kentucky._-_NARA_-_541389.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "2026年 新型トヨタクラウン解説！ハイブリッドの王者登場！",
+  "hashtags": [
+    "#ケンタッキー州",
+    "#Kentucky",
+    "#ToyotaKentucky",
+    "#Toyota",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Dwight Burdette (Wikimedia Commons): CC BY 3.0 ×5",
+    "Ken Lund from Reno, Nevada, USA (Wikimedia Commons): CC BY-SA 2.0 ×29",
+    "Russell Lee (Wikimedia Commons): Public domain ×9",
+    "John Muir (Wikimedia Commons): Public domain",
+    "George Green, U.S. Army Corps of Engineers (Wikimedia Commons): Public domain ×2",
+    "Kygregjustice (Wikimedia Commons): CC BY-SA 4.0",
+    "Missvain (Wikimedia Commons): CC BY 4.0",
+    "Kentuckian (Wikimedia Commons): CC0",
+    "DiscoA340 (Wikimedia Commons): CC BY-SA 4.0",
+    "EEJCC (Wikimedia Commons): CC BY-SA 4.0",
+    "James St. John (Wikimedia Commons): CC BY 2.0",
+    "Ktr101 (Wikimedia Commons): CC BY-SA 4.0",
+    "William G. Johnson (Wikimedia Commons): Public domain",
+    "Marion Post Wolcott (Wikimedia Commons): Public domain",
+    "Ben Shahn (Wikimedia Commons): Public domain",
+    "Miscellaneous Items in High Demand, PPOC, Library of Congres (Wikimedia Commons): Public domain",
+    "Doc Searls (Wikimedia Commons): CC BY 2.0",
+    "Ron Reiring (Wikimedia Commons): CC BY 2.0",
+    "Mathew Benjamin Brady (Wikimedia Commons): Public domain",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-MkP5aIxdLjs/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "MkP5aIxdLjs",
+  "youtube": {
+    "queueId": "MkP5aIxdLjs",
+    "title": "2026年 新型トヨタクラウン解説！ハイブリッドの王者登場！",
+    "tags": [
+      "ケンタッキー州",
+      "Kentucky",
+      "ToyotaKentucky",
+      "Toyota",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-06T09:00:00Z"
+  }
+}

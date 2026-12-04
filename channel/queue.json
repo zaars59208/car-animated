@@ -207,8 +207,14 @@
    "title": "【衝撃】2026 Toyota Crown ついに全貌解明！340馬力ハイブリッドの王者が降臨👑DM AutoReviews",
    "url": "https://www.youtube.com/watch?v=MkP5aIxdLjs",
    "durationSec": 830,
-   "status": "queued",
-   "publishAt": "2026-12-06T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-06T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-MkP5aIxdLjs",
+   "startedAt": "2026-12-04T21:10:24+00:00",
+   "car": "Toyota Kentucky",
+   "myTitle": "2026年 新型トヨタクラウン解説！ハイブリッドの王者登場！",
+   "note": ""
   },
   {
    "id": "r6EyloNKTp0",
@@ -3231,5 +3237,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 349
  },
- "updated": "2026-12-04T20:57:40+00:00"
+ "updated": "2026-12-04T21:10:24+00:00"
 }
