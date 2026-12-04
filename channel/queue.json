@@ -190,8 +190,14 @@
    "title": "ついに公開！2026年型マツダCX-5 — 日本が誇る最高傑作、その全貌を完全解説",
    "url": "https://www.youtube.com/watch?v=bvgFJbHB_RU",
    "durationSec": 1059,
-   "status": "queued",
-   "publishAt": "2026-12-05T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-05T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-bvgFJbHB_RU",
+   "startedAt": "2026-12-04T08:12:13+00:00",
+   "car": "Mazda Mazda",
+   "myTitle": "2026年マツダCX-5解説！全貌公開!",
+   "note": ""
   },
   {
    "id": "MkP5aIxdLjs",
@@ -3223,5 +3229,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 349
  },
- "updated": "2026-12-04T08:00:17+00:00"
+ "updated": "2026-12-04T08:12:13+00:00"
 }
