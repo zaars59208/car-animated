@@ -190,14 +190,16 @@
    "title": "ついに公開！2026年型マツダCX-5 — 日本が誇る最高傑作、その全貌を完全解説",
    "url": "https://www.youtube.com/watch?v=bvgFJbHB_RU",
    "durationSec": 1059,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-05T09:00:00Z",
    "refPublished": null,
    "job": "yt-bvgFJbHB_RU",
    "startedAt": "2026-12-04T08:12:13+00:00",
    "car": "Mazda Mazda",
    "myTitle": "2026年マツダCX-5解説！全貌公開!",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-bvgFJbHB_RU",
+   "madeAt": "2026-12-04T08:41:26.992441+00:00"
   },
   {
    "id": "MkP5aIxdLjs",
