@@ -1,0 +1,689 @@
+{
+  "version": 1,
+  "title": "スズキ ワゴンR",
+  "tagline": "",
+  "vehicleType": "suv",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "スズキ ワゴンR",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Suzuki_Wagon_R%2B_en_Visby.jpg/1920px-Suzuki_Wagon_R%2B_en_Visby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Suzuki_Wagon_R%2B_en_Visby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/3rd_generation_Suzuki_Wagon_R_interior.jpg/1920px-3rd_generation_Suzuki_Wagon_R_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1c/3rd_generation_Suzuki_Wagon_R_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2nd_generation_Suzuki_Wagon_R_interior.jpg/1920px-2nd_generation_Suzuki_Wagon_R_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2a/2nd_generation_Suzuki_Wagon_R_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/The_tire_wheel_of_Suzuki_WAGON_R_Custom_Z_HYBRID_ZT_%284AA-MH55S%29.jpg/1920px-The_tire_wheel_of_Suzuki_WAGON_R_Custom_Z_HYBRID_ZT_%284AA-MH55S%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a6/The_tire_wheel_of_Suzuki_WAGON_R_Custom_Z_HYBRID_ZT_%284AA-MH55S%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Suzuki_WAGON_R_SMILE_HYBRID_X_2WD_%285AA-MX91S-SBXB%29_interior.jpg/1920px-Suzuki_WAGON_R_SMILE_HYBRID_X_2WD_%285AA-MX91S-SBXB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/80/Suzuki_WAGON_R_SMILE_HYBRID_X_2WD_%285AA-MX91S-SBXB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Suzuki_WAGON_R_STINGRAY_HYBRID_T_%28DAA-MH55S%29_interior.jpg/1920px-Suzuki_WAGON_R_STINGRAY_HYBRID_T_%28DAA-MH55S%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Suzuki_WAGON_R_STINGRAY_HYBRID_T_%28DAA-MH55S%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/The_trunkroom_of_Suzuki_WAGON_R_STINGRAY_HYBRID_X_Limited_%28DAA-MH55S-WSXP-LMJ%29.jpg/1920px-The_trunkroom_of_Suzuki_WAGON_R_STINGRAY_HYBRID_X_Limited_%28DAA-MH55S-WSXP-LMJ%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7b/The_trunkroom_of_Suzuki_WAGON_R_STINGRAY_HYBRID_X_Limited_%28DAA-MH55S-WSXP-LMJ%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Suzuki_WAGON_R_HYBRID_FZ_%28DAA-MH55S%29_interior.jpg/1920px-Suzuki_WAGON_R_HYBRID_FZ_%28DAA-MH55S%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Suzuki_WAGON_R_HYBRID_FZ_%28DAA-MH55S%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/The_tire_wheel_of_Suzuki_WAGON_R_HYBRID_FX_%28DAA-MH55S%29.jpg/1920px-The_tire_wheel_of_Suzuki_WAGON_R_HYBRID_FX_%28DAA-MH55S%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_tire_wheel_of_Suzuki_WAGON_R_HYBRID_FX_%28DAA-MH55S%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_tire_wheel_of_Suzuki_WAGON_R_STINGRAY_HYBRID_X_Limited_%28DAA-MH55S-WSXP-LMJ%29.jpg/1920px-The_tire_wheel_of_Suzuki_WAGON_R_STINGRAY_HYBRID_X_Limited_%28DAA-MH55S-WSXP-LMJ%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/37/The_tire_wheel_of_Suzuki_WAGON_R_STINGRAY_HYBRID_X_Limited_%28DAA-MH55S-WSXP-LMJ%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_tire_wheel_of_Suzuki_WAGON_R_STINGRAY_HYBRID_T_%28DAA-MH55S%29.jpg/1920px-The_tire_wheel_of_Suzuki_WAGON_R_STINGRAY_HYBRID_T_%28DAA-MH55S%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0e/The_tire_wheel_of_Suzuki_WAGON_R_STINGRAY_HYBRID_T_%28DAA-MH55S%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Suzuki_WAGON_R_HYBRID_FX_%28DAA-MH55S%29_interior.jpg/1920px-Suzuki_WAGON_R_HYBRID_FX_%28DAA-MH55S%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Suzuki_WAGON_R_HYBRID_FX_%28DAA-MH55S%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/The_tire_wheel_of_Suzuki_WAGON_R_HYBRID_FZ_%28DAA-MH55S%29.jpg/1920px-The_tire_wheel_of_Suzuki_WAGON_R_HYBRID_FZ_%28DAA-MH55S%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/35/The_tire_wheel_of_Suzuki_WAGON_R_HYBRID_FZ_%28DAA-MH55S%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Powertrain_of_Suzuki_Wagon_R_Stingray_T.jpg/1920px-Powertrain_of_Suzuki_Wagon_R_Stingray_T.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Powertrain_of_Suzuki_Wagon_R_Stingray_T.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Suzuki_WagonR_FX_MH34S_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Suzuki_WagonR_FX_MH34S_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Suzuki_WagonR_FX_5MT_MH34S_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Suzuki_WagonR_FX_5MT_MH34S_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Suzuki_WagonR_20th_Anniversary_MH34S_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/19/Suzuki_WagonR_20th_Anniversary_MH34S_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Suzuki_WagonR_HYBRID_FZ_MH55S_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Suzuki_WagonR_HYBRID_FZ_MH55S_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Suzuki_WagonR_Stingray_HYBRID_T_MH55S_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/70/Suzuki_WagonR_Stingray_HYBRID_T_MH55S_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%83%D1%81%D0%B8%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%D1%80%D1%83%D0%BB%D0%B5%D0%B2%D0%BE%D0%B3%D0%BE_%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8F_Suzuki_Wagon_R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%83%D1%81%D0%B8%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%D1%80%D1%83%D0%BB%D0%B5%D0%B2%D0%BE%D0%B3%D0%BE_%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8F_Suzuki_Wagon_R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Suzuki_Wagon_R_362.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/60/Suzuki_Wagon_R_362.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Suzuki_Wagon_R_222.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Suzuki_Wagon_R_222.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Suzuki_Wagon_R_224.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Suzuki_Wagon_R_224.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Suzuki_Wagon_R_364.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/13/Suzuki_Wagon_R_364.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Maruti_wagonr_1st_gen_interior_1.jpg/1920px-Maruti_wagonr_1st_gen_interior_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Maruti_wagonr_1st_gen_interior_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Japanese_5th_WAGON_R_engine.JPG/1920px-Japanese_5th_WAGON_R_engine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Japanese_5th_WAGON_R_engine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Suzuki_Wagon_R_363.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/39/Suzuki_Wagon_R_363.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Suzuki_Wagon_R%2B_%282005%29_%2853369605957%29.jpg/1920px-Suzuki_Wagon_R%2B_%282005%29_%2853369605957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/80/Suzuki_Wagon_R%2B_%282005%29_%2853369605957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Suzuki_Wagon_R%2B_%282005%29_%2853370822054%29.jpg/1920px-Suzuki_Wagon_R%2B_%282005%29_%2853370822054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Suzuki_Wagon_R%2B_%282005%29_%2853370822054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/FX-SLimited%EF%BC%88%E7%89%B9%E5%88%A5%E4%BB%95%E6%A7%98%E8%BB%8A%EF%BC%89.jpg/1920px-FX-SLimited%EF%BC%88%E7%89%B9%E5%88%A5%E4%BB%95%E6%A7%98%E8%BB%8A%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/11/FX-SLimited%EF%BC%88%E7%89%B9%E5%88%A5%E4%BB%95%E6%A7%98%E8%BB%8A%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Monkey_on_a_car_in_Devarayanadurga%2C_July_2013.jpg/1920px-Monkey_on_a_car_in_Devarayanadurga%2C_July_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Monkey_on_a_car_in_Devarayanadurga%2C_July_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/2023_Maruti_Suzuki_Wagon_R_CBG.jpg/1920px-2023_Maruti_Suzuki_Wagon_R_CBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5f/2023_Maruti_Suzuki_Wagon_R_CBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/%28JPN-Hokkaido%29_Hokkaido_Prefectural_Police_Suzuki_Wagon_R_%E6%9C%AD%E5%B9%8C880%E3%81%822827_2026-06-06.jpg/1920px-%28JPN-Hokkaido%29_Hokkaido_Prefectural_Police_Suzuki_Wagon_R_%E6%9C%AD%E5%B9%8C880%E3%81%822827_2026-06-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9d/%28JPN-Hokkaido%29_Hokkaido_Prefectural_Police_Suzuki_Wagon_R_%E6%9C%AD%E5%B9%8C880%E3%81%822827_2026-06-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Suzuki_Wagon_R_20th_Anniversary.jpg/1920px-Suzuki_Wagon_R_20th_Anniversary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/93/Suzuki_Wagon_R_20th_Anniversary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Suzuki_Wagon_R_20th_Anniversary_rear.jpg/1920px-Suzuki_Wagon_R_20th_Anniversary_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Suzuki_Wagon_R_20th_Anniversary_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%2810%29.jpg/1920px-SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e2/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Suzuki_Wagon_R_%286th_gen_hybrid%29_of_the_Hokkaido_Prefectural_Police.jpg/1920px-Suzuki_Wagon_R_%286th_gen_hybrid%29_of_the_Hokkaido_Prefectural_Police.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/68/Suzuki_Wagon_R_%286th_gen_hybrid%29_of_the_Hokkaido_Prefectural_Police.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%289%29.jpg/1920px-SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/62/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Suzuki_Wagon_R_Custom_Z_Hybrid_ZT.jpg/1920px-Suzuki_Wagon_R_Custom_Z_Hybrid_ZT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Suzuki_Wagon_R_Custom_Z_Hybrid_ZT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%287%29.jpg/1920px-SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f6/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%288%29.jpg/1920px-SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bc/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Suzuki_Wagon_R_Stingray_MH23S.jpg/1920px-Suzuki_Wagon_R_Stingray_MH23S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Suzuki_Wagon_R_Stingray_MH23S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Suzuki_Wagon_R_Stingray_MH23S_rear.jpg/1920px-Suzuki_Wagon_R_Stingray_MH23S_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Suzuki_Wagon_R_Stingray_MH23S_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%286%29.jpg/1920px-SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/13/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/2021-2024_Suzuki_Wagon_R_Smile_G.jpg/1920px-2021-2024_Suzuki_Wagon_R_Smile_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fd/2021-2024_Suzuki_Wagon_R_Smile_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2021-2024_Suzuki_Wagon_R_Smile_G_rear.jpg/1920px-2021-2024_Suzuki_Wagon_R_Smile_G_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a5/2021-2024_Suzuki_Wagon_R_Smile_G_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2017-2022_Suzuki_Wagon_R_Hybrid_FX.jpg/1920px-2017-2022_Suzuki_Wagon_R_Hybrid_FX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b7/2017-2022_Suzuki_Wagon_R_Hybrid_FX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Suzuki_Wagon_R_FX_%28MH23S%29_in_Bluish_Black_Pearl_3%2C_rear_left.jpg/1920px-Suzuki_Wagon_R_FX_%28MH23S%29_in_Bluish_Black_Pearl_3%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Suzuki_Wagon_R_FX_%28MH23S%29_in_Bluish_Black_Pearl_3%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Suzuki_Wagon_R_Hybrid_FZ_in_Steel_Silver_Metallic%2C_front_right.jpg/1920px-Suzuki_Wagon_R_Hybrid_FZ_in_Steel_Silver_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Suzuki_Wagon_R_Hybrid_FZ_in_Steel_Silver_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Suzuki_Wagon_R_FX_%28MH34S%29_in_Innocent_Pink_Pearl_Metallic%2C_front_right.jpg/1920px-Suzuki_Wagon_R_FX_%28MH34S%29_in_Innocent_Pink_Pearl_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Suzuki_Wagon_R_FX_%28MH34S%29_in_Innocent_Pink_Pearl_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Suzuki_Wagon_R_FX_Limited_in_Bluish_Black_Pearl_3%2C_rear_right.jpg/1920px-Suzuki_Wagon_R_FX_Limited_in_Bluish_Black_Pearl_3%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Suzuki_Wagon_R_FX_Limited_in_Bluish_Black_Pearl_3%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Suzuki_Wagon_R_Stingray_%28MH23S%29_in_Lunar_Gray_Pearl_Metallic%2C_front_right.jpg/1920px-Suzuki_Wagon_R_Stingray_%28MH23S%29_in_Lunar_Gray_Pearl_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/24/Suzuki_Wagon_R_Stingray_%28MH23S%29_in_Lunar_Gray_Pearl_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Suzuki_Wagon_R_Stingray_%28MH23S%29_in_Lunar_Gray_Pearl_Metallic%2C_front_right2.jpg/1920px-Suzuki_Wagon_R_Stingray_%28MH23S%29_in_Lunar_Gray_Pearl_Metallic%2C_front_right2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Suzuki_Wagon_R_Stingray_%28MH23S%29_in_Lunar_Gray_Pearl_Metallic%2C_front_right2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Suzuki_Wagon_R_Hybrid_FX-S_2WD_in_Silky_Silver_Metallic%2C_rear_left.jpg/1920px-Suzuki_Wagon_R_Hybrid_FX-S_2WD_in_Silky_Silver_Metallic%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/95/Suzuki_Wagon_R_Hybrid_FX-S_2WD_in_Silky_Silver_Metallic%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/CHANGHE_BEIDOUXING_E_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29.jpg/1920px-CHANGHE_BEIDOUXING_E_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/72/CHANGHE_BEIDOUXING_E_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%285%29.jpg/1920px-SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/19/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Suzuki_Wagon_R%2B_173113.jpg/1920px-Suzuki_Wagon_R%2B_173113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Suzuki_Wagon_R%2B_173113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%284%29.jpg/1920px-SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/cd/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Toyota_6AA-MXPL12G_Sienta_-_Suzuki_LA-MH21S_Wagon_R_%EF%BC%B2%EF%BC%B2_%2823110407575%29.jpg/1920px-Toyota_6AA-MXPL12G_Sienta_-_Suzuki_LA-MH21S_Wagon_R_%EF%BC%B2%EF%BC%B2_%2823110407575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/12/Toyota_6AA-MXPL12G_Sienta_-_Suzuki_LA-MH21S_Wagon_R_%EF%BC%B2%EF%BC%B2_%2823110407575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%283%29.jpg/1920px-SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/33/SUZUKI_BEIDOUXING_%28SUZUKI_WAGON_R-WIDE%2CSUZUKI_WAGON_R_FIRST_GENERATION%29_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "2026スズキワゴンR徹底解剖！",
+  "hashtags": [
+    "#スズキワゴンR",
+    "#WagonR",
+    "#SuzukiWagonR",
+    "#Suzuki",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Bene Riobó (Wikimedia Commons): CC BY-SA 4.0",
+    "TTTNIS (Wikimedia Commons): Public domain ×3, CC0 ×9",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC BY-SA 4.0 ×10",
+    "DY5W-sport (Wikimedia Commons): CC BY-SA 3.0 ×3",
+    "DJ5F-XDTB (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Andshel (Wikimedia Commons): CC BY-SA 4.0",
+    "天然ガス (Wikimedia Commons): CC BY 4.0, CC BY-SA 4.0 ×2",
+    "Tennen-Gas (Wikimedia Commons): CC BY-SA 3.0 ×2",
+    "Chiru-2 (Wikimedia Commons): CC0",
+    "STRONGlk7 (Wikimedia Commons): CC BY-SA 3.0",
+    "Charles from Port Chester, New York (Wikimedia Commons): CC BY 2.0 ×2",
+    "Naocchi (Wikimedia Commons): CC BY-SA 3.0",
+    "Sunnya343 (Wikimedia Commons): CC BY-SA 4.0",
+    "S5A-0043 (Wikimedia Commons): CC BY 4.0",
+    "Dinkun Chen (Wikimedia Commons): CC BY-SA 4.0 ×9",
+    "Benlisquare (Wikimedia Commons): CC BY-SA 4.0",
+    "Mr.choppers (Wikimedia Commons): CC BY-SA 4.0 ×2, CC BY-SA 3.0 ×5",
+    "Trop86 (Wikimedia Commons): CC0",
+    "先従隗始 (Wikimedia Commons): CC0",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-r6EyloNKTp0/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "r6EyloNKTp0",
+  "youtube": {
+    "queueId": "r6EyloNKTp0",
+    "title": "2026スズキワゴンR徹底解剖！",
+    "tags": [
+      "スズキワゴンR",
+      "WagonR",
+      "SuzukiWagonR",
+      "Suzuki",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-07T09:00:00Z"
+  }
+}
