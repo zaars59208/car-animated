@@ -241,14 +241,16 @@
    "title": "ついに解禁！ホンダN-VAN e: 完全レビュー｜軽バン革命が始まった",
    "url": "https://www.youtube.com/watch?v=9SmhOpaQFok",
    "durationSec": 708,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-08T09:00:00Z",
    "refPublished": null,
    "job": "yt-9SmhOpaQFok",
    "startedAt": "2026-12-06T20:47:54+00:00",
    "car": "Honda N-Van",
    "myTitle": "ホンダN-VAN完全レビュー！",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-9SmhOpaQFok",
+   "madeAt": "2026-12-06T21:20:02.855194+00:00"
   },
   {
    "id": "wNYeD77VnW4",
