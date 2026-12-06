@@ -1,0 +1,676 @@
+{
+  "version": 1,
+  "title": "ホンダ N-VAN",
+  "tagline": "",
+  "vehicleType": "truck",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "ホンダ N-VAN",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "exterior"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Honda_N-VAN_G.jpg/1920px-Honda_N-VAN_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Honda_N-VAN_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Honda_N-VAN_%2BSTYLE_COOL_HONDA_SENSING_%28HBD-JJ1%29_interior.jpg/1920px-Honda_N-VAN_%2BSTYLE_COOL_HONDA_SENSING_%28HBD-JJ1%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Honda_N-VAN_%2BSTYLE_COOL_HONDA_SENSING_%28HBD-JJ1%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_tire_wheel_of_Honda_N-VAN_%2BSTYLE_COOL_HONDA_SENSING_%28HBD-JJ1%29.jpg/1920px-The_tire_wheel_of_Honda_N-VAN_%2BSTYLE_COOL_HONDA_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/48/The_tire_wheel_of_Honda_N-VAN_%2BSTYLE_COOL_HONDA_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Honda_N-VAN_%2BSTYLE_FUN%E3%83%BBTurbo_HONDA_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Honda_N-VAN_%2BSTYLE_FUN%E3%83%BBTurbo_HONDA_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Osaka_Motor_Show_2019_%28216%29_-_Honda_N-VAN_COMPO_Cabin.jpg/1920px-Osaka_Motor_Show_2019_%28216%29_-_Honda_N-VAN_COMPO_Cabin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Osaka_Motor_Show_2019_%28216%29_-_Honda_N-VAN_COMPO_Cabin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Osaka_Motor_Show_2019_%28217%29_-_Honda_N-VAN_COMPO_Cabin.jpg/1920px-Osaka_Motor_Show_2019_%28217%29_-_Honda_N-VAN_COMPO_Cabin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Osaka_Motor_Show_2019_%28217%29_-_Honda_N-VAN_COMPO_Cabin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/L%E3%83%BBHonda_SENSING_%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%A2.jpg/1920px-L%E3%83%BBHonda_SENSING_%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%A2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6e/L%E3%83%BBHonda_SENSING_%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%A2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Honda_N-Van_%2BStyle_Fun_Turbo_in_Premium_Yellow_Pearl_II%2C_front_left.jpg/1920px-Honda_N-Van_%2BStyle_Fun_Turbo_in_Premium_Yellow_Pearl_II%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/35/Honda_N-Van_%2BStyle_Fun_Turbo_in_Premium_Yellow_Pearl_II%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Honda_N-Van_%2BStyle_Cool.jpg/1920px-Honda_N-Van_%2BStyle_Cool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Honda_N-Van_%2BStyle_Cool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Moscow%2C_Honda_N-van_white%2C_Nov_2026_02.jpg/1920px-Moscow%2C_Honda_N-van_white%2C_Nov_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Moscow%2C_Honda_N-van_white%2C_Nov_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Moscow%2C_Honda_N-van_white%2C_Nov_2026_04.jpg/1920px-Moscow%2C_Honda_N-van_white%2C_Nov_2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Moscow%2C_Honda_N-van_white%2C_Nov_2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Honda_N-VAN_%2BStyle_Fun_%282%29.jpg/1920px-Honda_N-VAN_%2BStyle_Fun_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Honda_N-VAN_%2BStyle_Fun_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Moscow%2C_Honda_N-van_white%2C_May_2026_01.jpg/1920px-Moscow%2C_Honda_N-van_white%2C_May_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/20/Moscow%2C_Honda_N-van_white%2C_May_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Honda_N-VAN_%2BStyle_Fun_%281%29.jpg/1920px-Honda_N-VAN_%2BStyle_Fun_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/51/Honda_N-VAN_%2BStyle_Fun_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Honda_N-VAN_L%E3%83%BBHonda_SENSING.jpg/1920px-Honda_N-VAN_L%E3%83%BBHonda_SENSING.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/56/Honda_N-VAN_L%E3%83%BBHonda_SENSING.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Honda_N-Van_%2BStyle_Cool_rear.jpg/1920px-Honda_N-Van_%2BStyle_Cool_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Honda_N-Van_%2BStyle_Cool_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Honda_N-VAN_e%EF%BC%9AFUN_%28ZAB-JJ3%29.jpg/1920px-Honda_N-VAN_e%EF%BC%9AFUN_%28ZAB-JJ3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/34/Honda_N-VAN_e%EF%BC%9AFUN_%28ZAB-JJ3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Honda_N-VAN_e%EF%BC%9AFUN_%28ZAB-JJ3%29_front.jpg/1920px-Honda_N-VAN_e%EF%BC%9AFUN_%28ZAB-JJ3%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/84/Honda_N-VAN_e%EF%BC%9AFUN_%28ZAB-JJ3%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Honda_N-VAN_e%EF%BC%9A_FUN_%28ZAB-JJ3%29_rear.jpg/1920px-Honda_N-VAN_e%EF%BC%9A_FUN_%28ZAB-JJ3%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Honda_N-VAN_e%EF%BC%9A_FUN_%28ZAB-JJ3%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/The_frontview_of_Honda_N-VAN_G_%28HBD-JJ1%29_used_as_a_commercial_vehicle_of_DAIWA_CYCLE_Yao_shop.jpg/1920px-The_frontview_of_Honda_N-VAN_G_%28HBD-JJ1%29_used_as_a_commercial_vehicle_of_DAIWA_CYCLE_Yao_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fc/The_frontview_of_Honda_N-VAN_G_%28HBD-JJ1%29_used_as_a_commercial_vehicle_of_DAIWA_CYCLE_Yao_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/The_rearview_of_Honda_N-VAN_G_%28HBD-JJ1%29_used_as_a_commercial_vehicle_of_DAIWA_CYCLE_Yao_shop.jpg/1920px-The_rearview_of_Honda_N-VAN_G_%28HBD-JJ1%29_used_as_a_commercial_vehicle_of_DAIWA_CYCLE_Yao_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/32/The_rearview_of_Honda_N-VAN_G_%28HBD-JJ1%29_used_as_a_commercial_vehicle_of_DAIWA_CYCLE_Yao_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/The_frontview_of_DAMD_N-VAN_DENALI.jpg/1920px-The_frontview_of_DAMD_N-VAN_DENALI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8e/The_frontview_of_DAMD_N-VAN_DENALI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_rearview_of_DAMD_N-VAN_DENALI.jpg/1920px-The_rearview_of_DAMD_N-VAN_DENALI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/cf/The_rearview_of_DAMD_N-VAN_DENALI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Honda_N-VAN_%2BSTYLE_FUN%EF%BD%A5TURBO_%285BD-JJ1%29_with_optional_accessory.jpg/1920px-Honda_N-VAN_%2BSTYLE_FUN%EF%BD%A5TURBO_%285BD-JJ1%29_with_optional_accessory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Honda_N-VAN_%2BSTYLE_FUN%EF%BD%A5TURBO_%285BD-JJ1%29_with_optional_accessory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/The_frontview_of_Honda_N-VAN_%2BSTYLE_FUN_%285BD-JJ1%29_with_optional_parts.jpg/1920px-The_frontview_of_Honda_N-VAN_%2BSTYLE_FUN_%285BD-JJ1%29_with_optional_parts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c7/The_frontview_of_Honda_N-VAN_%2BSTYLE_FUN_%285BD-JJ1%29_with_optional_parts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/The_rearview_of_Honda_N-VAN_%2BSTYLE_FUN_%285BD-JJ1%29_with_optional_parts.jpg/1920px-The_rearview_of_Honda_N-VAN_%2BSTYLE_FUN_%285BD-JJ1%29_with_optional_parts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5d/The_rearview_of_Honda_N-VAN_%2BSTYLE_FUN_%285BD-JJ1%29_with_optional_parts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Honda_N-VAN_L_%285BD-JJ1%29.jpg/1920px-Honda_N-VAN_L_%285BD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Honda_N-VAN_L_%285BD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/The_frontview_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29.jpg/1920px-The_frontview_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9a/The_frontview_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/The_rearvirew_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29.jpg/1920px-The_rearvirew_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fe/The_rearvirew_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/The_frontview_of_Honda_N-VAN_G%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_used_as_a_delivery_van_of_SAGAWA_EXPRESS.jpg/1920px-The_frontview_of_Honda_N-VAN_G%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_used_as_a_delivery_van_of_SAGAWA_EXPRESS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2f/The_frontview_of_Honda_N-VAN_G%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_used_as_a_delivery_van_of_SAGAWA_EXPRESS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Honda_N-VAN_L_Honda_SENSING_%28HBD-JJ1%29_rear.jpg/1920px-Honda_N-VAN_L_Honda_SENSING_%28HBD-JJ1%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Honda_N-VAN_L_Honda_SENSING_%28HBD-JJ1%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Honda_N-VAN_%2BSTYLE_COOL_HONDA_SENSING_%28HBD-JJ1%29_front.jpg/1920px-Honda_N-VAN_%2BSTYLE_COOL_HONDA_SENSING_%28HBD-JJ1%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/95/Honda_N-VAN_%2BSTYLE_COOL_HONDA_SENSING_%28HBD-JJ1%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Honda_N-VAN_%2BSTYLE_COOL_Honda_SENSING_%28HBD-JJ1%29_%26_N-BOX_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29_rear.jpg/1920px-Honda_N-VAN_%2BSTYLE_COOL_Honda_SENSING_%28HBD-JJ1%29_%26_N-BOX_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/22/Honda_N-VAN_%2BSTYLE_COOL_Honda_SENSING_%28HBD-JJ1%29_%26_N-BOX_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29.jpg/1920px-Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/The_rearview_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_whose_rear_door_and_hatch_are_open.jpg/1920px-The_rearview_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_whose_rear_door_and_hatch_are_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/40/The_rearview_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_whose_rear_door_and_hatch_are_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29_front.jpg/1920px-Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Honda_N-VAN_%2BSTYLE_FUN_Turbo_Honda_SENSING_%28HBD-JJ1%29_front.jpg/1920px-Honda_N-VAN_%2BSTYLE_FUN_Turbo_Honda_SENSING_%28HBD-JJ1%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/07/Honda_N-VAN_%2BSTYLE_FUN_Turbo_Honda_SENSING_%28HBD-JJ1%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Honda_N-VAN_%2BSTYLE_COOL%E3%83%BBTurbo_Honda_SENSING_%28HBD-JJ1%29_rear.jpg/1920px-Honda_N-VAN_%2BSTYLE_COOL%E3%83%BBTurbo_Honda_SENSING_%28HBD-JJ1%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/91/Honda_N-VAN_%2BSTYLE_COOL%E3%83%BBTurbo_Honda_SENSING_%28HBD-JJ1%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Honda_N-VAN_%2BSTYLE_FUN_Turbo_Honda_SENSING_%28HBD-JJ1%29_rear.jpg/1920px-Honda_N-VAN_%2BSTYLE_FUN_Turbo_Honda_SENSING_%28HBD-JJ1%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/03/Honda_N-VAN_%2BSTYLE_FUN_Turbo_Honda_SENSING_%28HBD-JJ1%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/The_frontview_of_Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29.jpg/1920px-The_frontview_of_Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d6/The_frontview_of_Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/The_rearview_of_Honda_N-VAN_%2BSTYLE_COOL_Honda_SENSING_%28HBD-JJ1%29_whose_hatch_is_open.jpg/1920px-The_rearview_of_Honda_N-VAN_%2BSTYLE_COOL_Honda_SENSING_%28HBD-JJ1%29_whose_hatch_is_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_rearview_of_Honda_N-VAN_%2BSTYLE_COOL_Honda_SENSING_%28HBD-JJ1%29_whose_hatch_is_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Honda_N-VAN_G%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_rear.jpg/1920px-Honda_N-VAN_G%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Honda_N-VAN_G%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Honda_N-VAN_G%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_front.jpg/1920px-Honda_N-VAN_G%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Honda_N-VAN_G%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Honda_N-VAN_%2BSTYLE_COOL%E3%83%BBTurbo_Honda_SENSING_%28HBD-JJ1%29_front.jpg/1920px-Honda_N-VAN_%2BSTYLE_COOL%E3%83%BBTurbo_Honda_SENSING_%28HBD-JJ1%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Honda_N-VAN_%2BSTYLE_COOL%E3%83%BBTurbo_Honda_SENSING_%28HBD-JJ1%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/The_rearview_of_Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29.jpg/1920px-The_rearview_of_Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ec/The_rearview_of_Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/The_frontview_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_with_optional_parts.jpg/1920px-The_frontview_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_with_optional_parts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/da/The_frontview_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_with_optional_parts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/The_leftside_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_with_optional_parts.jpg/1920px-The_leftside_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_with_optional_parts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_leftside_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_with_optional_parts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/The_rearview_of_Honda_N-VAN_G%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_used_as_a_delivery_van_of_SAGAWA_EXPRESS.jpg/1920px-The_rearview_of_Honda_N-VAN_G%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_used_as_a_delivery_van_of_SAGAWA_EXPRESS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b9/The_rearview_of_Honda_N-VAN_G%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_used_as_a_delivery_van_of_SAGAWA_EXPRESS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29.jpg/1920px-Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Honda_N-VAN_%2BSTYLE_COOL_Honda_SENSING_%28HBD-JJ1%29_%26_N-BOX_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29_front.jpg/1920px-Honda_N-VAN_%2BSTYLE_COOL_Honda_SENSING_%28HBD-JJ1%29_%26_N-BOX_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/40/Honda_N-VAN_%2BSTYLE_COOL_Honda_SENSING_%28HBD-JJ1%29_%26_N-BOX_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/The_frontview_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_whose_rear_door_and_hatch_are_open.jpg/1920px-The_frontview_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_whose_rear_door_and_hatch_are_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1c/The_frontview_of_Honda_N-VAN_L%E3%83%BBHonda_SENSING_%28HBD-JJ1%29_whose_rear_door_and_hatch_are_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29_rear.jpg/1920px-Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/27/Honda_N-VAN_%2BSTYLE_FUN_Honda_SENSING_%28HBD-JJ1%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Honda_N-VAN_%2BSTYLE_FUN%E3%83%BBTurbo_HONDA_SENSING_%28HBD-JJ1%29_%26_N-BOX_Custom_G%E3%83%BBEX_Turbo_HONDA_SENSING_%28DBA-JF3%29.jpg/1920px-Honda_N-VAN_%2BSTYLE_FUN%E3%83%BBTurbo_HONDA_SENSING_%28HBD-JJ1%29_%26_N-BOX_Custom_G%E3%83%BBEX_Turbo_HONDA_SENSING_%28DBA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Honda_N-VAN_%2BSTYLE_FUN%E3%83%BBTurbo_HONDA_SENSING_%28HBD-JJ1%29_%26_N-BOX_Custom_G%E3%83%BBEX_Turbo_HONDA_SENSING_%28DBA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Honda_N-VAN_L_Honda_SENSING_%28HBD-JJ1%29_front.jpg/1920px-Honda_N-VAN_L_Honda_SENSING_%28HBD-JJ1%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Honda_N-VAN_L_Honda_SENSING_%28HBD-JJ1%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/The_frontview_of_Honda_N-VAN_%2BSTYLE_COOL_Honda_SENSING_%28HBD-JJ1%29_whose_hatch_is_open.jpg/1920px-The_frontview_of_Honda_N-VAN_%2BSTYLE_COOL_Honda_SENSING_%28HBD-JJ1%29_whose_hatch_is_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/53/The_frontview_of_Honda_N-VAN_%2BSTYLE_COOL_Honda_SENSING_%28HBD-JJ1%29_whose_hatch_is_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Honda_N-VAN_%2BSTYLE_COOL_HONDA_SENSING_%28HBD-JJ1%29_rear.jpg/1920px-Honda_N-VAN_%2BSTYLE_COOL_HONDA_SENSING_%28HBD-JJ1%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Honda_N-VAN_%2BSTYLE_COOL_HONDA_SENSING_%28HBD-JJ1%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Honda_N-VAN_%2BSTYLE_COOL%E3%83%BBTurbo_Honda_SENSING_%28HBD-JJ1%29.jpg/1920px-Honda_N-VAN_%2BSTYLE_COOL%E3%83%BBTurbo_Honda_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/20/Honda_N-VAN_%2BSTYLE_COOL%E3%83%BBTurbo_Honda_SENSING_%28HBD-JJ1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Moscow%2C_Honda_N-van%2C_Mar_2026_01.jpg/1920px-Moscow%2C_Honda_N-van%2C_Mar_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Moscow%2C_Honda_N-van%2C_Mar_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2019_Honda_N-Van_G_Honda_Sensing_in_Taffeta_White_II%2C_front_right.jpg/1920px-2019_Honda_N-Van_G_Honda_Sensing_in_Taffeta_White_II%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/46/2019_Honda_N-Van_G_Honda_Sensing_in_Taffeta_White_II%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2019_Honda_N-Van_G_Honda_Sensing_in_Taffeta_White_II%2C_rear_right.jpg/1920px-2019_Honda_N-Van_G_Honda_Sensing_in_Taffeta_White_II%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7e/2019_Honda_N-Van_G_Honda_Sensing_in_Taffeta_White_II%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "ホンダN-VAN完全レビュー！",
+  "hashtags": [
+    "#ホンダNVAN",
+    "#NVan",
+    "#HondaNVan",
+    "#Honda",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "TTTNIS (Wikimedia Commons): CC0 ×3",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC BY-SA 4.0 ×44, CC0 ×2",
+    "Purerst (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Mr.choppers (Wikimedia Commons): CC BY-SA 3.0 ×3",
+    "Retired electrician (Wikimedia Commons): CC0 ×4",
+    "Oq10pass (Wikimedia Commons): CC0 ×2",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-9SmhOpaQFok/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "9SmhOpaQFok",
+  "youtube": {
+    "queueId": "9SmhOpaQFok",
+    "title": "ホンダN-VAN完全レビュー！",
+    "tags": [
+      "ホンダNVAN",
+      "NVan",
+      "HondaNVan",
+      "Honda",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-08T09:00:00Z"
+  }
+}

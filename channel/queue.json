@@ -241,8 +241,14 @@
    "title": "ついに解禁！ホンダN-VAN e: 完全レビュー｜軽バン革命が始まった",
    "url": "https://www.youtube.com/watch?v=9SmhOpaQFok",
    "durationSec": 708,
-   "status": "queued",
-   "publishAt": "2026-12-08T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-08T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-9SmhOpaQFok",
+   "startedAt": "2026-12-06T20:47:54+00:00",
+   "car": "Honda N-Van",
+   "myTitle": "ホンダN-VAN完全レビュー！",
+   "note": ""
   },
   {
    "id": "wNYeD77VnW4",
@@ -3247,5 +3253,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 349
  },
- "updated": "2026-12-06T20:40:17+00:00"
+ "updated": "2026-12-06T20:47:54+00:00"
 }
