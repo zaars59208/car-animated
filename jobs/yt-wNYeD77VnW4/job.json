@@ -1,0 +1,689 @@
+{
+  "version": 1,
+  "title": "スズキ アルト",
+  "tagline": "",
+  "vehicleType": "sedan",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "スズキ アルト",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "exterior"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828129989464%29.jpg/1920px-Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828129989464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828129989464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Suzuki_Alto_%281st_gen%29_behind_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg/1920px-Suzuki_Alto_%281st_gen%29_behind_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/55/Suzuki_Alto_%281st_gen%29_behind_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Suzuki_Alto_%281st_gen%29_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg/1920px-Suzuki_Alto_%281st_gen%29_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/12/Suzuki_Alto_%281st_gen%29_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Suzuki_Alto_%281st_gen%29_left_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg/1920px-Suzuki_Alto_%281st_gen%29_left_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/23/Suzuki_Alto_%281st_gen%29_left_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Suzuki_Alto_%281st_gen%29_left_rear_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg/1920px-Suzuki_Alto_%281st_gen%29_left_rear_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Suzuki_Alto_%281st_gen%29_left_rear_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Suzuki_Alto_%281st_gen%29_right_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg/1920px-Suzuki_Alto_%281st_gen%29_right_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/55/Suzuki_Alto_%281st_gen%29_right_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Suzuki_Alto_%289th_gen%29_hybrid_behind_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg/1920px-Suzuki_Alto_%289th_gen%29_hybrid_behind_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/25/Suzuki_Alto_%289th_gen%29_hybrid_behind_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Suzuki_Alto_%289th_gen%29_hybrid_right_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022_01.jpg/1920px-Suzuki_Alto_%289th_gen%29_hybrid_right_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Suzuki_Alto_%289th_gen%29_hybrid_right_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Suzuki_Alto_%289th_gen%29_hybrid_right_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022_02.jpg/1920px-Suzuki_Alto_%289th_gen%29_hybrid_right_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Suzuki_Alto_%289th_gen%29_hybrid_right_front_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Suzuki_Alto_%289th_gen%29_hybrid_right_rear_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg/1920px-Suzuki_Alto_%289th_gen%29_hybrid_right_rear_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Suzuki_Alto_%289th_gen%29_hybrid_right_rear_view_at_the_Display_booth_of_SUZUKIMOTOR_in_Hamamatsu_Station_Shinkansen_concourse_October_23%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Suzuki_Alto_first_generation_%2811467218163%29.jpg/1920px-Suzuki_Alto_first_generation_%2811467218163%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/48/Suzuki_Alto_first_generation_%2811467218163%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/SuzukiAltoWorks.jpg/1920px-SuzukiAltoWorks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f0/SuzukiAltoWorks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/6th_generation_Suzuki_Alto_interior.jpg/1920px-6th_generation_Suzuki_Alto_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d9/6th_generation_Suzuki_Alto_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Suzuki_Alto_G4_HA25S_interior.jpg/1920px-Suzuki_Alto_G4_HA25S_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/30/Suzuki_Alto_G4_HA25S_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Suzuki_Splash_SZ4_%5E_Suzuki_Alto_GL_-_Flickr_-_mick_-_Lumix.jpg/1920px-Suzuki_Splash_SZ4_%5E_Suzuki_Alto_GL_-_Flickr_-_mick_-_Lumix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/36/Suzuki_Splash_SZ4_%5E_Suzuki_Alto_GL_-_Flickr_-_mick_-_Lumix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Suzuki_ALTO_HYBRID_X_%285AA-HA97S-ABXB%29_interior.jpg/1920px-Suzuki_ALTO_HYBRID_X_%285AA-HA97S-ABXB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Suzuki_ALTO_HYBRID_X_%285AA-HA97S-ABXB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/The_tire_wheel_of_Suzuki_ALTO_HYBRID_X_%285AA-HA97S-ABXB%29.jpg/1920px-The_tire_wheel_of_Suzuki_ALTO_HYBRID_X_%285AA-HA97S-ABXB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6a/The_tire_wheel_of_Suzuki_ALTO_HYBRID_X_%285AA-HA97S-ABXB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/The_engine_room_of_Suzuki_ALTO_TURBO_RS_%28DBA-HA36S%29.JPG/1920px-The_engine_room_of_Suzuki_ALTO_TURBO_RS_%28DBA-HA36S%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/af/The_engine_room_of_Suzuki_ALTO_TURBO_RS_%28DBA-HA36S%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/7th_generation_Suzuki_Alto_engine_room.jpg/1920px-7th_generation_Suzuki_Alto_engine_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6a/7th_generation_Suzuki_Alto_engine_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Maruthi_Suzuki_Alto_Dashboard_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/55/Maruthi_Suzuki_Alto_Dashboard_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Maruthi_Suzuki_Alto_Dashboard_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Maruthi_Suzuki_Alto_Dashboard_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/AltoInterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/94/AltoInterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://live.staticflickr.com/5511/11467218163_2f0698d752_b.jpg",
+      "fallback": "https://live.staticflickr.com/5511/11467218163_2f0698d752_b.jpg"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/1991_Suzuki_Alto_Slide_Slim_dashboard.jpg/1920px-1991_Suzuki_Alto_Slide_Slim_dashboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/28/1991_Suzuki_Alto_Slide_Slim_dashboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2018-2020_Suzuki_Alto_X.jpg/1920px-2018-2020_Suzuki_Alto_X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6a/2018-2020_Suzuki_Alto_X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Suzuki_Alto_1.1_%282004%29_%2853506319022%29.jpg/1920px-Suzuki_Alto_1.1_%282004%29_%2853506319022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Suzuki_Alto_1.1_%282004%29_%2853506319022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://live.staticflickr.com/3793/12015507995_b79671ec6f_b.jpg",
+      "fallback": "https://live.staticflickr.com/3793/12015507995_b79671ec6f_b.jpg"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Lighting_only_High_Mount_Stop_Lamp.jpg/1920px-Lighting_only_High_Mount_Stop_Lamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/48/Lighting_only_High_Mount_Stop_Lamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828132221063%29.jpg/1920px-Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828132221063%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/05/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828132221063%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828463172200%29.jpg/1920px-Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828463172200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828463172200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828463180170%29.jpg/1920px-Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828463180170%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828463180170%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828670120801%29.jpg/1920px-Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828670120801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/85/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828670120801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828670131331%29.jpg/1920px-Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828670131331%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/21/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828670131331%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828715758596%29.jpg/1920px-Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828715758596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/22/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828715758596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828747597405%29.jpg/1920px-Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828747597405%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/df/Saint-Petersburg_Suzuki_Alto_FX_Frist_generation_%D0%9A039%D0%A2%D0%9E78_%2828747597405%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Suzuki_Alto_3D.jpg/1920px-Suzuki_Alto_3D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Suzuki_Alto_3D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/SUZUKI_ALTO_China%2810%29.jpg/1920px-SUZUKI_ALTO_China%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1e/SUZUKI_ALTO_China%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/SUZUKI_ALTO_China%2811%29.jpg/1920px-SUZUKI_ALTO_China%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f3/SUZUKI_ALTO_China%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Suzuki_Alto_1.0_GL_2024_%2855072866649%29.jpg/1920px-Suzuki_Alto_1.0_GL_2024_%2855072866649%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/80/Suzuki_Alto_1.0_GL_2024_%2855072866649%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Moscow%2C_Suzuki_Alto_%28RF%29_red%2C_Sept_2025_01.jpg/1920px-Moscow%2C_Suzuki_Alto_%28RF%29_red%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/af/Moscow%2C_Suzuki_Alto_%28RF%29_red%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Moscow%2C_Suzuki_Alto_%28RF%29_red%2C_Sept_2025_02.jpg/1920px-Moscow%2C_Suzuki_Alto_%28RF%29_red%2C_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Moscow%2C_Suzuki_Alto_%28RF%29_red%2C_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Moscow%2C_Suzuki_Alto_%28RF%29_red%2C_Sept_2025_04.jpg/1920px-Moscow%2C_Suzuki_Alto_%28RF%29_red%2C_Sept_2025_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/19/Moscow%2C_Suzuki_Alto_%28RF%29_red%2C_Sept_2025_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2021-2025_Suzuki_Alto_L.jpg/1920px-2021-2025_Suzuki_Alto_L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/97/2021-2025_Suzuki_Alto_L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/3rd_generation_Suzuki_Alto_Lapin.jpg/1920px-3rd_generation_Suzuki_Alto_Lapin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/73/3rd_generation_Suzuki_Alto_Lapin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Suzuki_Alto_HA37S_A.jpg/1920px-Suzuki_Alto_HA37S_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/05/Suzuki_Alto_HA37S_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Suzuki_Alto_HA37S_A_rear.jpg/1920px-Suzuki_Alto_HA37S_A_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Suzuki_Alto_HA37S_A_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Suzuki_Alto_Van_VP_HA36V.jpg/1920px-Suzuki_Alto_Van_VP_HA36V.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Suzuki_Alto_Van_VP_HA36V.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Suzuki_Alto_L_%2715_%283%29.png/1920px-Suzuki_Alto_L_%2715_%283%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Suzuki_Alto_L_%2715_%283%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Suzuki_Alto_L_%2715_%284%29.png/1920px-Suzuki_Alto_L_%2715_%284%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Suzuki_Alto_L_%2715_%284%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2022_Suzuki_Alto_A_in_White%2C_rear_right.jpg/1920px-2022_Suzuki_Alto_A_in_White%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bd/2022_Suzuki_Alto_A_in_White%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2023_Suzuki_Alto_Hybrid_X_in_Silky_Silver_Metallic%2C_front_left.jpg/1920px-2023_Suzuki_Alto_Hybrid_X_in_Silky_Silver_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e9/2023_Suzuki_Alto_Hybrid_X_in_Silky_Silver_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2023_Suzuki_Alto_Hybrid_X_in_Silky_Silver_Metallic%2C_rear_left.jpg/1920px-2023_Suzuki_Alto_Hybrid_X_in_Silky_Silver_Metallic%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/72/2023_Suzuki_Alto_Hybrid_X_in_Silky_Silver_Metallic%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Suzuki_Alto_Van_VP_in_White%2C_rear_right_%28HA36V%29.jpg/1920px-Suzuki_Alto_Van_VP_in_White%2C_rear_right_%28HA36V%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/24/Suzuki_Alto_Van_VP_in_White%2C_rear_right_%28HA36V%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Suzuki_Alto_F_%288th_gen%29_in_Superior_White%2C_front_left.jpg/1920px-Suzuki_Alto_F_%288th_gen%29_in_Superior_White%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/73/Suzuki_Alto_F_%288th_gen%29_in_Superior_White%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Suzuki_Alto_five-door_%28CN21S%29_in_Dark_Silver_Metallic%2C_front_right.jpg/1920px-Suzuki_Alto_five-door_%28CN21S%29_in_Dark_Silver_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/89/Suzuki_Alto_five-door_%28CN21S%29_in_Dark_Silver_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Suzuki_Alto_five-door_%28CN21S%29_in_Dark_Silver_Metallic%2C_rear_left.jpg/1920px-Suzuki_Alto_five-door_%28CN21S%29_in_Dark_Silver_Metallic%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Suzuki_Alto_five-door_%28CN21S%29_in_Dark_Silver_Metallic%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Suzuki_Alto_L_in_Chiffon_Ivory_Metallic%2C_front_right.jpg/1920px-Suzuki_Alto_L_in_Chiffon_Ivory_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/84/Suzuki_Alto_L_in_Chiffon_Ivory_Metallic%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Suzuki_Alto_L_in_Chiffon_Ivory_Metallic%2C_rear_right.jpg/1920px-Suzuki_Alto_L_in_Chiffon_Ivory_Metallic%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Suzuki_Alto_L_in_Chiffon_Ivory_Metallic%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Suzuki_Alto_Van_VP_in_White%2C_front_right.jpg/1920px-Suzuki_Alto_Van_VP_in_White%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Suzuki_Alto_Van_VP_in_White%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Suzuki_Alto_3rd_gen_pickup_truck.jpg/1920px-Suzuki_Alto_3rd_gen_pickup_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/26/Suzuki_Alto_3rd_gen_pickup_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "スズキアルト2026解禁！驚きの新機能披露！",
+  "hashtags": [
+    "#スズキアルト",
+    "#Alto",
+    "#SuzukiAlto",
+    "#Suzuki",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Artem Svetlov from Moscow, Russia (Wikimedia Commons): CC BY 2.0 ×8",
+    "Hunini (Wikimedia Commons): CC BY-SA 4.0 ×9",
+    "Charlie from United Kingdom (Wikimedia Commons): CC BY 2.0",
+    "dave_7 (Wikimedia Commons): CC BY 2.0",
+    "TTTNIS (Wikimedia Commons): Public domain ×3, CC0 ×7",
+    "Mick from Northamptonshire, England (Wikimedia Commons): CC BY 2.0",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC BY-SA 4.0 ×3",
+    "Vjdeep (Wikimedia Commons): CC BY 3.0 ×2",
+    "Illusive255 (Wikimedia Commons): CC BY-SA 3.0",
+    "charles cars (Flickr): CC BY 2.0 ×2",
+    "Charles from Port Chester, New York (Wikimedia Commons): CC BY 2.0",
+    "Coptic Light (Wikimedia Commons): CC BY-SA 4.0",
+    "Bene Riobó (Wikimedia Commons): CC BY-SA 4.0",
+    "Dinkun Chen (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "RL GNZLZ (Wikimedia Commons): CC BY-SA 4.0",
+    "Retired electrician (Wikimedia Commons): CC0 ×3",
+    "Oq10pass (Wikimedia Commons): CC0 ×2",
+    "Mr.choppers (Wikimedia Commons): CC BY-SA 4.0 ×4, CC BY-SA 3.0 ×6",
+    "Ethan Llamas (Wikimedia Commons): CC BY-SA 4.0",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-wNYeD77VnW4/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "wNYeD77VnW4",
+  "youtube": {
+    "queueId": "wNYeD77VnW4",
+    "title": "スズキアルト2026解禁！驚きの新機能披露！",
+    "tags": [
+      "スズキアルト",
+      "Alto",
+      "SuzukiAlto",
+      "Suzuki",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-09T09:00:00Z"
+  }
+}

@@ -258,8 +258,14 @@
    "title": "スズキ・アルト2026年モデル、ついに全て明らかに！誰も知らなかった驚きの真実を完全公開！",
    "url": "https://www.youtube.com/watch?v=wNYeD77VnW4",
    "durationSec": 700,
-   "status": "queued",
-   "publishAt": "2026-12-09T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-09T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-wNYeD77VnW4",
+   "startedAt": "2026-12-08T02:24:26+00:00",
+   "car": "Suzuki Alto",
+   "myTitle": "スズキアルト2026解禁！驚きの新機能披露！",
+   "note": ""
   },
   {
    "id": "BqTHcg0QAQM",
@@ -3255,5 +3261,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 349
  },
- "updated": "2026-12-08T02:14:38+00:00"
+ "updated": "2026-12-08T02:24:26+00:00"
 }
