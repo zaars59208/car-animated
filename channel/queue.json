@@ -275,8 +275,14 @@
    "title": "ついに公開！2026年型トヨタ・カローラ 完全初公開レビュー｜誰も知らなかった衝撃の真実",
    "url": "https://www.youtube.com/watch?v=BqTHcg0QAQM",
    "durationSec": 641,
-   "status": "queued",
-   "publishAt": "2026-12-10T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-10T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-BqTHcg0QAQM",
+   "startedAt": "2026-12-08T18:54:40+00:00",
+   "car": "Toyota Corolla",
+   "myTitle": "2026年型トヨタ・カローラ 初公開！レビューセッション",
+   "note": ""
   },
   {
    "id": "EE6DVrNmB58",
@@ -3263,5 +3269,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 349
  },
- "updated": "2026-12-08T18:42:00+00:00"
+ "updated": "2026-12-08T18:54:40+00:00"
 }

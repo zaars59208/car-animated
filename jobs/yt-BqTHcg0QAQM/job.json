@@ -1,0 +1,698 @@
+{
+  "version": 1,
+  "title": "トヨタ カローラ",
+  "tagline": "",
+  "vehicleType": "sedan",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "トヨタ カローラ",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg/1920px-White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b4/White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/TOYOTA_COROLLA_CROSS_CHINA_VERSION_INTERIOR_%282%29.jpg/1920px-TOYOTA_COROLLA_CROSS_CHINA_VERSION_INTERIOR_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/aa/TOYOTA_COROLLA_CROSS_CHINA_VERSION_INTERIOR_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Toyota_Corolla_Cross_Z_%2725_%283%29.jpg/1920px-Toyota_Corolla_Cross_Z_%2725_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/64/Toyota_Corolla_Cross_Z_%2725_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/TOYOTA_COROLLA_SEDAN_HYBRID_%28E210%29_CHINA_SPECIFICATION_INTERIOR.jpg/1920px-TOYOTA_COROLLA_SEDAN_HYBRID_%28E210%29_CHINA_SPECIFICATION_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/cd/TOYOTA_COROLLA_SEDAN_HYBRID_%28E210%29_CHINA_SPECIFICATION_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Toyota_Corolla_Cross_GR_Sport_at_Motor_Fan_Festa_2026_JAPAN_Interior.jpg/1920px-Toyota_Corolla_Cross_GR_Sport_at_Motor_Fan_Festa_2026_JAPAN_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/08/Toyota_Corolla_Cross_GR_Sport_at_Motor_Fan_Festa_2026_JAPAN_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Toyota_Corolla_2026_interior.jpg/1920px-Toyota_Corolla_2026_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Toyota_Corolla_2026_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Toyota_Corolla_Cross_2026_interior.jpg/1920px-Toyota_Corolla_Cross_2026_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Toyota_Corolla_Cross_2026_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Toyota_Corolla_Cross_ZVG10_1.8_GR_Sport_-_interior_view.jpg/1920px-Toyota_Corolla_Cross_ZVG10_1.8_GR_Sport_-_interior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/37/Toyota_Corolla_Cross_ZVG10_1.8_GR_Sport_-_interior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Toyota_Corolla_Cross_2ZR-FXE_engine_%282023%29.jpg/1920px-Toyota_Corolla_Cross_2ZR-FXE_engine_%282023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Toyota_Corolla_Cross_2ZR-FXE_engine_%282023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/TOYOTA_COROLLA_CROSS_CHINA_VERSION_INTERIOR.jpg/1920px-TOYOTA_COROLLA_CROSS_CHINA_VERSION_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0f/TOYOTA_COROLLA_CROSS_CHINA_VERSION_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/AIRBAG_Corolla_20230709_105243.jpg/1920px-AIRBAG_Corolla_20230709_105243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/18/AIRBAG_Corolla_20230709_105243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Toyota_Corolla_Cross_1.8_G_interior_20221019.jpg/1920px-Toyota_Corolla_Cross_1.8_G_interior_20221019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Toyota_Corolla_Cross_1.8_G_interior_20221019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/TOYOTA_Corolla_Cross_with_hydrogen_engine.jpg/1920px-TOYOTA_Corolla_Cross_with_hydrogen_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/af/TOYOTA_Corolla_Cross_with_hydrogen_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2022_Toyota_Corolla_Cross_1.8AT_High_black_interior_in_Brunei.jpg/1920px-2022_Toyota_Corolla_Cross_1.8AT_High_black_interior_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/88/2022_Toyota_Corolla_Cross_1.8AT_High_black_interior_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/2022_Toyota_Corolla_Cross_1.8AT_High_white_interior_in_Brunei.jpg/1920px-2022_Toyota_Corolla_Cross_1.8AT_High_white_interior_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4c/2022_Toyota_Corolla_Cross_1.8AT_High_white_interior_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2022_Toyota_Corolla_Cross_1.8AT_High_white_engine_view_in_Brunei.jpg/1920px-2022_Toyota_Corolla_Cross_1.8AT_High_white_engine_view_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b4/2022_Toyota_Corolla_Cross_1.8AT_High_white_engine_view_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Corolla_Altis_2ZR-FXE.jpg/1920px-Corolla_Altis_2ZR-FXE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/75/Corolla_Altis_2ZR-FXE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Toyota_Corolla_%2845050560571%29.jpg/1920px-Toyota_Corolla_%2845050560571%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Toyota_Corolla_%2845050560571%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Toyota_Corolla_Sport_interior.jpg/1920px-Toyota_Corolla_Sport_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Toyota_Corolla_Sport_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Toyota_Corolla_%2828092514567%29.jpg/1920px-Toyota_Corolla_%2828092514567%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/16/Toyota_Corolla_%2828092514567%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Toyota_Corolla_FX16_interior.jpg/1920px-Toyota_Corolla_FX16_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Toyota_Corolla_FX16_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Toyota_Corolla_%28E10%29_Front_Right_Fender_Badge.jpg/1920px-Toyota_Corolla_%28E10%29_Front_Right_Fender_Badge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Toyota_Corolla_%28E10%29_Front_Right_Fender_Badge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Toyota_Corolla_Sedan_GT_TE71_engine_room.jpg/1920px-Toyota_Corolla_Sedan_GT_TE71_engine_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/13/Toyota_Corolla_Sedan_GT_TE71_engine_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Toyota_Corolla_SR_Hardtop_Coup%C3%A9_-_Caramulo_%2850590682041%29.jpg/1920px-Toyota_Corolla_SR_Hardtop_Coup%C3%A9_-_Caramulo_%2850590682041%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/79/Toyota_Corolla_SR_Hardtop_Coup%C3%A9_-_Caramulo_%2850590682041%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_tire_wheel_of_Toyota_Corolla_4-Door_Sedan_1100_Deluxe_%28KE10F%29.jpg/1920px-The_tire_wheel_of_Toyota_Corolla_4-Door_Sedan_1100_Deluxe_%28KE10F%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b2/The_tire_wheel_of_Toyota_Corolla_4-Door_Sedan_1100_Deluxe_%28KE10F%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://live.staticflickr.com/5107/5564924079_074231bd5f_b.jpg",
+      "fallback": "https://live.staticflickr.com/5107/5564924079_074231bd5f_b.jpg"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://live.staticflickr.com/5266/5846000498_a7e2b43487_b.jpg",
+      "fallback": "https://live.staticflickr.com/5266/5846000498_a7e2b43487_b.jpg"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://live.staticflickr.com/5283/5236078550_c178176491_b.jpg",
+      "fallback": "https://live.staticflickr.com/5283/5236078550_c178176491_b.jpg"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://live.staticflickr.com/5513/10654523923_15ca5fcc3a_b.jpg",
+      "fallback": "https://live.staticflickr.com/5513/10654523923_15ca5fcc3a_b.jpg"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/1987-1989_Toyota_Corolla_GT.jpg/1920px-1987-1989_Toyota_Corolla_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/57/1987-1989_Toyota_Corolla_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/1979-1981_Toyota_Corolla_Sedan_GT.jpg/1920px-1979-1981_Toyota_Corolla_Sedan_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2f/1979-1981_Toyota_Corolla_Sedan_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/1971_Toyota_Corolla_KE25_Coupe_%2823133752453%29.jpg/1920px-1971_Toyota_Corolla_KE25_Coupe_%2823133752453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5a/1971_Toyota_Corolla_KE25_Coupe_%2823133752453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/2026_Toyota_Corolla_Cross_Z_Adventure.jpg/1920px-2026_Toyota_Corolla_Cross_Z_Adventure.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1d/2026_Toyota_Corolla_Cross_Z_Adventure.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/TOYOTA_COROLLA_SEDAN_HYBRID_%28E210%29_China_%288%29.jpg/1920px-TOYOTA_COROLLA_SEDAN_HYBRID_%28E210%29_China_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/97/TOYOTA_COROLLA_SEDAN_HYBRID_%28E210%29_China_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/TOYOTA_COROLLA_SEDAN_HYBRID_%28E210%29_China_%289%29.jpg/1920px-TOYOTA_COROLLA_SEDAN_HYBRID_%28E210%29_China_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3e/TOYOTA_COROLLA_SEDAN_HYBRID_%28E210%29_China_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%28SGP-Singapore%29_Singapore_Police_Force_Toyota_Corolla_Altis_QX747B_2026-03-19.jpg/1920px-%28SGP-Singapore%29_Singapore_Police_Force_Toyota_Corolla_Altis_QX747B_2026-03-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/66/%28SGP-Singapore%29_Singapore_Police_Force_Toyota_Corolla_Altis_QX747B_2026-03-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/2025_Toyota_Corolla_Concept.jpg/1920px-2025_Toyota_Corolla_Concept.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2b/2025_Toyota_Corolla_Concept.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2023-2025_Toyota_GR_Corolla_RZ_rear.jpg/1920px-2023-2025_Toyota_GR_Corolla_RZ_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/66/2023-2025_Toyota_GR_Corolla_RZ_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Toyota_Corolla_Police_front_view_%28March_23%2C_2025%29.jpg/1920px-Toyota_Corolla_Police_front_view_%28March_23%2C_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Toyota_Corolla_Police_front_view_%28March_23%2C_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Toyota_Corolla_Police_rear_view_%28March_23%2C_2025%29.jpg/1920px-Toyota_Corolla_Police_rear_view_%28March_23%2C_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Toyota_Corolla_Police_rear_view_%28March_23%2C_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/2022_Toyota_Corolla_Touring_G.jpg/1920px-2022_Toyota_Corolla_Touring_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/56/2022_Toyota_Corolla_Touring_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/1st_generation_Toyota_Corolla_cutaway_02.jpg/1920px-1st_generation_Toyota_Corolla_cutaway_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/13/1st_generation_Toyota_Corolla_cutaway_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Toyota_Corolla_Cross_Hybrid_Z.jpg/1920px-Toyota_Corolla_Cross_Hybrid_Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Toyota_Corolla_Cross_Hybrid_Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2019-2024_Toyota_Corolla_Hybrid_rear.jpg/1920px-2019-2024_Toyota_Corolla_Hybrid_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/73/2019-2024_Toyota_Corolla_Hybrid_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Toyota_TE27_Corolla_LEVIN_1600_%2824091414131%29.jpg/1920px-Toyota_TE27_Corolla_LEVIN_1600_%2824091414131%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/69/Toyota_TE27_Corolla_LEVIN_1600_%2824091414131%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/San_Joaquin_Delta_Community_College_District_Toyota_Corolla_Police_Car.jpg/1920px-San_Joaquin_Delta_Community_College_District_Toyota_Corolla_Police_Car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f3/San_Joaquin_Delta_Community_College_District_Toyota_Corolla_Police_Car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Toyota_Corolla_Police_car_%28front%29%2C_Dongguan%2C_23_June_2024.jpg/1920px-Toyota_Corolla_Police_car_%28front%29%2C_Dongguan%2C_23_June_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Toyota_Corolla_Police_car_%28front%29%2C_Dongguan%2C_23_June_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Toyota_Corolla_Police_car_%28rear%29%2C_Dongguan%2C_23_June_2024.jpg/1920px-Toyota_Corolla_Police_car_%28rear%29%2C_Dongguan%2C_23_June_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Toyota_Corolla_Police_car_%28rear%29%2C_Dongguan%2C_23_June_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/TOYOTA_COROLLA_%28E180%29_China_%286%29.jpg/1920px-TOYOTA_COROLLA_%28E180%29_China_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f1/TOYOTA_COROLLA_%28E180%29_China_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2023_Toyota_Corolla_Hybrid_%28E210%29_hatchback_IMG_9877.jpg/1920px-2023_Toyota_Corolla_Hybrid_%28E210%29_hatchback_IMG_9877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1e/2023_Toyota_Corolla_Hybrid_%28E210%29_hatchback_IMG_9877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2023_Toyota_Corolla_Hybrid_%28E210%29_hatchback_IMG_9884.jpg/1920px-2023_Toyota_Corolla_Hybrid_%28E210%29_hatchback_IMG_9884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a5/2023_Toyota_Corolla_Hybrid_%28E210%29_hatchback_IMG_9884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9874.jpg/1920px-2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/01/2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9888.jpg/1920px-2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/18/2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Toyota_Corolla_Police_car_front%2C_Dongguan%2C_China_1_May_2024.jpg/1920px-Toyota_Corolla_Police_car_front%2C_Dongguan%2C_China_1_May_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/78/Toyota_Corolla_Police_car_front%2C_Dongguan%2C_China_1_May_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Toyota_Corolla_Police_car_rear%2C_Dongguan%2C_China_1_May_2024.jpg/1920px-Toyota_Corolla_Police_car_rear%2C_Dongguan%2C_China_1_May_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Toyota_Corolla_Police_car_rear%2C_Dongguan%2C_China_1_May_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Toyota_KE35_Corolla_30_HARDTOP_1200_SL_%28No.193%29_-_Toyota_TE27_Corolla_LEVIN_1600_%28No.195%29_%2824042811305%29.jpg/1920px-Toyota_KE35_Corolla_30_HARDTOP_1200_SL_%28No.193%29_-_Toyota_TE27_Corolla_LEVIN_1600_%28No.195%29_%2824042811305%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/27/Toyota_KE35_Corolla_30_HARDTOP_1200_SL_%28No.193%29_-_Toyota_TE27_Corolla_LEVIN_1600_%28No.195%29_%2824042811305%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Toyota_KE35_Corolla_30_HARDTOP_1200_SL_%28No.193%29_-_Toyota_TE27_Corolla_LEVIN_1600_%28No.195%29_%2824042811355%29.jpg/1920px-Toyota_KE35_Corolla_30_HARDTOP_1200_SL_%28No.193%29_-_Toyota_TE27_Corolla_LEVIN_1600_%28No.195%29_%2824042811355%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Toyota_KE35_Corolla_30_HARDTOP_1200_SL_%28No.193%29_-_Toyota_TE27_Corolla_LEVIN_1600_%28No.195%29_%2824042811355%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Volkswagen_ABA-1KAXX_Golf_GTI_%28No.269%29_-_Toyota_A-TE31_Corolla_1600_Hi-Deluxe_4door_%28%28No.270%29_%2824042811143%29.jpg/1920px-Volkswagen_ABA-1KAXX_Golf_GTI_%28No.269%29_-_Toyota_A-TE31_Corolla_1600_Hi-Deluxe_4door_%28%28No.270%29_%2824042811143%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/40/Volkswagen_ABA-1KAXX_Golf_GTI_%28No.269%29_-_Toyota_A-TE31_Corolla_1600_Hi-Deluxe_4door_%28%28No.270%29_%2824042811143%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Volkswagen_ABA-1KAXX_Golf_GTI_%28No.269%29_-_Toyota_A-TE31_Corolla_1600_Hi-Deluxe_4door_%28%28No.270%29_%2824042811184%29.jpg/1920px-Volkswagen_ABA-1KAXX_Golf_GTI_%28No.269%29_-_Toyota_A-TE31_Corolla_1600_Hi-Deluxe_4door_%28%28No.270%29_%2824042811184%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Volkswagen_ABA-1KAXX_Golf_GTI_%28No.269%29_-_Toyota_A-TE31_Corolla_1600_Hi-Deluxe_4door_%28%28No.270%29_%2824042811184%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Toyota_TE20_Corolla_1400_DELUXE_%2824042110135%29.jpg/1920px-Toyota_TE20_Corolla_1400_DELUXE_%2824042110135%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Toyota_TE20_Corolla_1400_DELUXE_%2824042110135%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "2026年型トヨタ・カローラ 初公開！レビューセッション",
+  "hashtags": [
+    "#トヨタカローラ",
+    "#Corolla",
+    "#ToyotaCorolla",
+    "#Toyota",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Daniel Lu (User:dllu) (Wikimedia Commons): CC BY-SA 4.0",
+    "Dinkun Chen (Wikimedia Commons): CC BY-SA 4.0 ×6",
+    "Oq10pass (Wikimedia Commons): CC0",
+    "Suzuki-Ham (Wikimedia Commons): CC BY-SA 4.0",
+    "Nissangeniss (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Ethan Llamas (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Petar Milošević (Wikimedia Commons): CC BY 4.0",
+    "01x07x2022000 (Wikimedia Commons): CC0",
+    "SF-R (Wikimedia Commons): CC BY-SA 4.0",
+    "AIMHO'S REBELLION 8490s (Wikimedia Commons): CC BY-SA 4.0 ×3",
+    "Thitichai R (Wikimedia Commons): CC BY-SA 4.0",
+    "FotoSleuth (Wikimedia Commons): CC BY 2.0 ×2",
+    "TTTNIS (Wikimedia Commons): CC0 ×11",
+    "Guyon (Wikimedia Commons): CC BY 4.0",
+    "Ya Lah Media (Wikimedia Commons): CC BY-SA 4.0",
+    "Freggs (Wikimedia Commons): CC BY-SA 2.0",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC BY-SA 4.0",
+    "dave_7 (Flickr): CC BY 2.0",
+    "nakhon100 (Flickr): CC BY 2.0",
+    "MSVG (Flickr): CC BY 2.0",
+    "charles cars (Flickr): CC BY 2.0",
+    "Sicnag (Wikimedia Commons): CC BY 2.0",
+    "S5A-0043 (Wikimedia Commons): CC BY 4.0",
+    "茅野ふたば (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "先従隗始 (Wikimedia Commons): CC0 ×6",
+    "TaurusEmerald (Wikimedia Commons): CC BY-SA 4.0",
+    "メイド理世 (Wikimedia Commons): CC BY-SA 4.0 ×4",
+    "Alexander-93 (Wikimedia Commons): CC BY-SA 4.0 ×4",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-BqTHcg0QAQM/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "BqTHcg0QAQM",
+  "youtube": {
+    "queueId": "BqTHcg0QAQM",
+    "title": "2026年型トヨタ・カローラ 初公開！レビューセッション",
+    "tags": [
+      "トヨタカローラ",
+      "Corolla",
+      "ToyotaCorolla",
+      "Toyota",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-10T09:00:00Z"
+  }
+}
