@@ -275,14 +275,16 @@
    "title": "ついに公開！2026年型トヨタ・カローラ 完全初公開レビュー｜誰も知らなかった衝撃の真実",
    "url": "https://www.youtube.com/watch?v=BqTHcg0QAQM",
    "durationSec": 641,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-10T09:00:00Z",
    "refPublished": null,
    "job": "yt-BqTHcg0QAQM",
    "startedAt": "2026-12-08T18:54:40+00:00",
    "car": "Toyota Corolla",
    "myTitle": "2026年型トヨタ・カローラ 初公開！レビューセッション",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-BqTHcg0QAQM",
+   "madeAt": "2026-12-08T19:25:50.930695+00:00"
   },
   {
    "id": "EE6DVrNmB58",
