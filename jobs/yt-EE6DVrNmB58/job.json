@@ -1,0 +1,687 @@
+{
+  "version": 1,
+  "title": "トヨタ シエンタ",
+  "tagline": "",
+  "vehicleType": "sedan",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "トヨタ シエンタ",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%28TWN-Taipei_City%29_NICE_Taxi_Toyota_Sienta_TDV-1598_2026-12-02.jpg/1920px-%28TWN-Taipei_City%29_NICE_Taxi_Toyota_Sienta_TDV-1598_2026-12-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/dd/%28TWN-Taipei_City%29_NICE_Taxi_Toyota_Sienta_TDV-1598_2026-12-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2024_Toyota_Sienta_XP210_interior.jpg/1920px-2024_Toyota_Sienta_XP210_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e2/2024_Toyota_Sienta_XP210_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/The_tire_wheel_of_Toyota_Sienta_G_7-Seater_%285BA-MXPC10G-MWXQB%29.jpg/1920px-The_tire_wheel_of_Toyota_Sienta_G_7-Seater_%285BA-MXPC10G-MWXQB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/38/The_tire_wheel_of_Toyota_Sienta_G_7-Seater_%285BA-MXPC10G-MWXQB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_tire_wheel_of_Toyota_Sienta_X_2WD%E3%83%BB7-Seater_%285BA-MCPC10C-MWXUB%29.jpg/1920px-The_tire_wheel_of_Toyota_Sienta_X_2WD%E3%83%BB7-Seater_%285BA-MCPC10C-MWXUB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/37/The_tire_wheel_of_Toyota_Sienta_X_2WD%E3%83%BB7-Seater_%285BA-MCPC10C-MWXUB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/The_interior_of_Toyota_Sienta_HYBRID_Z_2WD%E3%83%BB7-Seater_%286AA-MXPL10G-MWXUB%29.jpg/1920px-The_interior_of_Toyota_Sienta_HYBRID_Z_2WD%E3%83%BB7-Seater_%286AA-MXPL10G-MWXUB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f0/The_interior_of_Toyota_Sienta_HYBRID_Z_2WD%E3%83%BB7-Seater_%286AA-MXPL10G-MWXUB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/The_rearview_of_Toyota_Sienta_HYBRID_Z_2WD%E3%83%BB7-Seater_%286AA-MXPL10G-MWXUB%29_with_her_trunk_open.jpg/1920px-The_rearview_of_Toyota_Sienta_HYBRID_Z_2WD%E3%83%BB7-Seater_%286AA-MXPL10G-MWXUB%29_with_her_trunk_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6a/The_rearview_of_Toyota_Sienta_HYBRID_Z_2WD%E3%83%BB7-Seater_%286AA-MXPL10G-MWXUB%29_with_her_trunk_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/The_tire_wheel_of_Toyota_Sienta_HYBRID_Z_2WD%E3%83%BB7-Seater_%286AA-MXPL10G-MWXUB%29.jpg/1920px-The_tire_wheel_of_Toyota_Sienta_HYBRID_Z_2WD%E3%83%BB7-Seater_%286AA-MXPL10G-MWXUB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b5/The_tire_wheel_of_Toyota_Sienta_HYBRID_Z_2WD%E3%83%BB7-Seater_%286AA-MXPL10G-MWXUB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/The_trunkroom_of_Toyota_Sienta_HYBRID_Z_2WD%E3%83%BB7-Seater_%286AA-MXPL10G-MWXUB%29.jpg/1920px-The_trunkroom_of_Toyota_Sienta_HYBRID_Z_2WD%E3%83%BB7-Seater_%286AA-MXPL10G-MWXUB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f3/The_trunkroom_of_Toyota_Sienta_HYBRID_Z_2WD%E3%83%BB7-Seater_%286AA-MXPL10G-MWXUB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/The_tire_wheel_of_Toyota_SIENTA_Z_2WD%E3%83%BB7-Seater_%285BA-MXPC10G-MWXUB%29.jpg/1920px-The_tire_wheel_of_Toyota_SIENTA_Z_2WD%E3%83%BB7-Seater_%285BA-MXPC10G-MWXUB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/32/The_tire_wheel_of_Toyota_SIENTA_Z_2WD%E3%83%BB7-Seater_%285BA-MXPC10G-MWXUB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/The_tire_wheel_of_Toyota_Sienta_G_GLAMPER_%28DBA-NSP170G-MWXQB-Z%29.jpg/1920px-The_tire_wheel_of_Toyota_Sienta_G_GLAMPER_%28DBA-NSP170G-MWXQB-Z%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/75/The_tire_wheel_of_Toyota_Sienta_G_GLAMPER_%28DBA-NSP170G-MWXQB-Z%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Toyota_SIENTA_Welcab_ver.Wheelchair_type_III_%28DBA-NSP172G-VQTWXN%29.jpg/1920px-Toyota_SIENTA_Welcab_ver.Wheelchair_type_III_%28DBA-NSP172G-VQTWXN%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Toyota_SIENTA_Welcab_ver.Wheelchair_type_III_%28DBA-NSP172G-VQTWXN%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/The_interior_of_Toyota_SIENTA_G_Cuero_%28DBA-NSP170G-MWXUB%29.jpg/1920px-The_interior_of_Toyota_SIENTA_G_Cuero_%28DBA-NSP170G-MWXUB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9b/The_interior_of_Toyota_SIENTA_G_Cuero_%28DBA-NSP170G-MWXUB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Toyota_SIENTA_FUNBASE_G_%28DBA-NSP170G-MNXQB%29_interior.jpg/1920px-Toyota_SIENTA_FUNBASE_G_%28DBA-NSP170G-MNXQB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/68/Toyota_SIENTA_FUNBASE_G_%28DBA-NSP170G-MNXQB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Toyota_SIENTA_HYBRID_G_Cuero_%286AA-NHP170G-MWXUB%29_interior.jpg/1920px-Toyota_SIENTA_HYBRID_G_Cuero_%286AA-NHP170G-MWXUB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Toyota_SIENTA_HYBRID_G_Cuero_%286AA-NHP170G-MWXUB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/The_tire_wheel_of_Toyota_SIENTA_HYBRID_G%22Cuero%22_%28DAA-NHP170G-MWXQB-C%29.jpg/1920px-The_tire_wheel_of_Toyota_SIENTA_HYBRID_G%22Cuero%22_%28DAA-NHP170G-MWXQB-C%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/29/The_tire_wheel_of_Toyota_SIENTA_HYBRID_G%22Cuero%22_%28DAA-NHP170G-MWXQB-C%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Toyota_SIENTA_Welcab_ver.Wheelchair_type_III_%28DBA-NSP172G-VQTWXN%29_%281%29.jpg/1920px-Toyota_SIENTA_Welcab_ver.Wheelchair_type_III_%28DBA-NSP172G-VQTWXN%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/64/Toyota_SIENTA_Welcab_ver.Wheelchair_type_III_%28DBA-NSP172G-VQTWXN%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/The_tire_wheel_of_Toyota_SIENTA_G%22Cuero%22_%28DBA-NSP170G-MWXQB-C%29.jpg/1920px-The_tire_wheel_of_Toyota_SIENTA_G%22Cuero%22_%28DBA-NSP170G-MWXQB-C%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2f/The_tire_wheel_of_Toyota_SIENTA_G%22Cuero%22_%28DBA-NSP170G-MWXQB-C%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/The_tire_wheel_of_Toyota_SIENTA_G_Cuero_%28DBA-NSP170G-MWXUB%29.jpg/1920px-The_tire_wheel_of_Toyota_SIENTA_G_Cuero_%28DBA-NSP170G-MWXUB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_tire_wheel_of_Toyota_SIENTA_G_Cuero_%28DBA-NSP170G-MWXUB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/The_trunkroom_of_Toyota_SIENTA_HYBRID_FUNBASE_G_%286AA-NHP170G-MNXQB%29.jpg/1920px-The_trunkroom_of_Toyota_SIENTA_HYBRID_FUNBASE_G_%286AA-NHP170G-MNXQB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/19/The_trunkroom_of_Toyota_SIENTA_HYBRID_FUNBASE_G_%286AA-NHP170G-MNXQB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Toyota_SIENTA_G_Wheelchair_version_%28Type_I%29%22passenger_seat_with_second_seat%22_%28DBA-NSP172G-MNXQB%29_front.jpg/1920px-Toyota_SIENTA_G_Wheelchair_version_%28Type_I%29%22passenger_seat_with_second_seat%22_%28DBA-NSP172G-MNXQB%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/88/Toyota_SIENTA_G_Wheelchair_version_%28Type_I%29%22passenger_seat_with_second_seat%22_%28DBA-NSP172G-MNXQB%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Toyota_SIENTA_G_Wheelchair_version_%28Type_I%29%22passenger_seat_with_second_seat%22_%28DBA-NSP172G-MNXQB%29_left.jpg/1920px-Toyota_SIENTA_G_Wheelchair_version_%28Type_I%29%22passenger_seat_with_second_seat%22_%28DBA-NSP172G-MNXQB%29_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/31/Toyota_SIENTA_G_Wheelchair_version_%28Type_I%29%22passenger_seat_with_second_seat%22_%28DBA-NSP172G-MNXQB%29_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Toyota_SIENTA_HYBRID_FUNBASE_G_%286AA-NHP170G-MNXQB%29_interior.jpg/1920px-Toyota_SIENTA_HYBRID_FUNBASE_G_%286AA-NHP170G-MNXQB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Toyota_SIENTA_HYBRID_FUNBASE_G_%286AA-NHP170G-MNXQB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Toyota_SIENTA_HYBRID_G%22Cuero%22_%28DAA-NHP170G-MWXQB-C%29_interior.jpg/1920px-Toyota_SIENTA_HYBRID_G%22Cuero%22_%28DAA-NHP170G-MWXQB-C%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/72/Toyota_SIENTA_HYBRID_G%22Cuero%22_%28DAA-NHP170G-MWXQB-C%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Toyota_Sienta_G_GLAMPER_%28DBA-NSP170G-MWXQB-Z%29_interior.jpg/1920px-Toyota_Sienta_G_GLAMPER_%28DBA-NSP170G-MWXQB-Z%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/97/Toyota_Sienta_G_GLAMPER_%28DBA-NSP170G-MWXQB-Z%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Toyota_SIENTA_G_Wheelchair_version_%28Type_I%29%22passenger_seat_with_second_seat%22_%28DBA-NSP172G-MNXQB%29_rear.jpg/1920px-Toyota_SIENTA_G_Wheelchair_version_%28Type_I%29%22passenger_seat_with_second_seat%22_%28DBA-NSP172G-MNXQB%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/44/Toyota_SIENTA_G_Wheelchair_version_%28Type_I%29%22passenger_seat_with_second_seat%22_%28DBA-NSP172G-MNXQB%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Toyota_SIENTA_G_Cuero_2WD_%28DBA-NSP170G-MWXUB%29_interior.jpg/1920px-Toyota_SIENTA_G_Cuero_2WD_%28DBA-NSP170G-MWXUB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Toyota_SIENTA_G_Cuero_2WD_%28DBA-NSP170G-MWXUB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Toyota_Sienta_TNGA_%28XP210%29_hybrid_in_Singapore_%2813_July_%2724%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/01/Toyota_Sienta_TNGA_%28XP210%29_hybrid_in_Singapore_%2813_July_%2724%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Toyota_Sienta_G_%28NSP17%EF%BC%90G%29_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/55/Toyota_Sienta_G_%28NSP17%EF%BC%90G%29_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Toyota_Sienta_HEV_Z_%2725_%283%29.jpg/1920px-Toyota_Sienta_HEV_Z_%2725_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/59/Toyota_Sienta_HEV_Z_%2725_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Toyota_Sienta_HEV_Z_%2725_%284%29.jpg/1920px-Toyota_Sienta_HEV_Z_%2725_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/10/Toyota_Sienta_HEV_Z_%2725_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/TOYOTA_SIENTA_%28XP170%29_HONG_KONG.jpg/1920px-TOYOTA_SIENTA_%28XP170%29_HONG_KONG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/62/TOYOTA_SIENTA_%28XP170%29_HONG_KONG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/TOYOTA_SIENTA_%28XP170%29_HONG_KONG_%282%29.jpg/1920px-TOYOTA_SIENTA_%28XP170%29_HONG_KONG_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/dd/TOYOTA_SIENTA_%28XP170%29_HONG_KONG_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Toyota_Sienta_%28XP170%29%2C_Taiwan_2026.jpg/1920px-Toyota_Sienta_%28XP170%29%2C_Taiwan_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/51/Toyota_Sienta_%28XP170%29%2C_Taiwan_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/TOYOTA_SIENTA_%28XP80%29_HONG_KONG.jpg/1920px-TOYOTA_SIENTA_%28XP80%29_HONG_KONG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/99/TOYOTA_SIENTA_%28XP80%29_HONG_KONG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/TOYOTA_SIENTA_%28XP80%29_HONG_KONG_%282%29.jpg/1920px-TOYOTA_SIENTA_%28XP80%29_HONG_KONG_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7c/TOYOTA_SIENTA_%28XP80%29_HONG_KONG_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Moscow%2C_Toyota_Sienta_%28XP80%2C_2003%29%2C_Aug_2025_04.jpg/1920px-Moscow%2C_Toyota_Sienta_%28XP80%2C_2003%29%2C_Aug_2025_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Moscow%2C_Toyota_Sienta_%28XP80%2C_2003%29%2C_Aug_2025_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Moscow%2C_Toyota_Sienta_%28XP80%2C_2003%29%2C_Aug_2025_05.jpg/1920px-Moscow%2C_Toyota_Sienta_%28XP80%2C_2003%29%2C_Aug_2025_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Moscow%2C_Toyota_Sienta_%28XP80%2C_2003%29%2C_Aug_2025_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Moscow%2C_Toyota_Sienta_%28XP80%2C_2003%29%2C_Aug_2025_01.jpg/1920px-Moscow%2C_Toyota_Sienta_%28XP80%2C_2003%29%2C_Aug_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Moscow%2C_Toyota_Sienta_%28XP80%2C_2003%29%2C_Aug_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Moscow%2C_Toyota_Sienta_%28XP80%2C_2003%29%2C_Aug_2025_02.jpg/1920px-Moscow%2C_Toyota_Sienta_%28XP80%2C_2003%29%2C_Aug_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Moscow%2C_Toyota_Sienta_%28XP80%2C_2003%29%2C_Aug_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/3rd_generation_Toyota_Sienta.jpg/1920px-3rd_generation_Toyota_Sienta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/dd/3rd_generation_Toyota_Sienta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Toyota_Sienta_XP80_Light_Yellow_%287%29.jpg/1920px-Toyota_Sienta_XP80_Light_Yellow_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Toyota_Sienta_XP80_Light_Yellow_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Toyota_Sienta_XP80_Light_Yellow_%288%29.jpg/1920px-Toyota_Sienta_XP80_Light_Yellow_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Toyota_Sienta_XP80_Light_Yellow_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Toyota_Sienta_X_Limited_in_Silver_Mica_Metallic%2C_front_right_%28first_facelift_NCP81G%29.jpg/1920px-Toyota_Sienta_X_Limited_in_Silver_Mica_Metallic%2C_front_right_%28first_facelift_NCP81G%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Toyota_Sienta_X_Limited_in_Silver_Mica_Metallic%2C_front_right_%28first_facelift_NCP81G%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Toyota_Sienta_X_in_Aqua_Mica_Metallic%2C_rear_right.jpg/1920px-Toyota_Sienta_X_in_Aqua_Mica_Metallic%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Toyota_Sienta_X_in_Aqua_Mica_Metallic%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/2023_Toyota_Sienta_Hybrid_Z_in_Grayish_Blue_x_Dark_Gray%2C_front_right.jpg/1920px-2023_Toyota_Sienta_Hybrid_Z_in_Grayish_Blue_x_Dark_Gray%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e7/2023_Toyota_Sienta_Hybrid_Z_in_Grayish_Blue_x_Dark_Gray%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2023_Toyota_Sienta_Hybrid_Z_in_Grayish_Blue_x_Dark_Gray%2C_rear_right.jpg/1920px-2023_Toyota_Sienta_Hybrid_Z_in_Grayish_Blue_x_Dark_Gray%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2023_Toyota_Sienta_Hybrid_Z_in_Grayish_Blue_x_Dark_Gray%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Toyota_Sienta_Z_Hybrid_in_Urban_Khaki%2C_rear_left.jpg/1920px-Toyota_Sienta_Z_Hybrid_in_Urban_Khaki%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Toyota_Sienta_Z_Hybrid_in_Urban_Khaki%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2018-2022_Toyota_Sienta_G_Cuero.jpg/1920px-2018-2022_Toyota_Sienta_G_Cuero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c2/2018-2022_Toyota_Sienta_G_Cuero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2018-2022_Toyota_Sienta_G_Cuero_rear.jpg/1920px-2018-2022_Toyota_Sienta_G_Cuero_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/44/2018-2022_Toyota_Sienta_G_Cuero_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2022_Toyota_Sienta_Hybrid_Z.jpg/1920px-2022_Toyota_Sienta_Hybrid_Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a5/2022_Toyota_Sienta_Hybrid_Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/2022_Toyota_Sienta_Hybrid_Z_rear.jpg/1920px-2022_Toyota_Sienta_Hybrid_Z_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c6/2022_Toyota_Sienta_Hybrid_Z_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Toyota_Sienta_%2853402708111%29.jpg/1920px-Toyota_Sienta_%2853402708111%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Toyota_Sienta_%2853402708111%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Toyota_Sienta_%2853401420723%29.jpg/1920px-Toyota_Sienta_%2853401420723%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Toyota_Sienta_%2853401420723%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Toyota_Sienta_%2853401663185%29.jpg/1920px-Toyota_Sienta_%2853401663185%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/97/Toyota_Sienta_%2853401663185%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2022_Toyota_Sienta_Z_1.5_5BA-MXPC10G_%2820220823%29.jpg/1920px-2022_Toyota_Sienta_Z_1.5_5BA-MXPC10G_%2820220823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/01/2022_Toyota_Sienta_Z_1.5_5BA-MXPC10G_%2820220823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Toyota_Sienta_Ria.jpg/1920px-Toyota_Sienta_Ria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/43/Toyota_Sienta_Ria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Toyota_Sienta_%2836780189513%29.jpg/1920px-Toyota_Sienta_%2836780189513%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/30/Toyota_Sienta_%2836780189513%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/TOYOTA_SIENTA_%282nd%29.jpg/1920px-TOYOTA_SIENTA_%282nd%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5e/TOYOTA_SIENTA_%282nd%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Toyota_Sienta_XP80_Light_Yellow_%289%29.jpg/1920px-Toyota_Sienta_XP80_Light_Yellow_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Toyota_Sienta_XP80_Light_Yellow_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Toyota_Sienta_XP80_Light_Yellow_%284%29.jpg/1920px-Toyota_Sienta_XP80_Light_Yellow_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Toyota_Sienta_XP80_Light_Yellow_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "シエンタ vs ノア 2026年モデル 購入決定版!",
+  "hashtags": [
+    "#トヨタシエンタ",
+    "#ToyotaSienta",
+    "#HondaToyotaSienta",
+    "#Honda",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "S5A-0043 (Wikimedia Commons): CC BY 4.0",
+    "User3204 (Wikimedia Commons): CC BY-SA 4.0",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC BY-SA 4.0 ×24",
+    "Firzafp (Wikimedia Commons): CC BY 4.0",
+    "DY5W-sport (Wikimedia Commons): CC BY-SA 4.0",
+    "Oq10pass (Wikimedia Commons): CC0 ×2",
+    "Dinkun Chen (Wikimedia Commons): CC BY-SA 4.0 ×4",
+    "Cars in Taiwan (Wikimedia Commons): CC BY 4.0",
+    "Retired electrician (Wikimedia Commons): CC0 ×4",
+    "TTTNIS (Wikimedia Commons): CC0 ×5",
+    "Damian B Oh (Wikimedia Commons): CC BY-SA 4.0 ×4",
+    "Mr.choppers (Wikimedia Commons): CC BY-SA 4.0, CC BY-SA 3.0 ×4",
+    "othree (Wikimedia Commons): CC BY 2.0 ×3",
+    "オーバードライブ83 (Wikimedia Commons): CC BY-SA 4.0",
+    "Rebirth10 (Wikimedia Commons): CC BY-SA 4.0",
+    "TuRbO_J (Wikimedia Commons): CC BY 2.0",
+    "根川孝太郎 (Kotaro Negawa) (Wikimedia Commons): CC BY-SA 4.0",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-EE6DVrNmB58/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "EE6DVrNmB58",
+  "youtube": {
+    "queueId": "EE6DVrNmB58",
+    "title": "シエンタ vs ノア 2026年モデル 購入決定版!",
+    "tags": [
+      "トヨタシエンタ",
+      "ToyotaSienta",
+      "HondaToyotaSienta",
+      "Honda",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-11T09:00:00Z"
+  }
+}
