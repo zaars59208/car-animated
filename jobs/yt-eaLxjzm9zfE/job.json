@@ -1,0 +1,682 @@
+{
+  "version": 1,
+  "title": "トヨタ ヴォクシー",
+  "tagline": "",
+  "vehicleType": "sedan",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "トヨタ ヴォクシー",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/TOYOTA_VOXY_HYBRID_%28R90%29_MACAU_%283%29.jpg/1920px-TOYOTA_VOXY_HYBRID_%28R90%29_MACAU_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/64/TOYOTA_VOXY_HYBRID_%28R90%29_MACAU_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2022_Toyota_Voxy_2.0_MZRA90R_M20A-FKS_engine_%2820220317%29.jpg/1920px-2022_Toyota_Voxy_2.0_MZRA90R_M20A-FKS_engine_%2820220317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2e/2022_Toyota_Voxy_2.0_MZRA90R_M20A-FKS_engine_%2820220317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Toyota_Voxy_R80_interior.jpg/1920px-Toyota_Voxy_R80_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Toyota_Voxy_R80_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2022_Toyota_Voxy_%28Indonesia%29_interior.jpg/1920px-2022_Toyota_Voxy_%28Indonesia%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bf/2022_Toyota_Voxy_%28Indonesia%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Toyota_VOXY_HYBRID_S-G_2WD_%286AA-ZWR90W-BPXSB%29_interior.jpg/1920px-Toyota_VOXY_HYBRID_S-G_2WD_%286AA-ZWR90W-BPXSB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Toyota_VOXY_HYBRID_S-G_2WD_%286AA-ZWR90W-BPXSB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/The_interior_of_Toyota_VOXY_HYBRID_S-G_2WD%E3%83%BB7-Seater_%286AA-ZWR90W-BPXSB%29.jpg/1920px-The_interior_of_Toyota_VOXY_HYBRID_S-G_2WD%E3%83%BB7-Seater_%286AA-ZWR90W-BPXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/52/The_interior_of_Toyota_VOXY_HYBRID_S-G_2WD%E3%83%BB7-Seater_%286AA-ZWR90W-BPXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Toyota_VOXY_S-Z_2WD_%286BA-MZRA90W-BPXRH%29_interior.jpg/1920px-Toyota_VOXY_S-Z_2WD_%286BA-MZRA90W-BPXRH%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/72/Toyota_VOXY_S-Z_2WD_%286BA-MZRA90W-BPXRH%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/The_tire_wheel_of_Toyota_VOXY_ZS%22GR_SPORT%22_%28DBA-ZRR80W-VLJBXSB%29.jpg/1920px-The_tire_wheel_of_Toyota_VOXY_ZS%22GR_SPORT%22_%28DBA-ZRR80W-VLJBXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/05/The_tire_wheel_of_Toyota_VOXY_ZS%22GR_SPORT%22_%28DBA-ZRR80W-VLJBXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Toyota_VOXY_ZS_%28DBA-ZRR80W-BPXSP%29_interior.jpg/1920px-Toyota_VOXY_ZS_%28DBA-ZRR80W-BPXSP%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Toyota_VOXY_ZS_%28DBA-ZRR80W-BPXSP%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/The_interior_of_Toyota_DAA-ZWR80W-BPXSB_VOXY_HYBRID_ZS.jpg/1920px-The_interior_of_Toyota_DAA-ZWR80W-BPXSB_VOXY_HYBRID_ZS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/09/The_interior_of_Toyota_DAA-ZWR80W-BPXSB_VOXY_HYBRID_ZS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Toyota_VOXY_HYBRID_ZS_%28DAA-ZWR80W-BPXSB%29_interior.jpg/1920px-Toyota_VOXY_HYBRID_ZS_%28DAA-ZWR80W-BPXSB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/be/Toyota_VOXY_HYBRID_ZS_%28DAA-ZWR80W-BPXSB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/The_interior_of_Toyota_VOXY_HYBRID_ZS_%28DAA-ZWR80W-BPXSB%29.jpg/1920px-The_interior_of_Toyota_VOXY_HYBRID_ZS_%28DAA-ZWR80W-BPXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f4/The_interior_of_Toyota_VOXY_HYBRID_ZS_%28DAA-ZWR80W-BPXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Toyota_Voxy_Hybrid_%282014%29_%2853325705692%29.jpg/1920px-Toyota_Voxy_Hybrid_%282014%29_%2853325705692%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Toyota_Voxy_Hybrid_%282014%29_%2853325705692%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Toyota_Voxy_Hybrid_%282014%29_%2853326806788%29.jpg/1920px-Toyota_Voxy_Hybrid_%282014%29_%2853326806788%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Toyota_Voxy_Hybrid_%282014%29_%2853326806788%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/2020_Toyota_Voxy_2.0_ZRR80R_3ZR-FAE_engine_%2820201113%29.jpg/1920px-2020_Toyota_Voxy_2.0_ZRR80R_3ZR-FAE_engine_%2820201113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/db/2020_Toyota_Voxy_2.0_ZRR80R_3ZR-FAE_engine_%2820201113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/2020_Toyota_Voxy_2.0_ZRR80R_interior_%2820201113%29.jpg/1920px-2020_Toyota_Voxy_2.0_ZRR80R_interior_%2820201113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/58/2020_Toyota_Voxy_2.0_ZRR80R_interior_%2820201113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Toyota_LiteAce_Noah_%2825318482066%29.jpg/1920px-Toyota_LiteAce_Noah_%2825318482066%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/82/Toyota_LiteAce_Noah_%2825318482066%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Toyota_Noah_R80_interior.jpg/1920px-Toyota_Noah_R80_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/10/Toyota_Noah_R80_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/The_alloy_wheel_of_Toyota_NOAH_Z_2WD_%286BA-MZRA90W-APXQH%29.jpg/1920px-The_alloy_wheel_of_Toyota_NOAH_Z_2WD_%286BA-MZRA90W-APXQH%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/08/The_alloy_wheel_of_Toyota_NOAH_Z_2WD_%286BA-MZRA90W-APXQH%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Toyota_NOAH_Z_2WD_%286BA-MZRA90W-APXQH%29_interior.jpg/1920px-Toyota_NOAH_Z_2WD_%286BA-MZRA90W-APXQH%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/52/Toyota_NOAH_Z_2WD_%286BA-MZRA90W-APXQH%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Toyota_NOAH_HYBRID_S-Z_2WD_%286AA-ZWR90W-APXRB%29_interior.jpg/1920px-Toyota_NOAH_HYBRID_S-Z_2WD_%286AA-ZWR90W-APXRB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Toyota_NOAH_HYBRID_S-Z_2WD_%286AA-ZWR90W-APXRB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_tire_wheel_of_Toyota_NOAH_Z_2WD_%286BA-MZRA90W-APXQH%29.jpg/1920px-The_tire_wheel_of_Toyota_NOAH_Z_2WD_%286BA-MZRA90W-APXQH%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0e/The_tire_wheel_of_Toyota_NOAH_Z_2WD_%286BA-MZRA90W-APXQH%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Toyota_LITEACE_NOAH_G_Special-Roof.jpg/1920px-Toyota_LITEACE_NOAH_G_Special-Roof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/20/Toyota_LITEACE_NOAH_G_Special-Roof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/The_tire_wheel_of_Toyota_NOAH_X_2WD_8-Seater_%28DBA-ZRR80G-ARXEP%29.jpg/1920px-The_tire_wheel_of_Toyota_NOAH_X_2WD_8-Seater_%28DBA-ZRR80G-ARXEP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c6/The_tire_wheel_of_Toyota_NOAH_X_2WD_8-Seater_%28DBA-ZRR80G-ARXEP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/The_tire_wheel_of_Toyota_NOAH_HYBRID_Si_%28ZWR80W%29.jpg/1920px-The_tire_wheel_of_Toyota_NOAH_HYBRID_Si_%28ZWR80W%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d8/The_tire_wheel_of_Toyota_NOAH_HYBRID_Si_%28ZWR80W%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/The_interior_of_Toyota_NOAH_HYBRID_Si_%28DAA-ZWR80W-APXSB%29_with_MODELLISTA_PARTS.jpg/1920px-The_interior_of_Toyota_NOAH_HYBRID_Si_%28DAA-ZWR80W-APXSB%29_with_MODELLISTA_PARTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6c/The_interior_of_Toyota_NOAH_HYBRID_Si_%28DAA-ZWR80W-APXSB%29_with_MODELLISTA_PARTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/The_badge_of_Toyota_NOAH_Si%22GR_SPORT%22_%28DBA-ZRR80W-VLJBXSA%29.jpg/1920px-The_badge_of_Toyota_NOAH_Si%22GR_SPORT%22_%28DBA-ZRR80W-VLJBXSA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bf/The_badge_of_Toyota_NOAH_Si%22GR_SPORT%22_%28DBA-ZRR80W-VLJBXSA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Toyota_NOAH_HYBRID_Si_%28DAA-ZWR80W%29_interior.jpg/1920px-Toyota_NOAH_HYBRID_Si_%28DAA-ZWR80W%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Toyota_NOAH_HYBRID_Si_%28DAA-ZWR80W%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/The_tire_wheel_of_Toyota_NOAH_Si_%28DBA-ZRR80W-APXSP%29.jpg/1920px-The_tire_wheel_of_Toyota_NOAH_Si_%28DBA-ZRR80W-APXSP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4e/The_tire_wheel_of_Toyota_NOAH_Si_%28DBA-ZRR80W-APXSP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Toyota_NOAH_HYBRID_Si_%28DAA-ZWR80W-APXSB%29_interior.jpg/1920px-Toyota_NOAH_HYBRID_Si_%28DAA-ZWR80W-APXSB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/65/Toyota_NOAH_HYBRID_Si_%28DAA-ZWR80W-APXSB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Toyota_NOAH_ver.wheelchair_%28R80W%29_front.JPG/1920px-Toyota_NOAH_ver.wheelchair_%28R80W%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Toyota_NOAH_ver.wheelchair_%28R80W%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/TOYOTA_VOXY_HYBRID_%28R90%29_MACAU_%284%29.jpg/1920px-TOYOTA_VOXY_HYBRID_%28R90%29_MACAU_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/08/TOYOTA_VOXY_HYBRID_%28R90%29_MACAU_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/TOYOTA_VOXY_HYBRID_%28R80%29_HONG_KONG_%282%29.jpg/1920px-TOYOTA_VOXY_HYBRID_%28R80%29_HONG_KONG_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8d/TOYOTA_VOXY_HYBRID_%28R80%29_HONG_KONG_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Toyota_Voxy_R90_Hybrid_S-Z.jpg/1920px-Toyota_Voxy_R90_Hybrid_S-Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/97/Toyota_Voxy_R90_Hybrid_S-Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Toyota_Voxy_R90_Hybrid_S-Z_rear.jpg/1920px-Toyota_Voxy_R90_Hybrid_S-Z_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Toyota_Voxy_R90_Hybrid_S-Z_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/TOYOTA_VOXY_HYBRID_%28R90%29_MACAU.jpg/1920px-TOYOTA_VOXY_HYBRID_%28R90%29_MACAU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/51/TOYOTA_VOXY_HYBRID_%28R90%29_MACAU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/TOYOTA_VOXY_HYBRID_%28R90%29_MACAU_%282%29.jpg/1920px-TOYOTA_VOXY_HYBRID_%28R90%29_MACAU_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d3/TOYOTA_VOXY_HYBRID_%28R90%29_MACAU_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Toyota_Voxy_Trans-X_in_Dark_Blue_Mica%2C_rear_left.jpg/1920px-Toyota_Voxy_Trans-X_in_Dark_Blue_Mica%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Toyota_Voxy_Trans-X_in_Dark_Blue_Mica%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Toyota_Voxy_Hybrid_S-Z_E-Four_rear.jpg/1920px-Toyota_Voxy_Hybrid_S-Z_E-Four_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/33/Toyota_Voxy_Hybrid_S-Z_E-Four_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/TOYOTA_VOXY_%28R80%29_HONG_KONG.jpg/1920px-TOYOTA_VOXY_%28R80%29_HONG_KONG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/57/TOYOTA_VOXY_%28R80%29_HONG_KONG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/TOYOTA_VOXY_HYBRID_%28R80%29_HONG_KONG.jpg/1920px-TOYOTA_VOXY_HYBRID_%28R80%29_HONG_KONG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d1/TOYOTA_VOXY_HYBRID_%28R80%29_HONG_KONG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Toyota_Voxy_Hybrid_S-Z.jpg/1920px-Toyota_Voxy_Hybrid_S-Z.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/53/Toyota_Voxy_Hybrid_S-Z.jpg"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/2022_Toyota_Voxy_%28R90%29%2C_Pakuwon_Trade_Center%2C_West_Surabaya.jpg/1920px-2022_Toyota_Voxy_%28R90%29%2C_Pakuwon_Trade_Center%2C_West_Surabaya.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0f/2022_Toyota_Voxy_%28R90%29%2C_Pakuwon_Trade_Center%2C_West_Surabaya.jpg"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Toyota_Voxy_Trans-X_in_Dark_Blue_Mica%2C_front_left.jpg/1920px-Toyota_Voxy_Trans-X_in_Dark_Blue_Mica%2C_front_left.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Toyota_Voxy_Trans-X_in_Dark_Blue_Mica%2C_front_left.jpg"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/TOYOTA_VOXY_ZS_KIRAMEKI_ZRR85W-BPXSPD%282%29.jpg/1920px-TOYOTA_VOXY_ZS_KIRAMEKI_ZRR85W-BPXSPD%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5f/TOYOTA_VOXY_ZS_KIRAMEKI_ZRR85W-BPXSPD%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Moscow%2C_Toyota_Voxy_white%2C_Sept_2025_01.jpg/1920px-Moscow%2C_Toyota_Voxy_white%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Moscow%2C_Toyota_Voxy_white%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Moscow%2C_Toyota_Voxy_white%2C_Sept_2025_02.jpg/1920px-Moscow%2C_Toyota_Voxy_white%2C_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/df/Moscow%2C_Toyota_Voxy_white%2C_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Moscow%2C_Toyota_Voxy_white%2C_Sept_2025_04.jpg/1920px-Moscow%2C_Toyota_Voxy_white%2C_Sept_2025_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Moscow%2C_Toyota_Voxy_white%2C_Sept_2025_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/2024_Toyota_Voxy_%28rear%29%2C_Citraland%2C_West_Surabaya.jpg/1920px-2024_Toyota_Voxy_%28rear%29%2C_Citraland%2C_West_Surabaya.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ec/2024_Toyota_Voxy_%28rear%29%2C_Citraland%2C_West_Surabaya.jpg"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/2024_Toyota_Voxy_%28front%29%2C_Citraland%2C_West_Surabaya.jpg/1920px-2024_Toyota_Voxy_%28front%29%2C_Citraland%2C_West_Surabaya.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/35/2024_Toyota_Voxy_%28front%29%2C_Citraland%2C_West_Surabaya.jpg"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Moscow%2C_Toyota_Voxy_white%2C_Sept_2025_03.jpg/1920px-Moscow%2C_Toyota_Voxy_white%2C_Sept_2025_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/88/Moscow%2C_Toyota_Voxy_white%2C_Sept_2025_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Toyota_Voxy_%28R90%29_%28parked%29_in_Cavinton_Hotel_-_Yogyakarta%2C_YO.jpg/1920px-Toyota_Voxy_%28R90%29_%28parked%29_in_Cavinton_Hotel_-_Yogyakarta%2C_YO.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Toyota_Voxy_%28R90%29_%28parked%29_in_Cavinton_Hotel_-_Yogyakarta%2C_YO.jpg"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/TOYOTA_VOXY_ZS_KIRAMEKI.jpg/1920px-TOYOTA_VOXY_ZS_KIRAMEKI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ca/TOYOTA_VOXY_ZS_KIRAMEKI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2022_Toyota_Voxy_%28Indonesia%29_front_view.jpg/1920px-2022_Toyota_Voxy_%28Indonesia%29_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2c/2022_Toyota_Voxy_%28Indonesia%29_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Toyota_VOXY_ZS_%28R80W%29_rear.JPG/1920px-Toyota_VOXY_ZS_%28R80W%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/33/Toyota_VOXY_ZS_%28R80W%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Toyota_VOXY_ZS_%28R80W%29_front.JPG/1920px-Toyota_VOXY_ZS_%28R80W%29_front.JPG",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Toyota_VOXY_ZS_%28R80W%29_front.JPG"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Toyota_NOAH_S-Z_%286BA-MZRA90W%29_%26_VOXY_S-Z_%286BA-MZRA90W%29_%26_Honda_STEP_WGN_SPADA_%285BA-RP6%29.jpg/1920px-Toyota_NOAH_S-Z_%286BA-MZRA90W%29_%26_VOXY_S-Z_%286BA-MZRA90W%29_%26_Honda_STEP_WGN_SPADA_%285BA-RP6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Toyota_NOAH_S-Z_%286BA-MZRA90W%29_%26_VOXY_S-Z_%286BA-MZRA90W%29_%26_Honda_STEP_WGN_SPADA_%285BA-RP6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Toyota_NOAH_S-Z_2WD_%286BA-MZRA90W-APXRH%29_%26_VOXY_S-Z_2WD_%286BA-MZRA90W-BPXRH%29.jpg/1920px-Toyota_NOAH_S-Z_2WD_%286BA-MZRA90W-APXRH%29_%26_VOXY_S-Z_2WD_%286BA-MZRA90W-BPXRH%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/65/Toyota_NOAH_S-Z_2WD_%286BA-MZRA90W-APXRH%29_%26_VOXY_S-Z_2WD_%286BA-MZRA90W-BPXRH%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Toyota_NOAH_S-Z_2WD%E3%83%BB7-Seater_%286BA-MZRA90W-APXRH%29_%26_VOXY_S-Z_2WD_%286BA-MZRA90W-BPXRH%29.jpg/1920px-Toyota_NOAH_S-Z_2WD%E3%83%BB7-Seater_%286BA-MZRA90W-APXRH%29_%26_VOXY_S-Z_2WD_%286BA-MZRA90W-BPXRH%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/91/Toyota_NOAH_S-Z_2WD%E3%83%BB7-Seater_%286BA-MZRA90W-APXRH%29_%26_VOXY_S-Z_2WD_%286BA-MZRA90W-BPXRH%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Osaka_Auto_Messe_2022_%28165%29_-_Toyota_VOXY_MODELLISTA_AERO_PARTS_SET.jpg/1920px-Osaka_Auto_Messe_2022_%28165%29_-_Toyota_VOXY_MODELLISTA_AERO_PARTS_SET.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Osaka_Auto_Messe_2022_%28165%29_-_Toyota_VOXY_MODELLISTA_AERO_PARTS_SET.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "トヨタ ノア&ヴォクシー2026 新モデルレビュー！",
+  "hashtags": [
+    "#トヨタヴォクシー",
+    "#Voxy",
+    "#ToyotaVoxy",
+    "#Toyota",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Dinkun Chen (Wikimedia Commons): CC BY-SA 4.0 ×7",
+    "オーバードライブ83 (Wikimedia Commons): CC BY-SA 4.0 ×3",
+    "TTTNIS (Wikimedia Commons): CC0 ×6",
+    "Andra Febrian (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC BY-SA 4.0 ×25, CC0 ×2",
+    "Charles from Port Chester, New York (Wikimedia Commons): CC BY 2.0 ×2",
+    "Mic from Reading - Berkshire, United Kingdom (Wikimedia Commons): CC BY 2.0",
+    "Mr.choppers (Wikimedia Commons): CC BY-SA 3.0 ×2",
+    "Alex Neman (Wikimedia Commons): CC BY-SA 4.0 ×3",
+    "Hsuko (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Retired electrician (Wikimedia Commons): CC0 ×4",
+    "Firzafp (Wikimedia Commons): CC BY-SA 4.0",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-eaLxjzm9zfE/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "eaLxjzm9zfE",
+  "youtube": {
+    "queueId": "eaLxjzm9zfE",
+    "title": "トヨタ ノア&ヴォクシー2026 新モデルレビュー！",
+    "tags": [
+      "トヨタヴォクシー",
+      "Voxy",
+      "ToyotaVoxy",
+      "Toyota",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-12T09:00:00Z"
+  }
+}
