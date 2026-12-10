@@ -292,14 +292,14 @@
    "title": "ディーラーが隠してた！シエンタ VS ノア2026—どっちを買うべきか衝撃の真実を暴露",
    "url": "https://www.youtube.com/watch?v=EE6DVrNmB58",
    "durationSec": 602,
-   "status": "making",
+   "status": "failed",
    "publishAt": "2026-12-11T09:00:00Z",
    "refPublished": null,
    "job": "yt-EE6DVrNmB58",
    "startedAt": "2026-12-09T11:47:50+00:00",
    "car": "Honda Toyota Sienta",
    "myTitle": "シエンタ vs ノア 2026年モデル 購入決定版!",
-   "note": ""
+   "note": "render did not finish (see Actions)"
   },
   {
    "id": "eaLxjzm9zfE",
@@ -3277,5 +3277,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 349
  },
- "updated": "2026-12-09T11:47:50+00:00"
+ "updated": "2026-12-10T03:16:57+00:00"
 }
