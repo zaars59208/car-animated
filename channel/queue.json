@@ -307,14 +307,16 @@
    "title": "ついに解禁！トヨタ ノア＆ヴォクシー2026年モデル 完全暴露｜誰も知らなかった衝撃の真実をDM AutoReviewsが正直レビュー！",
    "url": "https://www.youtube.com/watch?v=eaLxjzm9zfE",
    "durationSec": 633,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-12T09:00:00Z",
    "refPublished": null,
    "job": "yt-eaLxjzm9zfE",
    "startedAt": "2026-12-10T23:15:13+00:00",
    "car": "Toyota Voxy",
    "myTitle": "トヨタ ノア&ヴォクシー2026 新モデルレビュー！",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-eaLxjzm9zfE",
+   "madeAt": "2026-12-10T23:45:01.112547+00:00"
   },
   {
    "id": "qtOuTT904fc",
