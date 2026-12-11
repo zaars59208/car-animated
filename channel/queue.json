@@ -324,14 +324,16 @@
    "title": "ミニバンはもう終わった！2027プリウスα—7人乗り・26km/Lでこの価格、信じられない",
    "url": "https://www.youtube.com/watch?v=qtOuTT904fc",
    "durationSec": 780,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-13T09:00:00Z",
    "refPublished": null,
    "job": "yt-qtOuTT904fc",
    "startedAt": "2026-12-11T15:36:10+00:00",
    "car": "Toyota Prius V",
    "myTitle": "2027年 新プリウスα 7人乗りミニバンレビュー",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-qtOuTT904fc",
+   "madeAt": "2026-12-11T16:07:09.724245+00:00"
   },
   {
    "id": "lTT8zKxxa4w",
