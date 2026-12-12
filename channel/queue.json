@@ -3286,12 +3286,21 @@
    "durationSec": 617,
    "status": "queued",
    "publishAt": "2027-11-06T09:00:00Z"
+  },
+  {
+   "id": "5mrtrpDvRsc",
+   "order": 350,
+   "title": "【驚きの広さ！】トヨタ・ルーミーは本当に買い？燃費・内装・性能を徹底レビュー！🚗",
+   "url": "https://www.youtube.com/watch?v=5mrtrpDvRsc",
+   "durationSec": 1195,
+   "status": "queued",
+   "publishAt": "2027-11-07T09:00:00Z"
   }
  ],
  "reference": {
   "url": "https://www.youtube.com/@DmAutoreviews-p9m",
   "name": "Dm Auto reviews . 78K views ",
-  "count": 349
+  "count": 350
  },
- "updated": "2026-12-11T15:36:10+00:00"
+ "updated": "2026-12-12T09:43:33+00:00"
 }
