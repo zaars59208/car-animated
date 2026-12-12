@@ -341,14 +341,16 @@
    "title": "ついに解禁！新型トヨタ ヤリスクロス2027年型 完全初公開 — 誰も知らなかった衝撃の全貌をDM AutoReviewsが徹底暴露！",
    "url": "https://www.youtube.com/watch?v=lTT8zKxxa4w",
    "durationSec": 780,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-14T09:00:00Z",
    "refPublished": null,
    "job": "yt-lTT8zKxxa4w",
    "startedAt": "2026-12-12T09:56:58+00:00",
    "car": "Toyota Yaris Cross",
    "myTitle": "新型トヨタ ヤリスクロス 2027年型 公開！",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-lTT8zKxxa4w",
+   "madeAt": "2026-12-12T10:24:02.547526+00:00"
   },
   {
    "id": "ZJ7CMl4Mo0I",
