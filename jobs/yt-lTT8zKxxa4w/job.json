@@ -1,0 +1,686 @@
+{
+  "version": 1,
+  "title": "トヨタ ヤリスクロス",
+  "tagline": "",
+  "vehicleType": "suv",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "トヨタ ヤリスクロス",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_IMG_8916.jpg/1920px-Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_IMG_8916.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/22/Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_IMG_8916.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Toyota_Yaris_Cross_NYC200_1.5_S_HEV_interior.jpg/1920px-Toyota_Yaris_Cross_NYC200_1.5_S_HEV_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Toyota_Yaris_Cross_NYC200_1.5_S_HEV_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Toyota_Yaris_Cross_NYC200_1.5_SE_HEV_Scarlet_SE_with_Attitude_Black_Mica_roof_01.jpg/1920px-Toyota_Yaris_Cross_NYC200_1.5_SE_HEV_Scarlet_SE_with_Attitude_Black_Mica_roof_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Toyota_Yaris_Cross_NYC200_1.5_SE_HEV_Scarlet_SE_with_Attitude_Black_Mica_roof_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Toyota_Yaris_Cross_NYC200_1.5_SE_HEV_Scarlet_SE_with_Attitude_Black_Mica_roof_02.jpg/1920px-Toyota_Yaris_Cross_NYC200_1.5_SE_HEV_Scarlet_SE_with_Attitude_Black_Mica_roof_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/88/Toyota_Yaris_Cross_NYC200_1.5_SE_HEV_Scarlet_SE_with_Attitude_Black_Mica_roof_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Toyota_Yaris_Cross_1.5_Hybrid_115_2WD_%282023%29_%2855076456426%29.jpg/1920px-Toyota_Yaris_Cross_1.5_Hybrid_115_2WD_%282023%29_%2855076456426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Toyota_Yaris_Cross_1.5_Hybrid_115_2WD_%282023%29_%2855076456426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%281%29.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Toyota_Yaris_Cross_NYC200_1.5_S_HEV_-_interior_view.jpg/1920px-Toyota_Yaris_Cross_NYC200_1.5_S_HEV_-_interior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/14/Toyota_Yaris_Cross_NYC200_1.5_S_HEV_-_interior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2024_Toyota_Yaris_Cross_1.5_S_HEV_dashboard%2C_06-27-2024.jpg/1920px-2024_Toyota_Yaris_Cross_1.5_S_HEV_dashboard%2C_06-27-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c5/2024_Toyota_Yaris_Cross_1.5_S_HEV_dashboard%2C_06-27-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/2024_Toyota_Yaris_Cross_S_HEV_GR_Interior_%282024-05-03%29.jpg/1920px-2024_Toyota_Yaris_Cross_S_HEV_GR_Interior_%282024-05-03%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/31/2024_Toyota_Yaris_Cross_S_HEV_GR_Interior_%282024-05-03%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2023_Toyota_Yaris_Cross_1.5_S_HV_interior.jpg/1920px-2023_Toyota_Yaris_Cross_1.5_S_HV_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/71/2023_Toyota_Yaris_Cross_1.5_S_HV_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2023_Toyota_Yaris_Cross_1.5_Hybrid_GR_Sport_in_Scarlet_Red_%28Interior%29.jpg/1920px-2023_Toyota_Yaris_Cross_1.5_Hybrid_GR_Sport_in_Scarlet_Red_%28Interior%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2023_Toyota_Yaris_Cross_1.5_Hybrid_GR_Sport_in_Scarlet_Red_%28Interior%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Toyota_Yaris_Cross_%28AC200%29_1.5_G_2023_%28interior%29.jpg/1920px-Toyota_Yaris_Cross_%28AC200%29_1.5_G_2023_%28interior%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Toyota_Yaris_Cross_%28AC200%29_1.5_G_2023_%28interior%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2023_Toyota_Yaris_Cross_1.5_S_%28NGC200%29_Interior_%2810-17-2023%29.jpg/1920px-2023_Toyota_Yaris_Cross_1.5_S_%28NGC200%29_Interior_%2810-17-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/27/2023_Toyota_Yaris_Cross_1.5_S_%28NGC200%29_Interior_%2810-17-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Toyota_Yaris_Cross_1.5_Hybrid_115_2WD_%282023%29_%2853332227543%29.jpg/1920px-Toyota_Yaris_Cross_1.5_Hybrid_115_2WD_%282023%29_%2853332227543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/93/Toyota_Yaris_Cross_1.5_Hybrid_115_2WD_%282023%29_%2853332227543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Toyota_Yaris_Cross_1.5_VVT-iE_2WD_%282022%29_%2852925177702%29.jpg/1920px-Toyota_Yaris_Cross_1.5_VVT-iE_2WD_%282022%29_%2852925177702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Toyota_Yaris_Cross_1.5_VVT-iE_2WD_%282022%29_%2852925177702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Toyota_Yaris_Cross_1.5_VVT-iE_2WD_%282022%29_%2852926210573%29.jpg/1920px-Toyota_Yaris_Cross_1.5_VVT-iE_2WD_%282022%29_%2852926210573%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Toyota_Yaris_Cross_1.5_VVT-iE_2WD_%282022%29_%2852926210573%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Toyota_Yaris_Cross_1.5_VVT-iE_2WD_%282022%29_%2852926210588%29.jpg/1920px-Toyota_Yaris_Cross_1.5_VVT-iE_2WD_%282022%29_%2852926210588%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Toyota_Yaris_Cross_1.5_VVT-iE_2WD_%282022%29_%2852926210588%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2023_Toyota_Yaris_Cross_S_Hybrid_GR_Parts_NYC200R_%28Indonesia%29_interior.jpg/1920px-2023_Toyota_Yaris_Cross_S_Hybrid_GR_Parts_NYC200R_%28Indonesia%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3f/2023_Toyota_Yaris_Cross_S_Hybrid_GR_Parts_NYC200R_%28Indonesia%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2023_Toyota_Yaris_Cross_ASEAN_Interior.jpg/1920px-2023_Toyota_Yaris_Cross_ASEAN_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/38/2023_Toyota_Yaris_Cross_ASEAN_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/The_trunkroom_of_toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29.jpg/1920px-The_trunkroom_of_toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d0/The_trunkroom_of_toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/The_interior_of_Toyota_YARIS_CROSS_HYBRID_GR_SPORT_%286AA-MXPJ10-BHXVB%29.jpg/1920px-The_interior_of_Toyota_YARIS_CROSS_HYBRID_GR_SPORT_%286AA-MXPJ10-BHXVB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/09/The_interior_of_Toyota_YARIS_CROSS_HYBRID_GR_SPORT_%286AA-MXPJ10-BHXVB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Toyota_YARIS_CROSS_HYBRID_GR_SPORT_%286AA-MXPJ10-BHXVB%29_interior.jpg/1920px-Toyota_YARIS_CROSS_HYBRID_GR_SPORT_%286AA-MXPJ10-BHXVB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Toyota_YARIS_CROSS_HYBRID_GR_SPORT_%286AA-MXPJ10-BHXVB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/The_alloy_wheel_of_Toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29.jpg/1920px-The_alloy_wheel_of_Toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4e/The_alloy_wheel_of_Toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/The_interior_of_Toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29.jpg/1920px-The_interior_of_Toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b7/The_interior_of_Toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/The_tire_wheel_of_Toyota_YARIS_CROSS_HYBRID_Z_2WD_%286AA-MXPJ10-BHXGB%29.jpg/1920px-The_tire_wheel_of_Toyota_YARIS_CROSS_HYBRID_Z_2WD_%286AA-MXPJ10-BHXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_tire_wheel_of_Toyota_YARIS_CROSS_HYBRID_Z_2WD_%286AA-MXPJ10-BHXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Toyota_YARIS_CROSS_HYBRID_Z_2WD_%286AA-MXPJ10-BHXGB%29_interior.jpg/1920px-Toyota_YARIS_CROSS_HYBRID_Z_2WD_%286AA-MXPJ10-BHXGB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/31/Toyota_YARIS_CROSS_HYBRID_Z_2WD_%286AA-MXPJ10-BHXGB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_tire_wheel_of_Toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29.jpg/1920px-The_tire_wheel_of_Toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/70/The_tire_wheel_of_Toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29_interior.jpg/1920px-Toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/76/Toyota_YARIS_CROSS_Z_4WD_%285BA-MXPB15-BHXGB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/The_tire_wheel_of_Toyota_YARIS_CROSS_Z_2WD_%285BA-MXPB10-BHXGB%29.jpg/1920px-The_tire_wheel_of_Toyota_YARIS_CROSS_Z_2WD_%285BA-MXPB10-BHXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bb/The_tire_wheel_of_Toyota_YARIS_CROSS_Z_2WD_%285BA-MXPB10-BHXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_tire_wheel_of_Toyota_YARIS_CROSS_Z_2WD_%283BA-MXPB10%29.jpg/1920px-The_tire_wheel_of_Toyota_YARIS_CROSS_Z_2WD_%283BA-MXPB10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/65/The_tire_wheel_of_Toyota_YARIS_CROSS_Z_2WD_%283BA-MXPB10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/The_tire_wheel_of_Toyota_YARIS_CROSS_HYBRID_GR_SPORT_%286AA-MXPJ10-BHXVB%29.jpg/1920px-The_tire_wheel_of_Toyota_YARIS_CROSS_HYBRID_GR_SPORT_%286AA-MXPJ10-BHXVB%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2a/The_tire_wheel_of_Toyota_YARIS_CROSS_HYBRID_GR_SPORT_%286AA-MXPJ10-BHXVB%29.jpg"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_20260910_%281%29.JPG/1920px-Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_20260910_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/04/Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_20260910_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_20260910_%282%29.JPG/1920px-Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_20260910_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_20260910_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_IMG_8446.jpg/1920px-Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_IMG_8446.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/87/Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_IMG_8446.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_IMG_8463.jpg/1920px-Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_IMG_8463.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_IMG_8463.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_IMG_8468.jpg/1920px-Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_IMG_8468.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Toyota_Yaris_Cross_Hybrid_%28XP210%2C_2026%29_IMG_8468.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2026.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/47/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2024-2026_Toyota_Yaris_Cross_Hybrid_G.jpg/1920px-2024-2026_Toyota_Yaris_Cross_Hybrid_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/96/2024-2026_Toyota_Yaris_Cross_Hybrid_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Toyota_Yaris_Cross_G_2024.jpg/1920px-Toyota_Yaris_Cross_G_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/22/Toyota_Yaris_Cross_G_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%288%29.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%289%29.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Toyota_Yaris_Cross_NYC200_1.5_S_HEV_White_Pearl_Crystal_Shine_with_Attitude_Black_Mica_roof_01.jpg/1920px-Toyota_Yaris_Cross_NYC200_1.5_S_HEV_White_Pearl_Crystal_Shine_with_Attitude_Black_Mica_roof_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Toyota_Yaris_Cross_NYC200_1.5_S_HEV_White_Pearl_Crystal_Shine_with_Attitude_Black_Mica_roof_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Toyota_Yaris_Cross_NYC200_1.5_S_HEV_White_Pearl_Crystal_Shine_with_Attitude_Black_Mica_roof_02.jpg/1920px-Toyota_Yaris_Cross_NYC200_1.5_S_HEV_White_Pearl_Crystal_Shine_with_Attitude_Black_Mica_roof_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Toyota_Yaris_Cross_NYC200_1.5_S_HEV_White_Pearl_Crystal_Shine_with_Attitude_Black_Mica_roof_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Toyota_Yaris_Cross_NYC200_1.5_SE_HEV_White_Pearl_Crystal_Shine_with_Attitude_Black_Mica_roof.jpg/1920px-Toyota_Yaris_Cross_NYC200_1.5_SE_HEV_White_Pearl_Crystal_Shine_with_Attitude_Black_Mica_roof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Toyota_Yaris_Cross_NYC200_1.5_SE_HEV_White_Pearl_Crystal_Shine_with_Attitude_Black_Mica_roof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2026_%281%29.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2026_%282%29.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2025_Toyota_Yaris_Cross_HEV_Nightshade.jpg/1920px-2025_Toyota_Yaris_Cross_HEV_Nightshade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/42/2025_Toyota_Yaris_Cross_HEV_Nightshade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%282%29.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%283%29.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%284%29.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%285%29.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%286%29.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/03/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%287%29.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/22/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_Special_Edition_2026_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2025_%281%29.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2025_%282%29.jpg/1920px-Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/46/Toyota_Yaris_Cross_1.5_S_HEV_Hybrid_2025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2024_Toyota_Yaris_Cross_GR_Sport_front.jpg/1920px-2024_Toyota_Yaris_Cross_GR_Sport_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/11/2024_Toyota_Yaris_Cross_GR_Sport_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/2024_Toyota_Yaris_Cross_GR_Sport_rear.jpg/1920px-2024_Toyota_Yaris_Cross_GR_Sport_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/eb/2024_Toyota_Yaris_Cross_GR_Sport_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Toyota_Yaris_Cross_taxi_2024.jpg/1920px-Toyota_Yaris_Cross_taxi_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Toyota_Yaris_Cross_taxi_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Toyota_Yaris_Cross_1.5_V_2025_%283%29.jpg/1920px-Toyota_Yaris_Cross_1.5_V_2025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/77/Toyota_Yaris_Cross_1.5_V_2025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "新型トヨタ ヤリスクロス 2027年型 公開！",
+  "hashtags": [
+    "#トヨタヤリスクロス",
+    "#YarisCross",
+    "#ToyotaYarisCross",
+    "#Toyota",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Alexander Migl (Wikimedia Commons): CC BY-SA 4.0 ×4",
+    "Ethan Llamas (Wikimedia Commons): CC BY-SA 4.0 ×9",
+    "Charles from Port Chester, New York (Wikimedia Commons): CC0, CC BY 2.0 ×4",
+    "Captainmorlypogi1959 (Wikimedia Commons): CC BY-SA 4.0 ×16",
+    "Nathanferdinand (Wikimedia Commons): CC BY-SA 4.0",
+    "Aiden3035 (Wikimedia Commons): CC BY-SA 4.0",
+    "MoCars (Wikimedia Commons): CC0",
+    "Nathan Ferdinand (Wikimedia Commons): CC BY-SA 4.0",
+    "Andra Febrian (Wikimedia Commons): CC BY-SA 4.0",
+    "Mocarey15 (Wikimedia Commons): CC BY-SA 4.0",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC BY-SA 4.0 ×12",
+    "User:Zafer (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "TTTNIS (Wikimedia Commons): CC0",
+    "RL GNZLZ (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Chanokchon (Wikimedia Commons): CC BY-SA 4.0",
+    "LuvsMG481 (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-lTT8zKxxa4w/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "lTT8zKxxa4w",
+  "youtube": {
+    "queueId": "lTT8zKxxa4w",
+    "title": "新型トヨタ ヤリスクロス 2027年型 公開！",
+    "tags": [
+      "トヨタヤリスクロス",
+      "YarisCross",
+      "ToyotaYarisCross",
+      "Toyota",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-14T09:00:00Z"
+  }
+}
