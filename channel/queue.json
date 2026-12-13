@@ -358,14 +358,16 @@
    "title": "ついに解禁！新型ホンダN-BOX 2026年マイナーチェンジ｜大胆新デザイン＆軽自動車初Google搭載の衝撃全貌🔥",
    "url": "https://www.youtube.com/watch?v=ZJ7CMl4Mo0I",
    "durationSec": 756,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-15T09:00:00Z",
    "refPublished": null,
    "job": "yt-ZJ7CMl4Mo0I",
    "startedAt": "2026-12-13T22:04:04+00:00",
    "car": "Honda N-Box",
    "myTitle": "新型ホンダN-BOX マイナーチェンジレビュー",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-ZJ7CMl4Mo0I",
+   "madeAt": "2026-12-13T22:32:53.732808+00:00"
   },
   {
    "id": "FqIU4vJ9lt0",
