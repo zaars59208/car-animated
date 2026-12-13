@@ -1,0 +1,678 @@
+{
+  "version": 1,
+  "title": "ホンダ N-BOX",
+  "tagline": "",
+  "vehicleType": "sedan",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "ホンダ N-BOX",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Honda_N-Box_%28PT64_BOX%29_-_7_June_2026.jpg/1920px-Honda_N-Box_%28PT64_BOX%29_-_7_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Honda_N-Box_%28PT64_BOX%29_-_7_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/NBOX_SLASH_S07A%E3%82%BF%E3%83%BC%E3%83%9C_%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%83%AB%E3%83%BC%E3%83%A0.jpg/1920px-NBOX_SLASH_S07A%E3%82%BF%E3%83%BC%E3%83%9C_%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%83%AB%E3%83%BC%E3%83%A0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a4/NBOX_SLASH_S07A%E3%82%BF%E3%83%BC%E3%83%9C_%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%83%AB%E3%83%BC%E3%83%A0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Moscow%2C_Honda_N-Box_%282nd_generation%29_red_Sept_2025_01.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_generation%29_red_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/97/Moscow%2C_Honda_N-Box_%282nd_generation%29_red_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Moscow%2C_Honda_N-Box_%282nd_generation%29_red_Sept_2025_02.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_generation%29_red_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Moscow%2C_Honda_N-Box_%282nd_generation%29_red_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_tire_wheel_of_Honda_N-BOX_Custom_L_%286BA-JF3%29.jpg/1920px-The_tire_wheel_of_Honda_N-BOX_Custom_L_%286BA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ef/The_tire_wheel_of_Honda_N-BOX_Custom_L_%286BA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_tire_wheel_of_Honda_N-BOX_Custom_L_2WD_%286BA-JF3%29.jpg/1920px-The_tire_wheel_of_Honda_N-BOX_Custom_L_2WD_%286BA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b6/The_tire_wheel_of_Honda_N-BOX_Custom_L_2WD_%286BA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_tire_wheel_of_Honda_N-BOX_Custom_L%E3%83%BBTurbo_%286BA-JF3%29.jpg/1920px-The_tire_wheel_of_Honda_N-BOX_Custom_L%E3%83%BBTurbo_%286BA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/65/The_tire_wheel_of_Honda_N-BOX_Custom_L%E3%83%BBTurbo_%286BA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Honda_N-BOX_Custom_G%E3%83%BBEX_Honda_SENSING_%28DBA-JF3%29_interior.jpg/1920px-Honda_N-BOX_Custom_G%E3%83%BBEX_Honda_SENSING_%28DBA-JF3%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Honda_N-BOX_Custom_G%E3%83%BBEX_Honda_SENSING_%28DBA-JF3%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Honda_N-BOX_Custom_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29_interior.jpg/1920px-Honda_N-BOX_Custom_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Honda_N-BOX_Custom_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Honda_N-BOX_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29_interior.jpg/1920px-Honda_N-BOX_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/46/Honda_N-BOX_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/MUGEN_N-BOX_Custom_%28DBA-JF3%29_interior.jpg/1920px-MUGEN_N-BOX_Custom_%28DBA-JF3%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/37/MUGEN_N-BOX_Custom_%28DBA-JF3%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/The_tire_wheel_of_Honda_N-BOX_G%E3%83%BBEX_Honda_SENSING_%28DBA-JF3%29.jpg/1920px-The_tire_wheel_of_Honda_N-BOX_G%E3%83%BBEX_Honda_SENSING_%28DBA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6a/The_tire_wheel_of_Honda_N-BOX_G%E3%83%BBEX_Honda_SENSING_%28DBA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Honda_N-BOX_Slash_X_%28JF1%29_interior.JPG/1920px-Honda_N-BOX_Slash_X_%28JF1%29_interior.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Honda_N-BOX_Slash_X_%28JF1%29_interior.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Honda_N-BOX_G%E3%83%BBEX_Honda_SENSING_%28DBA-JF3%29_interior.jpg/1920px-Honda_N-BOX_G%E3%83%BBEX_Honda_SENSING_%28DBA-JF3%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/80/Honda_N-BOX_G%E3%83%BBEX_Honda_SENSING_%28DBA-JF3%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/The_tire_wheel_of_Honda_N-BOX_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29.jpg/1920px-The_tire_wheel_of_Honda_N-BOX_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bf/The_tire_wheel_of_Honda_N-BOX_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_tire_wheel_of_Honda_N-BOX_Custom_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29.jpg/1920px-The_tire_wheel_of_Honda_N-BOX_Custom_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/65/The_tire_wheel_of_Honda_N-BOX_Custom_G%E3%83%BBL_Honda_SENSING_%28DBA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/The_tire_wheel_of_Honda_N-BOX_Custom_G%E3%83%BBEX_Honda_SENSING_%28DBA-JF3%29.jpg/1920px-The_tire_wheel_of_Honda_N-BOX_Custom_G%E3%83%BBEX_Honda_SENSING_%28DBA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7c/The_tire_wheel_of_Honda_N-BOX_Custom_G%E3%83%BBEX_Honda_SENSING_%28DBA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/The_tire_wheel_of_MUGEN_N-BOX_Custom_%28DBA-JF3%29.jpg/1920px-The_tire_wheel_of_MUGEN_N-BOX_Custom_%28DBA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b1/The_tire_wheel_of_MUGEN_N-BOX_Custom_%28DBA-JF3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Honda_N-BOX%2B_ver.wheelchair_%28JF1%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Honda_N-BOX%2B_ver.wheelchair_%28JF1%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Honda_N-BOX%2B_ver.wheelchair_%28JF1%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Honda_N-BOX%2B_ver.wheelchair_%28JF1%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_01.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/28/Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_03.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/88/Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_05.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/93/Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Nov_2025_02.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Nov_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/08/Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Nov_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/3rd_generation_Honda_N-BOX_Custom_Turbo.jpg/1920px-3rd_generation_Honda_N-BOX_Custom_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/da/3rd_generation_Honda_N-BOX_Custom_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Moscow%2C_Honda_N-box_Custom_%282nd_gen%29_Sept_2025_01.jpg/1920px-Moscow%2C_Honda_N-box_Custom_%282nd_gen%29_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/db/Moscow%2C_Honda_N-box_Custom_%282nd_gen%29_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Moscow%2C_Honda_N-Box_Slash%2C_Sept_2025_01.jpg/1920px-Moscow%2C_Honda_N-Box_Slash%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Moscow%2C_Honda_N-Box_Slash%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Moscow%2C_Honda_N-Box_Slash%2C_Sept_2025_02.jpg/1920px-Moscow%2C_Honda_N-Box_Slash%2C_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/10/Moscow%2C_Honda_N-Box_Slash%2C_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_01.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_02.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_06.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_07.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/48/Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_08.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/88/Moscow%2C_Honda_N-Box_%282nd_gen%29_black_Sept_2025_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_10.jpg/1920px-Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_12.jpg/1920px-Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_15.jpg/1920px-Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/15/Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_16.jpg/1920px-Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_02.jpg/1920px-Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Moscow%2C_Honda_N-Box_%281st_gen%29_Aug_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Moscow%2C_Honda_n-Box%2C_July_2025_03.jpg/1920px-Moscow%2C_Honda_n-Box%2C_July_2025_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/af/Moscow%2C_Honda_n-Box%2C_July_2025_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Moscow%2C_Honda_n-Box%2C_July_2025_08.jpg/1920px-Moscow%2C_Honda_n-Box%2C_July_2025_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Moscow%2C_Honda_n-Box%2C_July_2025_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Honda_N-BOX_Slash_rear.jpg/1920px-Honda_N-BOX_Slash_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/db/Honda_N-BOX_Slash_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Honda_N-BOX_Slash.jpg/1920px-Honda_N-BOX_Slash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/23/Honda_N-BOX_Slash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Honda_N-BOX_Custom_%28II%29_%E2%80%93_f_21032025.jpg/1920px-Honda_N-BOX_Custom_%28II%29_%E2%80%93_f_21032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Honda_N-BOX_Custom_%28II%29_%E2%80%93_f_21032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Honda_N-BOX_Custom_%28II%29_%E2%80%93_h_21032025.jpg/1920px-Honda_N-BOX_Custom_%28II%29_%E2%80%93_h_21032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/78/Honda_N-BOX_Custom_%28II%29_%E2%80%93_h_21032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/3rd_generation_Honda_N-BOX_Custom.jpg/1920px-3rd_generation_Honda_N-BOX_Custom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/03/3rd_generation_Honda_N-BOX_Custom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Honda_N-BOX_Fashion_Style.jpg/1920px-Honda_N-BOX_Fashion_Style.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/47/Honda_N-BOX_Fashion_Style.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Honda_N-BOX_Fashion_Style_rear.jpg/1920px-Honda_N-BOX_Fashion_Style_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/19/Honda_N-BOX_Fashion_Style_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Honda_N-Box_Slash_X_Turbo_in_Platinum_White_Pearl_%2B_Black%2C_front_left.jpg/1920px-Honda_N-Box_Slash_X_Turbo_in_Platinum_White_Pearl_%2B_Black%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Honda_N-Box_Slash_X_Turbo_in_Platinum_White_Pearl_%2B_Black%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Honda_N-Box_Custom_in_Smart_Black_%28pre-facelift%29%2C_front_right.jpg/1920px-Honda_N-Box_Custom_in_Smart_Black_%28pre-facelift%29%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Honda_N-Box_Custom_in_Smart_Black_%28pre-facelift%29%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2022_Honda_N-Box_L_Coordinate_Style_in_Premium_Ivory_Pearl_II_%26_Brown%2C_front_right.jpg/1920px-2022_Honda_N-Box_L_Coordinate_Style_in_Premium_Ivory_Pearl_II_%26_Brown%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/93/2022_Honda_N-Box_L_Coordinate_Style_in_Premium_Ivory_Pearl_II_%26_Brown%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2022_Honda_N-Box_L_Coordinate_Style_in_Premium_Ivory_Pearl_II_%26_Brown%2C_rear_right.jpg/1920px-2022_Honda_N-Box_L_Coordinate_Style_in_Premium_Ivory_Pearl_II_%26_Brown%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/39/2022_Honda_N-Box_L_Coordinate_Style_in_Premium_Ivory_Pearl_II_%26_Brown%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Honda_N-Box_in_Cutlery_Silver_Metallic%2C_front_left.jpg/1920px-Honda_N-Box_in_Cutlery_Silver_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Honda_N-Box_in_Cutlery_Silver_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Honda_N-Box_in_Cutlery_Silver_Metallic%2C_rear_left.jpg/1920px-Honda_N-Box_in_Cutlery_Silver_Metallic%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/17/Honda_N-Box_in_Cutlery_Silver_Metallic%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Honda_N-Box_in_Premium_Bronze_Pearl%2C_front_left.jpg/1920px-Honda_N-Box_in_Premium_Bronze_Pearl%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Honda_N-Box_in_Premium_Bronze_Pearl%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Honda_N-Box_in_Premium_Bronze_Pearl%2C_rear_left.jpg/1920px-Honda_N-Box_in_Premium_Bronze_Pearl%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/43/Honda_N-Box_in_Premium_Bronze_Pearl%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2020-2023_Honda_N-BOX_Custom.jpg/1920px-2020-2023_Honda_N-BOX_Custom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/de/2020-2023_Honda_N-BOX_Custom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/1st_generation_Honda_N-BOX_Custom_rear.jpg/1920px-1st_generation_Honda_N-BOX_Custom_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/65/1st_generation_Honda_N-BOX_Custom_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Honda_6BA-JF5_N-Box_FASHION_STYLE_%2824020108403%29.jpg/1920px-Honda_6BA-JF5_N-Box_FASHION_STYLE_%2824020108403%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Honda_6BA-JF5_N-Box_FASHION_STYLE_%2824020108403%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Honda_6BA-JFX_N-Box_L%EF%BD%A5TURBO_%2823110313273%29.jpg/1920px-Honda_6BA-JFX_N-Box_L%EF%BD%A5TURBO_%2823110313273%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Honda_6BA-JFX_N-Box_L%EF%BD%A5TURBO_%2823110313273%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Honda_6BA-JG3_N-One_RS_-_Honda_N360_SUPER_DELUXE_-_Honda_6BA-JFX_N-Box_L%EF%BD%A5TURBO_%2823110313205%29.jpg/1920px-Honda_6BA-JG3_N-One_RS_-_Honda_N360_SUPER_DELUXE_-_Honda_6BA-JFX_N-Box_L%EF%BD%A5TURBO_%2823110313205%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/af/Honda_6BA-JG3_N-One_RS_-_Honda_N360_SUPER_DELUXE_-_Honda_6BA-JFX_N-Box_L%EF%BD%A5TURBO_%2823110313205%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "新型ホンダN-BOX マイナーチェンジレビュー",
+  "hashtags": [
+    "#ホンダNBOX",
+    "#NBox",
+    "#HondaNBox",
+    "#Honda",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Aethonatic (Wikimedia Commons): CC0",
+    "CatseyeTaku (Wikimedia Commons): CC BY-SA 4.0",
+    "Retired electrician (Wikimedia Commons): CC0 ×21",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC BY-SA 4.0 ×15, CC0",
+    "TTTNIS (Wikimedia Commons): CC0 ×8",
+    "© M 93 (Wikimedia Commons): CC BY-SA 3.0 de ×2",
+    "Mr.choppers (Wikimedia Commons): CC BY-SA 4.0 ×3, CC BY-SA 3.0 ×5",
+    "先従隗始 (Wikimedia Commons): CC0 ×3",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-ZJ7CMl4Mo0I/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "ZJ7CMl4Mo0I",
+  "youtube": {
+    "queueId": "ZJ7CMl4Mo0I",
+    "title": "新型ホンダN-BOX マイナーチェンジレビュー",
+    "tags": [
+      "ホンダNBOX",
+      "NBox",
+      "HondaNBox",
+      "Honda",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-15T09:00:00Z"
+  }
+}
