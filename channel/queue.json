@@ -375,8 +375,14 @@
    "title": "トヨタbZ7、ついに全貌解明！テスラを超えた走る未来のラグジュアリーEVが衝撃デビュー",
    "url": "https://www.youtube.com/watch?v=FqIU4vJ9lt0",
    "durationSec": 1113,
-   "status": "queued",
-   "publishAt": "2026-12-16T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-16T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-FqIU4vJ9lt0",
+   "startedAt": "2026-12-14T14:34:41+00:00",
+   "car": "Toyota bZ4X",
+   "myTitle": "トヨタ 新EV bZ7 が驚くほど快適に！",
+   "note": ""
   },
   {
    "id": "FMffWeHrMRY",
@@ -3327,5 +3333,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 351
  },
- "updated": "2026-12-14T14:24:56+00:00"
+ "updated": "2026-12-14T14:34:41+00:00"
 }

@@ -1,0 +1,685 @@
+{
+  "version": 1,
+  "title": "トヨタ bZ4X",
+  "tagline": "",
+  "vehicleType": "electric",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "トヨタ bZ4X",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/GAC-Toyota_bZ4X-fac_Robotaxi_%28front%29.jpg/1920px-GAC-Toyota_bZ4X-fac_Robotaxi_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ee/GAC-Toyota_bZ4X-fac_Robotaxi_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Cabin_of_Toyota_New_bZ4X_Touring_Battery_EV_as_seen_from_behind_during_GIIAS_2026_in_Bandung_20260911_152751.jpg/1920px-Cabin_of_Toyota_New_bZ4X_Touring_Battery_EV_as_seen_from_behind_during_GIIAS_2026_in_Bandung_20260911_152751.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/07/Cabin_of_Toyota_New_bZ4X_Touring_Battery_EV_as_seen_from_behind_during_GIIAS_2026_in_Bandung_20260911_152751.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Trunk_of_Toyota_New_bZ4X_Touring_Battery_EV_during_GIIAS_2026_in_Bandung_20260911_152813.jpg/1920px-Trunk_of_Toyota_New_bZ4X_Touring_Battery_EV_during_GIIAS_2026_in_Bandung_20260911_152813.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Trunk_of_Toyota_New_bZ4X_Touring_Battery_EV_during_GIIAS_2026_in_Bandung_20260911_152813.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Toyota_bZ4X_XEAM15_FL_AWD_interior.jpg/1920px-Toyota_bZ4X_XEAM15_FL_AWD_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Toyota_bZ4X_XEAM15_FL_AWD_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Toyota_bZ4X_E-Four_dashboard.jpg/1920px-Toyota_bZ4X_E-Four_dashboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/81/Toyota_bZ4X_E-Four_dashboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Toyota_bZ4X_%282023%29_%2853487999615%29.jpg/1920px-Toyota_bZ4X_%282023%29_%2853487999615%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/48/Toyota_bZ4X_%282023%29_%2853487999615%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Toyota_bZ4X_%282023%29_%2853489751356%29.jpg/1920px-Toyota_bZ4X_%282023%29_%2853489751356%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/98/Toyota_bZ4X_%282023%29_%2853489751356%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/TOYOTA_bZ4X_CHINA_VERSION_INTERIOR.jpg/1920px-TOYOTA_bZ4X_CHINA_VERSION_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ac/TOYOTA_bZ4X_CHINA_VERSION_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/TOYOTA_bZ4X_CHINA_VERSION_INTERIOR_%282%29.jpg/1920px-TOYOTA_bZ4X_CHINA_VERSION_INTERIOR_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7a/TOYOTA_bZ4X_CHINA_VERSION_INTERIOR_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/2023_Toyota_bZ4X_interior.jpg/1920px-2023_Toyota_bZ4X_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d6/2023_Toyota_bZ4X_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2022_Toyota_bZ4X_AWD_%28Cockpit%29.jpg/1920px-2022_Toyota_bZ4X_AWD_%28Cockpit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b4/2022_Toyota_bZ4X_AWD_%28Cockpit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2024_Toyota_bZ4X_interior.jpg/1920px-2024_Toyota_bZ4X_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2024_Toyota_bZ4X_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2024_Toyota_bZ4X_interior_%282%29.jpg/1920px-2024_Toyota_bZ4X_interior_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a5/2024_Toyota_bZ4X_interior_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/The_tire_wheel_of_Toyota_bZ4X_Z_2WD_%28ZAA-XEAM11%29.jpg/1920px-The_tire_wheel_of_Toyota_bZ4X_Z_2WD_%28ZAA-XEAM11%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d8/The_tire_wheel_of_Toyota_bZ4X_Z_2WD_%28ZAA-XEAM11%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/The_tire_wheel_of_Toyota_bZ4X_Z_%28ZAA-XEAM10-MWDHS%29.jpg/1920px-The_tire_wheel_of_Toyota_bZ4X_Z_%28ZAA-XEAM10-MWDHS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a6/The_tire_wheel_of_Toyota_bZ4X_Z_%28ZAA-XEAM10-MWDHS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_alloy_wheel_of_Toyota_bZ4X%22Z%224WD_%28ZAA-YEAM15-MWDHS%29.jpg/1920px-The_alloy_wheel_of_Toyota_bZ4X%22Z%224WD_%28ZAA-YEAM15-MWDHS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ef/The_alloy_wheel_of_Toyota_bZ4X%22Z%224WD_%28ZAA-YEAM15-MWDHS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/The_tire_wheel_of_Toyota_bZ4X%22Z%224WD_%28ZAA-YEAM15-MWDHS%29.jpg/1920px-The_tire_wheel_of_Toyota_bZ4X%22Z%224WD_%28ZAA-YEAM15-MWDHS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_tire_wheel_of_Toyota_bZ4X%22Z%224WD_%28ZAA-YEAM15-MWDHS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Toyota_bZ4X%22Z%224WD_%28ZAA-YEAM15-MWDHS%29_interior.jpg/1920px-Toyota_bZ4X%22Z%224WD_%28ZAA-YEAM15-MWDHS%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/94/Toyota_bZ4X%22Z%224WD_%28ZAA-YEAM15-MWDHS%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Interior_Toyota_bZ4X_Expo_2022_CRI_4889.jpg/1920px-Interior_Toyota_bZ4X_Expo_2022_CRI_4889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/04/Interior_Toyota_bZ4X_Expo_2022_CRI_4889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Interior_Toyota_bz4x_Expo_2022_CRI_4885.jpg/1920px-Interior_Toyota_bz4x_Expo_2022_CRI_4885.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Interior_Toyota_bz4x_Expo_2022_CRI_4885.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Feverish_Red_2025_Toyota_bZ4X_AWD_%40_Willaston_20261124-103312.jpg/1920px-Feverish_Red_2025_Toyota_bZ4X_AWD_%40_Willaston_20261124-103312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Feverish_Red_2025_Toyota_bZ4X_AWD_%40_Willaston_20261124-103312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Toyota_bz_Time_Attack_Concept_Vehicle_%282026%29_%2855213727316%29.jpg/1920px-Toyota_bz_Time_Attack_Concept_Vehicle_%282026%29_%2855213727316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Toyota_bz_Time_Attack_Concept_Vehicle_%282026%29_%2855213727316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Toyota_bz_Woodland_Premium_%282026%29_%2855213727546%29.jpg/1920px-Toyota_bz_Woodland_Premium_%282026%29_%2855213727546%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Toyota_bz_Woodland_Premium_%282026%29_%2855213727546%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/GAC-Toyota_bZ4X-fac_Robotaxi_%28rear%29.jpg/1920px-GAC-Toyota_bZ4X-fac_Robotaxi_%28rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e2/GAC-Toyota_bZ4X-fac_Robotaxi_%28rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Toyota_bZ4X_Touring_Auto_Zuerich_2026_IMG_8946.jpg/1920px-Toyota_bZ4X_Touring_Auto_Zuerich_2026_IMG_8946.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Toyota_bZ4X_Touring_Auto_Zuerich_2026_IMG_8946.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Toyota_bZ4X_Touring_Auto_Zuerich_2026_IMG_8949.jpg/1920px-Toyota_bZ4X_Touring_Auto_Zuerich_2026_IMG_8949.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/13/Toyota_bZ4X_Touring_Auto_Zuerich_2026_IMG_8949.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Toyota_bZ4X_Touring_IMG_8910.jpg/1920px-Toyota_bZ4X_Touring_IMG_8910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Toyota_bZ4X_Touring_IMG_8910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Toyota_bZ4X_Z_%28FWD%29_%2726_%281%29.jpg/1920px-Toyota_bZ4X_Z_%28FWD%29_%2726_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Toyota_bZ4X_Z_%28FWD%29_%2726_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Toyota_bZ4X_Z_%28FWD%29_%2726_%282%29.jpg/1920px-Toyota_bZ4X_Z_%28FWD%29_%2726_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Toyota_bZ4X_Z_%28FWD%29_%2726_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Toyota_bZ4X_Z_%28FWD%29_%2726_%283%29.jpg/1920px-Toyota_bZ4X_Z_%28FWD%29_%2726_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Toyota_bZ4X_Z_%28FWD%29_%2726_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Back_view_of_Toyota_New_bZ4X_Touring_Battery_EV_during_GIIAS_2026_in_Bandung_20260911_152620.jpg/1920px-Back_view_of_Toyota_New_bZ4X_Touring_Battery_EV_during_GIIAS_2026_in_Bandung_20260911_152620.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Back_view_of_Toyota_New_bZ4X_Touring_Battery_EV_during_GIIAS_2026_in_Bandung_20260911_152620.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2026_Toyota_bZ4X_IMG_8455.jpg/1920px-2026_Toyota_bZ4X_IMG_8455.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/de/2026_Toyota_bZ4X_IMG_8455.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/TOYOTA_bZ4X_China_%2812%29.jpg/1920px-TOYOTA_bZ4X_China_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/35/TOYOTA_bZ4X_China_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/TOYOTA_bZ4X_China_%2813%29.jpg/1920px-TOYOTA_bZ4X_China_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/91/TOYOTA_bZ4X_China_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Toyota_bZ4X_Touring_IMG_8042.jpg/1920px-Toyota_bZ4X_Touring_IMG_8042.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Toyota_bZ4X_Touring_IMG_8042.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Toyota_bZ4X_Touring_IMG_7741.jpg/1920px-Toyota_bZ4X_Touring_IMG_7741.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/93/Toyota_bZ4X_Touring_IMG_7741.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Toyota_bZ4X_Touring_Z_4WD_front_right.jpg/1920px-Toyota_bZ4X_Touring_Z_4WD_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Toyota_bZ4X_Touring_Z_4WD_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Toyota_bZ4X_Touring_Z_4WD_rear.jpg/1920px-Toyota_bZ4X_Touring_Z_4WD_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Toyota_bZ4X_Touring_Z_4WD_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/TOYOTA_bZ4X_China_%2810%29.jpg/1920px-TOYOTA_bZ4X_China_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bd/TOYOTA_bZ4X_China_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/TOYOTA_bZ4X_China_%2811%29.jpg/1920px-TOYOTA_bZ4X_China_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d2/TOYOTA_bZ4X_China_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Toyota_bZ4X_Touring_Z_4WD_under_the_bonnet.jpg/1920px-Toyota_bZ4X_Touring_Z_4WD_under_the_bonnet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/46/Toyota_bZ4X_Touring_Z_4WD_under_the_bonnet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2026_Toyota_bZ4X_IMG_6993.jpg/1920px-2026_Toyota_bZ4X_IMG_6993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/46/2026_Toyota_bZ4X_IMG_6993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Toyota_bZ4X_XEAM15_FL_AWD_Precious_Metal_Attitude_Black_Mica_on_Precious_Metal_01.jpg/1920px-Toyota_bZ4X_XEAM15_FL_AWD_Precious_Metal_Attitude_Black_Mica_on_Precious_Metal_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Toyota_bZ4X_XEAM15_FL_AWD_Precious_Metal_Attitude_Black_Mica_on_Precious_Metal_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Toyota_bZ4X_XEAM15_FL_AWD_Precious_Metal_Attitude_Black_Mica_on_Precious_Metal_2.jpg/1920px-Toyota_bZ4X_XEAM15_FL_AWD_Precious_Metal_Attitude_Black_Mica_on_Precious_Metal_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Toyota_bZ4X_XEAM15_FL_AWD_Precious_Metal_Attitude_Black_Mica_on_Precious_Metal_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Toyota_bZ4X_Touring_Z_4WD.jpg/1920px-Toyota_bZ4X_Touring_Z_4WD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Toyota_bZ4X_Touring_Z_4WD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2026_Toyota_bZ4X_IMG_5806.jpg/1920px-2026_Toyota_bZ4X_IMG_5806.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/21/2026_Toyota_bZ4X_IMG_5806.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2026_Toyota_bZ4X_IMG_5810.jpg/1920px-2026_Toyota_bZ4X_IMG_5810.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a5/2026_Toyota_bZ4X_IMG_5810.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/2026_Toyota_bZ4X_IMG_5817.jpg/1920px-2026_Toyota_bZ4X_IMG_5817.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/55/2026_Toyota_bZ4X_IMG_5817.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Toyota_bZ4X_XEAM15_FL_AWD_Attitude_Black_Mica_on_Platinum_White_Pearl_Mica.jpg/1920px-Toyota_bZ4X_XEAM15_FL_AWD_Attitude_Black_Mica_on_Platinum_White_Pearl_Mica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Toyota_bZ4X_XEAM15_FL_AWD_Attitude_Black_Mica_on_Platinum_White_Pearl_Mica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Toyota_bZ4X_XEAM15_FL_AWD_Attitude_Black_Mica_on_Platinum_White_Pearl_Mica_01.jpg/1920px-Toyota_bZ4X_XEAM15_FL_AWD_Attitude_Black_Mica_on_Platinum_White_Pearl_Mica_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Toyota_bZ4X_XEAM15_FL_AWD_Attitude_Black_Mica_on_Platinum_White_Pearl_Mica_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Toyota_bZ4X_XEAM15_FL_AWD_Attitude_Black_Mica_on_Platinum_White_Pearl_Mica_02.jpg/1920px-Toyota_bZ4X_XEAM15_FL_AWD_Attitude_Black_Mica_on_Platinum_White_Pearl_Mica_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/90/Toyota_bZ4X_XEAM15_FL_AWD_Attitude_Black_Mica_on_Platinum_White_Pearl_Mica_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Toyota_bZ4X_XEAM15_FL_AWD_Attitude_Black_Mica_on_Platinum_White_Pearl_Mica_03.jpg/1920px-Toyota_bZ4X_XEAM15_FL_AWD_Attitude_Black_Mica_on_Platinum_White_Pearl_Mica_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/22/Toyota_bZ4X_XEAM15_FL_AWD_Attitude_Black_Mica_on_Platinum_White_Pearl_Mica_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Toyota_bZ4X_2025.jpg/1920px-Toyota_bZ4X_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Toyota_bZ4X_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Toyota_bZ4X_Limited_AWD_2025.jpg/1920px-Toyota_bZ4X_Limited_AWD_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/40/Toyota_bZ4X_Limited_AWD_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Toyota_bZ4X_EA10_Wind_Chill_Pearl_with_Black_roof_01.jpg/1920px-Toyota_bZ4X_EA10_Wind_Chill_Pearl_with_Black_roof_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/df/Toyota_bZ4X_EA10_Wind_Chill_Pearl_with_Black_roof_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Toyota_bZ4X_EA10_Wind_Chill_Pearl_with_Black_roof_02.jpg/1920px-Toyota_bZ4X_EA10_Wind_Chill_Pearl_with_Black_roof_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Toyota_bZ4X_EA10_Wind_Chill_Pearl_with_Black_roof_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2026_Toyota_bZ4X_Touring_%28Norway%29_%281%29.jpg/1920px-2026_Toyota_bZ4X_Touring_%28Norway%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/97/2026_Toyota_bZ4X_Touring_%28Norway%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2026_Toyota_bZ4X_Touring_%28Norway%29_%2810%29.jpg/1920px-2026_Toyota_bZ4X_Touring_%28Norway%29_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/81/2026_Toyota_bZ4X_Touring_%28Norway%29_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2026_Toyota_bZ4X_Touring_%28Norway%29_%2811%29.jpg/1920px-2026_Toyota_bZ4X_Touring_%28Norway%29_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d7/2026_Toyota_bZ4X_Touring_%28Norway%29_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2026_Toyota_bZ4X_Touring_%28Norway%29_%2812%29.jpg/1920px-2026_Toyota_bZ4X_Touring_%28Norway%29_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/59/2026_Toyota_bZ4X_Touring_%28Norway%29_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "トヨタ 新EV bZ7 が驚くほど快適に！",
+  "hashtags": [
+    "#トヨタbZ4X",
+    "#bZ4X",
+    "#ToyotabZ4X",
+    "#Toyota",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Nissangeniss (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "M Raisfath (Wikimedia Commons): CC BY 4.0 ×3",
+    "Ethan Llamas (Wikimedia Commons): CC BY-SA 4.0 ×9",
+    "TTTNIS (Wikimedia Commons): CC0 ×5",
+    "Charles from Port Chester, New York (Wikimedia Commons): CC BY 2.0 ×2, CC0 ×2",
+    "Dinkun Chen (Wikimedia Commons): CC BY-SA 4.0 ×6",
+    "deathpallie325 (Wikimedia Commons): CC BY-SA 4.0",
+    "Chanokchon (Wikimedia Commons): CC BY-SA 4.0",
+    "Ssu (Wikimedia Commons): CC BY-SA 4.0 ×6",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC0 ×2, CC BY-SA 4.0 ×3",
+    "Mariordo (Mario Roberto Durán Ortiz) (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "RegionVisitor90 (Wikimedia Commons): CC BY 4.0",
+    "Alexander Migl (Wikimedia Commons): CC BY-SA 4.0 ×10",
+    "Oq10pass (Wikimedia Commons): CC0 ×3",
+    "RL GNZLZ (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-FqIU4vJ9lt0/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "FqIU4vJ9lt0",
+  "youtube": {
+    "queueId": "FqIU4vJ9lt0",
+    "title": "トヨタ 新EV bZ7 が驚くほど快適に！",
+    "tags": [
+      "トヨタbZ4X",
+      "bZ4X",
+      "ToyotabZ4X",
+      "Toyota",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-16T09:00:00Z"
+  }
+}
