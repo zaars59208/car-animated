@@ -375,14 +375,16 @@
    "title": "トヨタbZ7、ついに全貌解明！テスラを超えた走る未来のラグジュアリーEVが衝撃デビュー",
    "url": "https://www.youtube.com/watch?v=FqIU4vJ9lt0",
    "durationSec": 1113,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-16T09:00:00Z",
    "refPublished": null,
    "job": "yt-FqIU4vJ9lt0",
    "startedAt": "2026-12-14T14:34:41+00:00",
    "car": "Toyota bZ4X",
    "myTitle": "トヨタ 新EV bZ7 が驚くほど快適に！",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-FqIU4vJ9lt0",
+   "madeAt": "2026-12-14T15:08:02.472595+00:00"
   },
   {
    "id": "FMffWeHrMRY",
