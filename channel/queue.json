@@ -392,8 +392,9 @@
    "title": "流出！ダイハツ新型軽トレーラー140万円の衝撃—この価格は本当？2回確認した真実",
    "url": "https://www.youtube.com/watch?v=FMffWeHrMRY",
    "durationSec": 717,
-   "status": "queued",
-   "publishAt": "2026-12-17T09:00:00Z"
+   "status": "failed",
+   "publishAt": "2026-12-17T09:00:00Z",
+   "note": "SystemExit: only 0 free photos of Daihatsu Electronic stability control found"
   },
   {
    "id": "YeSsTC-WvMc",
@@ -3344,5 +3345,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 352
  },
- "updated": "2026-12-15T14:06:15+00:00"
+ "updated": "2026-12-15T14:10:19+00:00"
 }
