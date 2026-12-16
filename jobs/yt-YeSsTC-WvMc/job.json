@@ -1,0 +1,701 @@
+{
+  "version": 1,
+  "title": "スポーツカー",
+  "tagline": "",
+  "vehicleType": "sports",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "スポーツカー",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Driver%2C_Driving_the_open_top_sports_car%2C_Rostov-on-Don%2C_Russia.jpg/1920px-Driver%2C_Driving_the_open_top_sports_car%2C_Rostov-on-Don%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Driver%2C_Driving_the_open_top_sports_car%2C_Rostov-on-Don%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lotec_Sirius_interior.jpg/1920px-Lotec_Sirius_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Lotec_Sirius_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Rassemblement_LBEV_2025_05_%28121%29.jpg/1920px-Rassemblement_LBEV_2025_05_%28121%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/66/Rassemblement_LBEV_2025_05_%28121%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Rassemblement_LBEV_2025_05_%28122%29.jpg/1920px-Rassemblement_LBEV_2025_05_%28122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/37/Rassemblement_LBEV_2025_05_%28122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/English_Roadster_dashboard.jpg/1920px-English_Roadster_dashboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/15/English_Roadster_dashboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/2022-03-19_Alpine_A110_Instrument_panel.jpg/1920px-2022-03-19_Alpine_A110_Instrument_panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4c/2022-03-19_Alpine_A110_Instrument_panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/2022-03-19_Alpine_A110_Instrument_panel_side.jpg/1920px-2022-03-19_Alpine_A110_Instrument_panel_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/49/2022-03-19_Alpine_A110_Instrument_panel_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2022-03-19_Alpine_A110_Wheel.jpg/1920px-2022-03-19_Alpine_A110_Wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f2/2022-03-19_Alpine_A110_Wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Interior_of_an_Alfa_Romeo_33.2_Stradale.jpg/1920px-Interior_of_an_Alfa_Romeo_33.2_Stradale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/14/Interior_of_an_Alfa_Romeo_33.2_Stradale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Alfa_Romeo_4C_cockpit.jpg/1920px-Alfa_Romeo_4C_cockpit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Alfa_Romeo_4C_cockpit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/8CC-Detail-03.jpg/1920px-8CC-Detail-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/29/8CC-Detail-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/8CC-Detail-1.jpg/1920px-8CC-Detail-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e4/8CC-Detail-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/8CC-Detail-2.jpg/1920px-8CC-Detail-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0a/8CC-Detail-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%27_66_-_ITALY_-_Bizzarrini_P538_Rossa_fiammante_con_rollbar_nero_-_red_coupes_exotic_front_barchetta_-_lamborghini_italian_engine.jpg/1920px-%27_66_-_ITALY_-_Bizzarrini_P538_Rossa_fiammante_con_rollbar_nero_-_red_coupes_exotic_front_barchetta_-_lamborghini_italian_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/21/%27_66_-_ITALY_-_Bizzarrini_P538_Rossa_fiammante_con_rollbar_nero_-_red_coupes_exotic_front_barchetta_-_lamborghini_italian_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/The_tire_wheel_of_Alfa_Romeo_8C_Competizione.JPG/1920px-The_tire_wheel_of_Alfa_Romeo_8C_Competizione.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_tire_wheel_of_Alfa_Romeo_8C_Competizione.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Badges_Alfa_8C_%28185845029%29.jpg/1920px-Badges_Alfa_8C_%28185845029%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Badges_Alfa_8C_%28185845029%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Caterham_Roadsport_building_-_101_-_Black_sprayed_radiator_looks_OK_-_Flickr_-_exfordy.jpg/1920px-Caterham_Roadsport_building_-_101_-_Black_sprayed_radiator_looks_OK_-_Flickr_-_exfordy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Caterham_Roadsport_building_-_101_-_Black_sprayed_radiator_looks_OK_-_Flickr_-_exfordy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Ferrari_Monza_By_Iman_Maghsoudi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Ferrari_Monza_By_Iman_Maghsoudi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Rassemblement_LBEV_2025_05_%28137%29.jpg/1920px-Rassemblement_LBEV_2025_05_%28137%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Rassemblement_LBEV_2025_05_%28137%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Middleby_headlamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/90/Middleby_headlamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Alfa_Romeo_33_Stradale_%281968%29_%2855683287988%29.jpg/1920px-Alfa_Romeo_33_Stradale_%281968%29_%2855683287988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Alfa_Romeo_33_Stradale_%281968%29_%2855683287988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/2018_Alpine_A110_interior.jpg/1920px-2018_Alpine_A110_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/56/2018_Alpine_A110_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Middleby_roadster%2C_1909%2C_made_by_Middleby_Automobile_Co.%2C_Reading%2C_Pennsylvania%2C_20_HP%2C_4_cylinder%2C_gasoline_enginer_-_Luray_Caverns_Car_and_Carriage_Museum_-_Luray%2C_Virginia_-_DSC01243.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Middleby_roadster%2C_1909%2C_made_by_Middleby_Automobile_Co.%2C_Reading%2C_Pennsylvania%2C_20_HP%2C_4_cylinder%2C_gasoline_enginer_-_Luray_Caverns_Car_and_Carriage_Museum_-_Luray%2C_Virginia_-_DSC01243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/1991_Isuzu_Impulse_RS_Turbo_%284893528577%29.jpg/1920px-1991_Isuzu_Impulse_RS_Turbo_%284893528577%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/89/1991_Isuzu_Impulse_RS_Turbo_%284893528577%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/1991_Isuzu_Impulse_RS_Turbo.jpg/1920px-1991_Isuzu_Impulse_RS_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0a/1991_Isuzu_Impulse_RS_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Roadster_1924_Model%28PSF%29.png/1920px-Roadster_1924_Model%28PSF%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/26/Roadster_1924_Model%28PSF%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/1929_Pierce-Arrow_coupe_with_rumble_seat_%28346360316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/12/1929_Pierce-Arrow_coupe_with_rumble_seat_%28346360316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Four_Sports_Cars_at_COTA_flkr_333.jpg/1920px-Four_Sports_Cars_at_COTA_flkr_333.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Four_Sports_Cars_at_COTA_flkr_333.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sports_car_front_left.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sports_car_front_left.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Sports_car_side_left.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Sports_car_side_left.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://live.staticflickr.com/1464/26725861676_68450725d7_b.jpg",
+      "fallback": "https://live.staticflickr.com/1464/26725861676_68450725d7_b.jpg"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://live.staticflickr.com/2091/2131590370_e6db7a1698_b.jpg",
+      "fallback": "https://live.staticflickr.com/2091/2131590370_e6db7a1698_b.jpg"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9539.jpg/1920px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9539.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/aa/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9539.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9540.jpg/1920px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9540.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ce/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9540.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9541.jpg/1920px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9541.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/50/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9541.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9564.jpg/1920px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9564.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4b/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9564.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9639.jpg/1920px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9639.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ed/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9639.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9640.jpg/1920px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9640.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c1/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_--_2018_--_9640.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_MF5_--_2018_--_9533.jpg/1920px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_MF5_--_2018_--_9533.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c7/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_MF5_--_2018_--_9533.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_MF5_--_2018_--_9535.jpg/1920px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_MF5_--_2018_--_9535.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/55/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_MF5_--_2018_--_9535.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_MF5_--_2018_--_9562.jpg/1920px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_MF5_--_2018_--_9562.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5c/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_MF5_--_2018_--_9562.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_MF5_--_2018_--_9637.jpg/1920px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_MF5_--_2018_--_9637.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4b/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_GT_MF5_--_2018_--_9637.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Roadster_--_2018_--_9552-4.jpg/1920px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Roadster_--_2018_--_9552-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c6/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Roadster_--_2018_--_9552-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9549-51.jpg/1920px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9549-51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f6/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9549-51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9588.jpg/1920px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9588.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7b/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9588.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9588_%28bw%29.jpg/1920px-D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9588_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9c/D%C3%BClmen%2C_Wiesmann_Sports_Cars%2C_Wiesmann_Spyder_Concept_--_2018_--_9588_%28bw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sports_cars_in_the_central_district_%28%22centre_ville%22%29_of_Beirut_1_2016.jpg/1920px-Sports_cars_in_the_central_district_%28%22centre_ville%22%29_of_Beirut_1_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/00/Sports_cars_in_the_central_district_%28%22centre_ville%22%29_of_Beirut_1_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sports_cars_in_the_central_district_%28%22centre_ville%22%29_of_Beirut_2_2016.jpg/1920px-Sports_cars_in_the_central_district_%28%22centre_ville%22%29_of_Beirut_2_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Sports_cars_in_the_central_district_%28%22centre_ville%22%29_of_Beirut_2_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Sports_cars_in_the_central_district_%28%22centre_ville%22%29_of_Beirut_3_2016.jpg/1920px-Sports_cars_in_the_central_district_%28%22centre_ville%22%29_of_Beirut_3_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sports_cars_in_the_central_district_%28%22centre_ville%22%29_of_Beirut_3_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://live.staticflickr.com/4086/5005285397_170d728a8f_b.jpg",
+      "fallback": "https://live.staticflickr.com/4086/5005285397_170d728a8f_b.jpg"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Paris_2010_sports_car.jpg/1920px-Paris_2010_sports_car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/97/Paris_2010_sports_car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Alfa_Romeo_mg_2176.jpg/1920px-Alfa_Romeo_mg_2176.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/04/Alfa_Romeo_mg_2176.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Alfa_Romeo_mg_2177.jpg/1920px-Alfa_Romeo_mg_2177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Alfa_Romeo_mg_2177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2022_Renault_Alpine_A110_%2813317%29.jpg/1920px-2022_Renault_Alpine_A110_%2813317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ea/2022_Renault_Alpine_A110_%2813317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2022_Renault_Alpine_A110_%2835023%29.jpg/1920px-2022_Renault_Alpine_A110_%2835023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ac/2022_Renault_Alpine_A110_%2835023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_8563.jpg/1920px-Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_8563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_8563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_9132.jpg/1920px-Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_9132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/da/Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_9132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_9171.jpg/1920px-Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_9171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_9171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_9175.jpg/1920px-Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_9175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/99/Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_9175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_9183.jpg/1920px-Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_9183.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/af/Alfa_Romeo_33_Stradale_%282023%29_Auto_Zuerich_2026_IMG_9183.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "マツダ 新型スポーツカー解説！ロータリー復活",
+  "hashtags": [
+    "#スポーツカー",
+    "#Sportscar",
+    "#MazdaSportscar",
+    "#Mazda",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Vyacheslav Argenberg (Wikimedia Commons): CC BY 4.0",
+    "In Vitrio (Wikimedia Commons): CC BY-SA 4.0",
+    "WikiGenesis (Wikimedia Commons): CC BY-SA 4.0 ×3",
+    "Wikisympathisant (Wikimedia Commons): CC BY-SA 4.0",
+    "Crazy1880 (Wikimedia Commons): CC BY-SA 4.0 ×3",
+    "Yanko Malinov (Wikimedia Commons): CC BY-SA 4.0",
+    "Petar Milošević (Wikimedia Commons): CC BY-SA 4.0",
+    "Matthias v.d. Elbe (Wikimedia Commons): CC BY-SA 3.0 ×2, CC BY 3.0",
+    "Rennett Stowe (Wikimedia Commons): CC BY 2.0 it",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC0",
+    "Craig Morey from Emsworth, Hants, UK (Wikimedia Commons): CC BY-SA 2.0",
+    "Brian Snelson from Hockley, Essex, England (Wikimedia Commons): CC BY 2.0",
+    "Marioalbertoestrella (Wikimedia Commons): CC BY-SA 4.0",
+    "Daderot (Wikimedia Commons): CC0 ×2",
+    "Charles (Wikimedia Commons): CC0",
+    "Falcon® Photography from France (Wikimedia Commons): CC BY-SA 2.0",
+    "dave_7 from Lethbridge, Canada (Wikimedia Commons): CC BY 2.0",
+    "[1] from Lethbridge, CanadaCropped, plates blurred, Isuzu lo (Wikimedia Commons): CC BY 2.0",
+    "Pearson Scott Foresman (Wikimedia Commons): Public domain",
+    "D. Miller from MI. USA (Wikimedia Commons): CC BY 2.0",
+    "Gillfoto (Wikimedia Commons): CC BY-SA 4.0",
+    "Kurt Kaiser (Wikimedia Commons): CC0 ×2",
+    "lmbythesea (Flickr): CC BY 2.0",
+    "taberandrew (Flickr): CC BY 2.0",
+    "Dietmar Rabich (Wikimedia Commons): CC BY-SA 4.0 ×14",
+    "Bdx (Wikimedia Commons): CC BY-SA 4.0 ×3",
+    "Martin Pettitt (Flickr): CC BY 2.0",
+    "Mark Chatterley from Didcot, England (Wikimedia Commons): CC BY 2.0",
+    "Rama (Wikimedia Commons): CC BY-SA 2.0 fr ×2",
+    "Calreyn88 (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Alexander Migl (Wikimedia Commons): CC BY-SA 4.0 ×5",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-YeSsTC-WvMc/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "YeSsTC-WvMc",
+  "youtube": {
+    "queueId": "YeSsTC-WvMc",
+    "title": "マツダ 新型スポーツカー解説！ロータリー復活",
+    "tags": [
+      "スポーツカー",
+      "Sportscar",
+      "MazdaSportscar",
+      "Mazda",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-18T09:00:00Z"
+  }
+}

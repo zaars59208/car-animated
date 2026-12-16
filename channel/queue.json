@@ -402,8 +402,14 @@
    "title": "520Nmの怪物！2027新型マツダ スポーツカー—これが本物？ロータリー復活で完全進化した真実",
    "url": "https://www.youtube.com/watch?v=YeSsTC-WvMc",
    "durationSec": 708,
-   "status": "queued",
-   "publishAt": "2026-12-18T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-18T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-YeSsTC-WvMc",
+   "startedAt": "2026-12-16T21:23:10+00:00",
+   "car": "Mazda Sports car",
+   "myTitle": "マツダ 新型スポーツカー解説！ロータリー復活",
+   "note": ""
   },
   {
    "id": "rzL3I4rqKyc",
@@ -3354,5 +3360,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 353
  },
- "updated": "2026-12-16T21:12:00+00:00"
+ "updated": "2026-12-16T21:23:10+00:00"
 }
