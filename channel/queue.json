@@ -3355,12 +3355,30 @@
    "durationSec": 668,
    "status": "queued",
    "publishAt": "2027-11-10T09:00:00Z"
+  },
+  {
+   "id": "v6J3tZu4KFw",
+   "order": 354,
+   "title": "ついにベール脱ぐ!2027年型トヨタ軽ワゴン|1,800cc&120万円は本当に買いなのか徹底レビュー",
+   "url": "https://www.youtube.com/watch?v=v6J3tZu4KFw",
+   "durationSec": 818,
+   "status": "queued",
+   "publishAt": "2027-11-11T09:00:00Z"
+  },
+  {
+   "id": "HLx4kRHX95I",
+   "order": 355,
+   "title": "【ついに発表】2027年型トヨタ・軽SUVが登場！価格はわずか112万円、車重750kgの新・格安SUVを徹底レビュー",
+   "url": "https://www.youtube.com/watch?v=HLx4kRHX95I",
+   "durationSec": 807,
+   "status": "queued",
+   "publishAt": "2027-11-12T09:00:00Z"
   }
  ],
  "reference": {
   "url": "https://www.youtube.com/@DmAutoreviews-p9m",
   "name": "Dm Auto reviews . 78K views ",
-  "count": 353
+  "count": 355
  },
- "updated": "2026-12-17T06:03:12+00:00"
+ "updated": "2026-12-17T13:22:11+00:00"
 }
