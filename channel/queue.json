@@ -419,14 +419,16 @@
    "title": "ついに解禁！誰も教えてくれなかったトヨタ・ルーミー新型の真実｜DM AutoReviews",
    "url": "https://www.youtube.com/watch?v=rzL3I4rqKyc",
    "durationSec": 795,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-19T09:00:00Z",
    "refPublished": null,
    "job": "yt-rzL3I4rqKyc",
    "startedAt": "2026-12-17T13:29:18+00:00",
    "car": "Toyota Roomy",
    "myTitle": "トヨタ・ルーミー 新型の真実！",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-rzL3I4rqKyc",
+   "madeAt": "2026-12-17T13:53:46.269103+00:00"
   },
   {
    "id": "FZdVSLINzts",
