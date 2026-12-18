@@ -436,8 +436,14 @@
    "title": "ついに解禁！ダイハツ2026年新型軽自動車、全て暴露します【衝撃の真実】",
    "url": "https://www.youtube.com/watch?v=FZdVSLINzts",
    "durationSec": 691,
-   "status": "queued",
-   "publishAt": "2026-12-20T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-20T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-FZdVSLINzts",
+   "startedAt": "2026-12-18T13:08:39+00:00",
+   "car": "Daihatsu Kei car",
+   "myTitle": "ダイハツ新型軽自動車徹底解剖！",
+   "note": ""
   },
   {
    "id": "U0bRa0cpu3s",
@@ -3406,5 +3412,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 357
  },
- "updated": "2026-12-18T12:57:06+00:00"
+ "updated": "2026-12-18T13:08:39+00:00"
 }
