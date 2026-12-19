@@ -453,8 +453,14 @@
    "title": "これを知らずに買うと必ず後悔する！ヴォクシー2026衝撃スペック公開—買う前に見て",
    "url": "https://www.youtube.com/watch?v=U0bRa0cpu3s",
    "durationSec": 802,
-   "status": "queued",
-   "publishAt": "2026-12-21T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-21T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-U0bRa0cpu3s",
+   "startedAt": "2026-12-19T12:42:38+00:00",
+   "car": "Toyota Voxy",
+   "myTitle": "ヴォクシー2026新機能徹底解説！",
+   "note": ""
   },
   {
    "id": "KqDDrh6h_iE",
@@ -3423,5 +3429,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 358
  },
- "updated": "2026-12-19T12:26:51+00:00"
+ "updated": "2026-12-19T12:42:38+00:00"
 }
