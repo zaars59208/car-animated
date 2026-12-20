@@ -3424,12 +3424,30 @@
    "durationSec": 638,
    "status": "queued",
    "publishAt": "2027-11-15T09:00:00Z"
+  },
+  {
+   "id": "tQjDD8D808Y",
+   "order": 359,
+   "title": "ついに正式公開!ホンダ「4輪スーパーカブ・キャビン」計画の全貌|車検なし・年間税金3,700円・22cmガルウィング・185L荷室を徹底レビュー",
+   "url": "https://www.youtube.com/watch?v=tQjDD8D808Y",
+   "durationSec": 907,
+   "status": "queued",
+   "publishAt": "2027-11-16T09:00:00Z"
+  },
+  {
+   "id": "2k4dj24vDDI",
+   "order": 360,
+   "title": "【ついに完全公開！】新型三菱パジェロミニ登場！燃費35km/L＆価格149万8000円？スズキ・ジムニーに勝てるのか？",
+   "url": "https://www.youtube.com/watch?v=2k4dj24vDDI",
+   "durationSec": 899,
+   "status": "queued",
+   "publishAt": "2027-11-17T09:00:00Z"
   }
  ],
  "reference": {
   "url": "https://www.youtube.com/@DmAutoreviews-p9m",
   "name": "Dm Auto reviews . 78K views ",
-  "count": 358
+  "count": 360
  },
- "updated": "2026-12-20T05:15:07+00:00"
+ "updated": "2026-12-20T12:32:38+00:00"
 }
