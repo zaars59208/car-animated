@@ -470,8 +470,14 @@
    "title": "ついに解禁！トヨタ2026年新型軽自動車、115万円の衝撃価格が日本を震わせた！誰も知らなかった真実を完全暴露",
    "url": "https://www.youtube.com/watch?v=KqDDrh6h_iE",
    "durationSec": 834,
-   "status": "queued",
-   "publishAt": "2026-12-22T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-22T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-KqDDrh6h_iE",
+   "startedAt": "2026-12-20T12:39:10+00:00",
+   "car": "Toyota Kei car",
+   "myTitle": "トヨタ新軽自動車解禁！驚愕の価格と秘密",
+   "note": ""
   },
   {
    "id": "UPWhxOP2PoU",
@@ -3449,5 +3455,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 360
  },
- "updated": "2026-12-20T12:32:38+00:00"
+ "updated": "2026-12-20T12:39:10+00:00"
 }

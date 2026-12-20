@@ -1,0 +1,685 @@
+{
+  "version": 1,
+  "title": "軽自動車",
+  "tagline": "",
+  "vehicleType": "sedan",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "軽自動車",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://live.staticflickr.com/4275/34969054395_0f2e19d1b8_b.jpg",
+      "fallback": "https://live.staticflickr.com/4275/34969054395_0f2e19d1b8_b.jpg"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Electricity_Supply_Unit_of_Daihatsu_e-Atrai.jpg/1920px-Electricity_Supply_Unit_of_Daihatsu_e-Atrai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/55/Electricity_Supply_Unit_of_Daihatsu_e-Atrai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/ASF_2.0_Interior_at_the_Japan_Mobility_Show_2025.jpg/1920px-ASF_2.0_Interior_at_the_Japan_Mobility_Show_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d8/ASF_2.0_Interior_at_the_Japan_Mobility_Show_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2024_Nissan_Sakura_G_interior.jpg/1920px-2024_Nissan_Sakura_G_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/10/2024_Nissan_Sakura_G_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2022_ASF_2.0_interior.jpg/1920px-2022_ASF_2.0_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2022_ASF_2.0_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Japan-Mobility-Show-2025-RuinDig_2157.jpg/1920px-Japan-Mobility-Show-2025-RuinDig_2157.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Japan-Mobility-Show-2025-RuinDig_2157.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Japan-Mobility-Show-2023-RuinDig_424.jpg/1920px-Japan-Mobility-Show-2023-RuinDig_424.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/57/Japan-Mobility-Show-2023-RuinDig_424.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Japan-Mobility-Show-2023-RuinDig_870.jpg/1920px-Japan-Mobility-Show-2023-RuinDig_870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/38/Japan-Mobility-Show-2023-RuinDig_870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Moscow%2C_Daihatsu_Hijet_Cargo_%2810th_gen%29_Oct_2026_01.jpg/1920px-Moscow%2C_Daihatsu_Hijet_Cargo_%2810th_gen%29_Oct_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/91/Moscow%2C_Daihatsu_Hijet_Cargo_%2810th_gen%29_Oct_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Moscow%2C_Daihatsu_Hijet_Cargo_%2810th_gen%29_Oct_2026_02.jpg/1920px-Moscow%2C_Daihatsu_Hijet_Cargo_%2810th_gen%29_Oct_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Moscow%2C_Daihatsu_Hijet_Cargo_%2810th_gen%29_Oct_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Moscow%2C_Honda_N-Box_%282nd_generation%29_red_Sept_2025_01.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_generation%29_red_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/97/Moscow%2C_Honda_N-Box_%282nd_generation%29_red_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Moscow%2C_Honda_N-Box_%282nd_generation%29_red_Sept_2025_02.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_generation%29_red_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Moscow%2C_Honda_N-Box_%282nd_generation%29_red_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Moscow%2C_Daihatsu_Hijet_Cargo%2C_Sept_2025_10.jpg/1920px-Moscow%2C_Daihatsu_Hijet_Cargo%2C_Sept_2025_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Moscow%2C_Daihatsu_Hijet_Cargo%2C_Sept_2025_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Moscow%2C_Daihatsu_Hijet_Cargo%2C_Sept_2025_12.jpg/1920px-Moscow%2C_Daihatsu_Hijet_Cargo%2C_Sept_2025_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Moscow%2C_Daihatsu_Hijet_Cargo%2C_Sept_2025_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Moscow%2C_Daihatsu_Hijet_Cargo%2C_Sept_2025_02.jpg/1920px-Moscow%2C_Daihatsu_Hijet_Cargo%2C_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Moscow%2C_Daihatsu_Hijet_Cargo%2C_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Moscow%2C_Daihatsy_Hijet_Cargo%2C_July_2026_01.jpg/1920px-Moscow%2C_Daihatsy_Hijet_Cargo%2C_July_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/20/Moscow%2C_Daihatsy_Hijet_Cargo%2C_July_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Moscow%2C_Daihatsu_Hijet_Cargo%2C_Sept_2025_01.jpg/1920px-Moscow%2C_Daihatsu_Hijet_Cargo%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Moscow%2C_Daihatsu_Hijet_Cargo%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/NRMA_Drivers_Seat_-_Flickr_-_NRMA_New_Cars.jpg/1920px-NRMA_Drivers_Seat_-_Flickr_-_NRMA_New_Cars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b4/NRMA_Drivers_Seat_-_Flickr_-_NRMA_New_Cars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/JAPAN_license_plate_4_wheel_trucks_%28550cc_-_Flickr_-_woody1778a.jpg/1920px-JAPAN_license_plate_4_wheel_trucks_%28550cc_-_Flickr_-_woody1778a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/38/JAPAN_license_plate_4_wheel_trucks_%28550cc_-_Flickr_-_woody1778a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/The_tire_wheel_of_Mitsubishi_eK_X_EV%22Smooth_%C3%97_Tough%22.jpg/1920px-The_tire_wheel_of_Mitsubishi_eK_X_EV%22Smooth_%C3%97_Tough%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a1/The_tire_wheel_of_Mitsubishi_eK_X_EV%22Smooth_%C3%97_Tough%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/The_tire_wheel_of_Nissan_SAKURA_G_%28KE0%29.jpg/1920px-The_tire_wheel_of_Nissan_SAKURA_G_%28KE0%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d0/The_tire_wheel_of_Nissan_SAKURA_G_%28KE0%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/The_tire_wheel_of_Nissan_SAKURA_G_%28ZAA-B6AW%29.jpg/1920px-The_tire_wheel_of_Nissan_SAKURA_G_%28ZAA-B6AW%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fd/The_tire_wheel_of_Nissan_SAKURA_G_%28ZAA-B6AW%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_tire_wheel_of_Mitsubishi_eK_X_EV_G_%28ZAA-B5AW-LDCB%29.jpg/1920px-The_tire_wheel_of_Mitsubishi_eK_X_EV_G_%28ZAA-B5AW-LDCB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/65/The_tire_wheel_of_Mitsubishi_eK_X_EV_G_%28ZAA-B5AW-LDCB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/The_engineroom_of_Nissan_SAKURA_X_%28ZAA-B6AW%29.jpg/1920px-The_engineroom_of_Nissan_SAKURA_X_%28ZAA-B6AW%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4c/The_engineroom_of_Nissan_SAKURA_X_%28ZAA-B6AW%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mitsubishi_i_MiEV_engine_room.jpg/1920px-Mitsubishi_i_MiEV_engine_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Mitsubishi_i_MiEV_engine_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Autosandal_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/29/Autosandal_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mitsubishi_i-MiEV_2009-2018_%282%29.jpg/1920px-Mitsubishi_i-MiEV_2009-2018_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Mitsubishi_i-MiEV_2009-2018_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Mitsubishi_i-MiEV_2009-2018_%281%29.jpg/1920px-Mitsubishi_i-MiEV_2009-2018_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Mitsubishi_i-MiEV_2009-2018_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Kei_Car_Certification_on_a_Mitsubishi_i_MiEV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Kei_Car_Certification_on_a_Mitsubishi_i_MiEV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Gdansk_Mitsubishi_i-MIEV.jpg/1920px-Gdansk_Mitsubishi_i-MIEV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Gdansk_Mitsubishi_i-MIEV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_Peak%2C_%D0%93%D0%BE%D0%BD%D0%BA%D0%BE%D0%BD%D0%B3_-_panoramio_%281%29.jpg/1920px-The_Peak%2C_%D0%93%D0%BE%D0%BD%D0%BA%D0%BE%D0%BD%D0%B3_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d9/The_Peak%2C_%D0%93%D0%BE%D0%BD%D0%BA%D0%BE%D0%BD%D0%B3_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2024_Nissan_Sakura_X_rear.jpg/1920px-2024_Nissan_Sakura_X_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/01/2024_Nissan_Sakura_X_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Mitsubishi_Minicab_EV_CD_20.0kWh_4-seater_%2723_%283%29.jpg/1920px-Mitsubishi_Minicab_EV_CD_20.0kWh_4-seater_%2723_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Mitsubishi_Minicab_EV_CD_20.0kWh_4-seater_%2723_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Daihatsu_e-Atrai_%28GIIAS_2026%29.jpg/1920px-Daihatsu_e-Atrai_%28GIIAS_2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/19/Daihatsu_e-Atrai_%28GIIAS_2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Moscow%2C_Nissan_NV100_%28third_generation%29_%D0%90%D0%BD%D0%BD%D0%BD%D1%83%D1%88%D0%BA%D0%B0_June_2026_02.jpg/1920px-Moscow%2C_Nissan_NV100_%28third_generation%29_%D0%90%D0%BD%D0%BD%D0%BD%D1%83%D1%88%D0%BA%D0%B0_June_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Moscow%2C_Nissan_NV100_%28third_generation%29_%D0%90%D0%BD%D0%BD%D0%BD%D1%83%D1%88%D0%BA%D0%B0_June_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Moscow%2C_Nissan_NV100_%28third_generation%29_%D0%90%D0%BD%D0%BD%D0%BD%D1%83%D1%88%D0%BA%D0%B0_June_2026_03.jpg/1920px-Moscow%2C_Nissan_NV100_%28third_generation%29_%D0%90%D0%BD%D0%BD%D0%BD%D1%83%D1%88%D0%BA%D0%B0_June_2026_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Moscow%2C_Nissan_NV100_%28third_generation%29_%D0%90%D0%BD%D0%BD%D0%BD%D1%83%D1%88%D0%BA%D0%B0_June_2026_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Moscow%2C_Nissan_NV100_%28third_generation%29_%D0%90%D0%BD%D0%BD%D0%BD%D1%83%D1%88%D0%BA%D0%B0_June_2026_04.jpg/1920px-Moscow%2C_Nissan_NV100_%28third_generation%29_%D0%90%D0%BD%D0%BD%D0%BD%D1%83%D1%88%D0%BA%D0%B0_June_2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Moscow%2C_Nissan_NV100_%28third_generation%29_%D0%90%D0%BD%D0%BD%D0%BD%D1%83%D1%88%D0%BA%D0%B0_June_2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Moscow%2C_Honda_N-wgn_black%2C_May_2026_02.jpg/1920px-Moscow%2C_Honda_N-wgn_black%2C_May_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Moscow%2C_Honda_N-wgn_black%2C_May_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Moscow%2C_Honda_N-wgn_silver-blue_May_2026_02.jpg/1920px-Moscow%2C_Honda_N-wgn_silver-blue_May_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Moscow%2C_Honda_N-wgn_silver-blue_May_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Moscow%2C_Honda_N-wgn_silver-blue_May_2026_03.jpg/1920px-Moscow%2C_Honda_N-wgn_silver-blue_May_2026_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Moscow%2C_Honda_N-wgn_silver-blue_May_2026_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Moscow%2C_Daihatsu_Atrai_military-green%2C_May_2026_01.jpg/1920px-Moscow%2C_Daihatsu_Atrai_military-green%2C_May_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Moscow%2C_Daihatsu_Atrai_military-green%2C_May_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_01.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/28/Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_03.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/88/Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_05.jpg/1920px-Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/93/Moscow%2C_Honda_N-Box_%282nd_generation%29_red%2C_May_2026_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Moscow%2C_Subaru_R2%2C_May_2026_01.jpg/1920px-Moscow%2C_Subaru_R2%2C_May_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/83/Moscow%2C_Subaru_R2%2C_May_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Moscow%2C_Mitsubishi_MIEV_-_Russian_Post%2C_Mar_2026_01-1.jpg/1920px-Moscow%2C_Mitsubishi_MIEV_-_Russian_Post%2C_Mar_2026_01-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Moscow%2C_Mitsubishi_MIEV_-_Russian_Post%2C_Mar_2026_01-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Honda_N-ONE_e-L_%2726_%283%29.png/1920px-Honda_N-ONE_e-L_%2726_%283%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Honda_N-ONE_e-L_%2726_%283%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/ASF_2.0_PT_at_the_Japan_Mobility_Show_2025.jpg/1920px-ASF_2.0_PT_at_the_Japan_Mobility_Show_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/12/ASF_2.0_PT_at_the_Japan_Mobility_Show_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/ASF_2.0_at_the_Japan_Mobility_Show_2025.jpg/1920px-ASF_2.0_at_the_Japan_Mobility_Show_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/93/ASF_2.0_at_the_Japan_Mobility_Show_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/AIM_EVM.jpg/1920px-AIM_EVM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/ba/AIM_EVM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/AIM_EVM_rear.jpg/1920px-AIM_EVM_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/61/AIM_EVM_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/AIM_EVM_single-seater.jpg/1920px-AIM_EVM_single-seater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/22/AIM_EVM_single-seater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/BYD_Racco_Prototype.jpg/1920px-BYD_Racco_Prototype.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b6/BYD_Racco_Prototype.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/BYD_Racco_Prototype_rear.jpg/1920px-BYD_Racco_Prototype_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/34/BYD_Racco_Prototype_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Honda_Micro_EV.jpg/1920px-Honda_Micro_EV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Honda_Micro_EV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Honda_Micro_EV_rear.jpg/1920px-Honda_Micro_EV_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Honda_Micro_EV_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Honda_N-ONE_e_L.jpg/1920px-Honda_N-ONE_e_L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/14/Honda_N-ONE_e_L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Moscow%2C_Honda_N-box_Custom_%282nd_gen%29_Sept_2025_01.jpg/1920px-Moscow%2C_Honda_N-box_Custom_%282nd_gen%29_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/db/Moscow%2C_Honda_N-box_Custom_%282nd_gen%29_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Moscow%2C_Honda_N-Box_Slash%2C_Sept_2025_01.jpg/1920px-Moscow%2C_Honda_N-Box_Slash%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Moscow%2C_Honda_N-Box_Slash%2C_Sept_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Moscow%2C_Honda_N-Box_Slash%2C_Sept_2025_02.jpg/1920px-Moscow%2C_Honda_N-Box_Slash%2C_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/10/Moscow%2C_Honda_N-Box_Slash%2C_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "トヨタ新軽自動車解禁！驚愕の価格と秘密",
+  "hashtags": [
+    "#軽自動車",
+    "#Keicar",
+    "#ToyotaKeicar",
+    "#Toyota",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Vasconium (Flickr): CC BY-SA 2.0",
+    "TTTNIS (Wikimedia Commons): CC0 ×12",
+    "SuFlyer (Wikimedia Commons): CC0 ×3",
+    "RuinDig/Yuki Uchida (Wikimedia Commons): CC BY 4.0 ×3",
+    "Retired electrician (Wikimedia Commons): CC0 ×24",
+    "NRMA Motoring and Services from Sydney, Australia (Wikimedia Commons): CC BY 2.0",
+    "Jerry \"Woody\" from Edmonton, Canada (Wikimedia Commons): CC BY-SA 2.0",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC BY-SA 4.0 ×5",
+    "Morio (Wikimedia Commons): CC BY-SA 3.0",
+    "Muyo (Wikimedia Commons): CC BY-SA 3.0",
+    "Oq10pass (Wikimedia Commons): CC0 ×4",
+    "ChengH (Wikimedia Commons): CC BY-SA 3.0",
+    "Andrzej Otrębski (Wikimedia Commons): CC BY-SA 4.0",
+    "Богдан Митронов-Слоб… (Wikimedia Commons): CC BY 3.0",
+    "Sulthan Naufal (Wikimedia Commons): CC BY-SA 4.0",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-KqDDrh6h_iE/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "KqDDrh6h_iE",
+  "youtube": {
+    "queueId": "KqDDrh6h_iE",
+    "title": "トヨタ新軽自動車解禁！驚愕の価格と秘密",
+    "tags": [
+      "軽自動車",
+      "Keicar",
+      "ToyotaKeicar",
+      "Toyota",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-22T09:00:00Z"
+  }
+}
