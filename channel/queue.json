@@ -487,14 +487,16 @@
    "title": "新型カローラ2026、本当に進化した？カムリより賢い選択か正直に徹底レビュー",
    "url": "https://www.youtube.com/watch?v=UPWhxOP2PoU",
    "durationSec": 746,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-23T09:00:00Z",
    "refPublished": null,
    "job": "yt-UPWhxOP2PoU",
    "startedAt": "2026-12-21T15:55:20+00:00",
    "car": "Toyota Corolla",
    "myTitle": "2026 Toyota Corolla 新発売車両徹底解剖",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-UPWhxOP2PoU",
+   "madeAt": "2026-12-21T16:26:13.952303+00:00"
   },
   {
    "id": "sW3fJw_ZHH0",
