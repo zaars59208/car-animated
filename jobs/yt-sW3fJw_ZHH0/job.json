@@ -1,0 +1,684 @@
+{
+  "version": 1,
+  "title": "三菱 パジェロミニ",
+  "tagline": "",
+  "vehicleType": "suv",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "三菱 パジェロミニ",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Mitsubishi_pajero_mini_20260503.jpg/1920px-Mitsubishi_pajero_mini_20260503.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/39/Mitsubishi_pajero_mini_20260503.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Mitsubishi_Pajero_Mini_interior_-_Flickr_-_dave_7.jpg/1920px-Mitsubishi_Pajero_Mini_interior_-_Flickr_-_dave_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Mitsubishi_Pajero_Mini_interior_-_Flickr_-_dave_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Mitsubishi_Pajero_Mini_-_Flickr_-_dave_7.jpg/1920px-Mitsubishi_Pajero_Mini_-_Flickr_-_dave_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/22/Mitsubishi_Pajero_Mini_-_Flickr_-_dave_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://live.staticflickr.com/4523/38723136861_460a3c8025_b.jpg",
+      "fallback": "https://live.staticflickr.com/4523/38723136861_460a3c8025_b.jpg"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Mitsubishi_Pajero_Mini_VR-II_Turbo_4%C3%974_%281995%29_%2853803011228%29.jpg/1920px-Mitsubishi_Pajero_Mini_VR-II_Turbo_4%C3%974_%281995%29_%2853803011228%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Mitsubishi_Pajero_Mini_VR-II_Turbo_4%C3%974_%281995%29_%2853803011228%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mitsubishi_Pajero_Mini_VR-II_Turbo_4%C3%974_%281995%29_%2852457713797%29.jpg/1920px-Mitsubishi_Pajero_Mini_VR-II_Turbo_4%C3%974_%281995%29_%2852457713797%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Mitsubishi_Pajero_Mini_VR-II_Turbo_4%C3%974_%281995%29_%2852457713797%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Mitsubishi_Pajero_Mini_VR-II_Turbo_4%C3%974_%281995%29_%2852458235336%29.jpg/1920px-Mitsubishi_Pajero_Mini_VR-II_Turbo_4%C3%974_%281995%29_%2852458235336%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/63/Mitsubishi_Pajero_Mini_VR-II_Turbo_4%C3%974_%281995%29_%2852458235336%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Mitsubishi_Pajero_Mini_VR-II_Turbo_4%C3%974_%281995%29_%2852458683855%29.jpg/1920px-Mitsubishi_Pajero_Mini_VR-II_Turbo_4%C3%974_%281995%29_%2852458683855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/68/Mitsubishi_Pajero_Mini_VR-II_Turbo_4%C3%974_%281995%29_%2852458683855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/1995_Mitsubishi_Pajero_Mini_VR-II_dashboard.jpg/1920px-1995_Mitsubishi_Pajero_Mini_VR-II_dashboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ce/1995_Mitsubishi_Pajero_Mini_VR-II_dashboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://live.staticflickr.com/3148/5823461972_a79a1d51e6_b.jpg",
+      "fallback": "https://live.staticflickr.com/3148/5823461972_a79a1d51e6_b.jpg"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Mitsubishi_pajero_mini_duke_20260502.jpg/1920px-Mitsubishi_pajero_mini_duke_20260502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Mitsubishi_pajero_mini_duke_20260502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mitsubishi_Pajero_Mini_rear_-_Flickr_-_dave_7.jpg/1920px-Mitsubishi_Pajero_Mini_rear_-_Flickr_-_dave_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/51/Mitsubishi_Pajero_Mini_rear_-_Flickr_-_dave_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Nissan_CBA-NF15_Juke_NISMO_-_Mitsubishi_ABA-H58A_Pajero_Mini_%2822122613310%29.jpg/1920px-Nissan_CBA-NF15_Juke_NISMO_-_Mitsubishi_ABA-H58A_Pajero_Mini_%2822122613310%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/55/Nissan_CBA-NF15_Juke_NISMO_-_Mitsubishi_ABA-H58A_Pajero_Mini_%2822122613310%29.jpg"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Mitsubishi_Pajero_Mini_side_-_Flickr_-_dave_7.jpg/1920px-Mitsubishi_Pajero_Mini_side_-_Flickr_-_dave_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mitsubishi_Pajero_Mini_side_-_Flickr_-_dave_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Mitsubishi_Pajero_Mini_Duke_right_front_quarter_view.jpg/1920px-Mitsubishi_Pajero_Mini_Duke_right_front_quarter_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/34/Mitsubishi_Pajero_Mini_Duke_right_front_quarter_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mitsubishi_Pajero_mini_VR_rear_second_version.jpg/1920px-Mitsubishi_Pajero_mini_VR_rear_second_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/33/Mitsubishi_Pajero_mini_VR_rear_second_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Mitsubishi_Pajero_Mini_rear.jpg/1920px-Mitsubishi_Pajero_Mini_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/77/Mitsubishi_Pajero_Mini_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Mitsubishi_PAJERO_MINI_XR-II_%28H51A%29_rear.JPG/1920px-Mitsubishi_PAJERO_MINI_XR-II_%28H51A%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Mitsubishi_PAJERO_MINI_XR-II_%28H51A%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Mitsubishi_PAJERO_MINI_EXCEED_%28ABA-H58A%29_front.jpg/1920px-Mitsubishi_PAJERO_MINI_EXCEED_%28ABA-H58A%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Mitsubishi_PAJERO_MINI_EXCEED_%28ABA-H58A%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Mitsubishi_PAJERO_MINI_EXCEED_%28ABA-H58A%29_rear.jpg/1920px-Mitsubishi_PAJERO_MINI_EXCEED_%28ABA-H58A%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/94/Mitsubishi_PAJERO_MINI_EXCEED_%28ABA-H58A%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mitsubishi_PAJERO_MINI_VR-II_%28E-H56A%29_front.jpg/1920px-Mitsubishi_PAJERO_MINI_VR-II_%28E-H56A%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Mitsubishi_PAJERO_MINI_VR-II_%28E-H56A%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mitsubishi_PAJERO_MINI_VR-II_%28E-H56A%29_rear.jpg/1920px-Mitsubishi_PAJERO_MINI_VR-II_%28E-H56A%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/35/Mitsubishi_PAJERO_MINI_VR-II_%28E-H56A%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Mitsubishi_PAJERO_MINI_Limited_%28ABA-H53A%29_front.jpg/1920px-Mitsubishi_PAJERO_MINI_Limited_%28ABA-H53A%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Mitsubishi_PAJERO_MINI_Limited_%28ABA-H53A%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Mitsubishi_PAJERO_MINI_Limited_%28ABA-H53A%29_rear.jpg/1920px-Mitsubishi_PAJERO_MINI_Limited_%28ABA-H53A%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/17/Mitsubishi_PAJERO_MINI_Limited_%28ABA-H53A%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Mitsubishi_PAJERO_MINI_%28H58A%29_rear.JPG/1920px-Mitsubishi_PAJERO_MINI_%28H58A%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Mitsubishi_PAJERO_MINI_%28H58A%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Mitsubishi_PAJERO_MINI_Duke_%28GF-H58A%29_front.jpg/1920px-Mitsubishi_PAJERO_MINI_Duke_%28GF-H58A%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/52/Mitsubishi_PAJERO_MINI_Duke_%28GF-H58A%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mitsubishi_PAJERO_MINI_Duke_%28GF-H58A%29_rear.jpg/1920px-Mitsubishi_PAJERO_MINI_Duke_%28GF-H58A%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mitsubishi_PAJERO_MINI_Duke_%28GF-H58A%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mitsubishi_PAJERO_MINI_XR-II_%28H51A%29_front.JPG/1920px-Mitsubishi_PAJERO_MINI_XR-II_%28H51A%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Mitsubishi_PAJERO_MINI_XR-II_%28H51A%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mitsubishi_PAJERO_MINI_%28H58A%29_front.JPG/1920px-Mitsubishi_PAJERO_MINI_%28H58A%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Mitsubishi_PAJERO_MINI_%28H58A%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Mitsubishi_Pajero_Mini_Skipper_rear.jpg/1920px-Mitsubishi_Pajero_Mini_Skipper_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/38/Mitsubishi_Pajero_Mini_Skipper_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Mitsubishi_Pajero_Mini_Skipper.jpg/1920px-Mitsubishi_Pajero_Mini_Skipper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Mitsubishi_Pajero_Mini_Skipper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Mitsubishi_pajeromini_h56a_duke-x_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/30/Mitsubishi_pajeromini_h56a_duke-x_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Mitsubishi_pajeromini_h56a_duke-x_1_r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Mitsubishi_pajeromini_h56a_duke-x_1_r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mitsubishi_pajeromini_h58a_xr_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mitsubishi_pajeromini_h58a_xr_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mitsubishi_pajeromini_h58a_xr_1_r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mitsubishi_pajeromini_h58a_xr_1_r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mitsubishi_pajeromini_vr_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mitsubishi_pajeromini_vr_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Mitsubishi_pajeromini_vr_1_r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Mitsubishi_pajeromini_vr_1_r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Mitsubishi_Pajero_Mini_XR-I%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Mitsubishi_Pajero_Mini_XR-I%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Mitsubishi_Pajero_Mini_005.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/11/Mitsubishi_Pajero_Mini_005.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Mitsubishi_pajeromini_h56a_vr-ii_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Mitsubishi_pajeromini_h56a_vr-ii_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Mitsubishi_pajeromini_h56a_vr-ii_1_r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/44/Mitsubishi_pajeromini_h56a_vr-ii_1_r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Mitsubishi_pajeromini_h56a_xr-ii_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Mitsubishi_pajeromini_h56a_xr-ii_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Mitsubishi_pajeromini_snoopyeditionii_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/20/Mitsubishi_pajeromini_snoopyeditionii_1_f.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Mitsubishi_Pajero_Mini_109.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/49/Mitsubishi_Pajero_Mini_109.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Mitsubishi_Pajero_Mini_201.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Mitsubishi_Pajero_Mini_201.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Mitsubishi_Pajero_Mini_203.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/99/Mitsubishi_Pajero_Mini_203.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Mitsubishi_Pajero_Mini_235.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Mitsubishi_Pajero_Mini_235.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Mitsubishi_Pajero_Mini_231.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Mitsubishi_Pajero_Mini_231.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Mitsubishi_Pajero_Mini_002.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/93/Mitsubishi_Pajero_Mini_002.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Mitsubishi_Pajero_Mini_007.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Mitsubishi_Pajero_Mini_007.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mitsubishi_Pajero_Mini_008.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mitsubishi_Pajero_Mini_008.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Mitsubishi_Pajero_Mini_009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/92/Mitsubishi_Pajero_Mini_009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Mitsubishi_Pajero_Mini_251.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Mitsubishi_Pajero_Mini_251.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Mitsubishi_Pajero_Mini_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/17/Mitsubishi_Pajero_Mini_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Mitsubishi_Pajero_Mini_237.JPG",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Mitsubishi_Pajero_Mini_237.JPG"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Mitsubishi_pajeromini_h58a_xr_1_f_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/03/Mitsubishi_pajeromini_h58a_xr_1_f_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Mitsubishi_pajeromini_h58a_xr_1_r_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/51/Mitsubishi_pajeromini_h58a_xr_1_r_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://live.staticflickr.com/4585/26947428249_fac8b06f3a_b.jpg",
+      "fallback": "https://live.staticflickr.com/4585/26947428249_fac8b06f3a_b.jpg"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://live.staticflickr.com/4535/26947427529_b78ae98198_b.jpg",
+      "fallback": "https://live.staticflickr.com/4535/26947427529_b78ae98198_b.jpg"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/2003-2005_Mitsubishi_Pajero_Mini.jpg/1920px-2003-2005_Mitsubishi_Pajero_Mini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/28/2003-2005_Mitsubishi_Pajero_Mini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "パジェロミニ2027復活！新型軽SUV徹底解剖",
+  "hashtags": [
+    "#三菱パジェロミニ",
+    "#PajeroMini",
+    "#MitsubishiPajeroMini",
+    "#Mitsubishi",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Misei sen (Wikimedia Commons): CC BY 4.0 ×2",
+    "dave_7 from Canada (Wikimedia Commons): CC BY 2.0 ×4",
+    "dave_7 (Flickr): CC BY 2.0 ×3",
+    "Charles from Port Chester, New York (Wikimedia Commons): CC BY 2.0 ×4",
+    "Mr.choppers (Wikimedia Commons): CC BY-SA 3.0",
+    "MSVG (Flickr): CC BY 2.0",
+    "先従隗始 (Wikimedia Commons): CC0",
+    "ITakePhotosOfCars (Wikimedia Commons): CC0",
+    "Mitsuki-2368 (Wikimedia Commons): CC BY-SA 3.0",
+    "TTTNIS (Wikimedia Commons): Public domain ×3, CC0",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC0 ×4, CC BY-SA 4.0 ×8",
+    "Toyotacoronaexsaloon (Wikimedia Commons): CC BY-SA 4.0 ×12",
+    "Mytho88 (Wikimedia Commons): CC BY-SA 3.0",
+    "Tennen-Gas (Wikimedia Commons): CC BY-SA 3.0 ×13",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-sW3fJw_ZHH0/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "sW3fJw_ZHH0",
+  "youtube": {
+    "queueId": "sW3fJw_ZHH0",
+    "title": "パジェロミニ2027復活！新型軽SUV徹底解剖",
+    "tags": [
+      "三菱パジェロミニ",
+      "PajeroMini",
+      "MitsubishiPajeroMini",
+      "Mitsubishi",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-24T09:00:00Z"
+  }
+}

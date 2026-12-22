@@ -504,8 +504,14 @@
    "title": "信じられない進化！パジェロミニ2027完全復活—買う前に絶対見て、衝撃の新型軽SUV",
    "url": "https://www.youtube.com/watch?v=sW3fJw_ZHH0",
    "durationSec": 746,
-   "status": "queued",
-   "publishAt": "2026-12-24T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-24T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-sW3fJw_ZHH0",
+   "startedAt": "2026-12-22T14:30:00+00:00",
+   "car": "Mitsubishi Pajero Mini",
+   "myTitle": "パジェロミニ2027復活！新型軽SUV徹底解剖",
+   "note": ""
   },
   {
    "id": "0K_87QoKpX8",
@@ -3483,5 +3489,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 362
  },
- "updated": "2026-12-22T14:17:14+00:00"
+ "updated": "2026-12-22T14:30:00+00:00"
 }
