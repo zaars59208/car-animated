@@ -3458,12 +3458,30 @@
    "durationSec": 899,
    "status": "queued",
    "publishAt": "2027-11-17T09:00:00Z"
+  },
+  {
+   "id": "Afe0l1sz800",
+   "order": 361,
+   "title": "（最後に全貌を公開！）トヨタ「コムス ネクスト」がわずか59.8万円で登場！？全長2.5mのコンパクトボディにスライドドア＆エアコン搭載！小型車の常識を覆す革新的モデル！",
+   "url": "https://www.youtube.com/watch?v=Afe0l1sz800",
+   "durationSec": 851,
+   "status": "queued",
+   "publishAt": "2027-11-18T09:00:00Z"
+  },
+  {
+   "id": "-GB0bIlo_fM",
+   "order": 362,
+   "title": "（最後に全貌を公開！）2027年型スズキ・アルトがついに登場！大胆な新デザイン、快適性向上＆驚異の燃費28.7km/Lを実現！",
+   "url": "https://www.youtube.com/watch?v=-GB0bIlo_fM",
+   "durationSec": 919,
+   "status": "queued",
+   "publishAt": "2027-11-19T09:00:00Z"
   }
  ],
  "reference": {
   "url": "https://www.youtube.com/@DmAutoreviews-p9m",
   "name": "Dm Auto reviews . 78K views ",
-  "count": 360
+  "count": 362
  },
- "updated": "2026-12-22T00:45:23+00:00"
+ "updated": "2026-12-22T14:17:14+00:00"
 }
