@@ -521,8 +521,14 @@
    "title": "ついに公開！2026年新型トヨタ・ノア完全レビュー｜家族のための最強ミニバンが進化して登場！",
    "url": "https://www.youtube.com/watch?v=0K_87QoKpX8",
    "durationSec": 717,
-   "status": "queued",
-   "publishAt": "2026-12-25T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-25T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-0K_87QoKpX8",
+   "startedAt": "2026-12-23T14:16:50+00:00",
+   "car": "Toyota Noah",
+   "myTitle": "2026年新型トヨタノア徹底解剖！",
+   "note": ""
   },
   {
    "id": "G61y0f3Ix-M",
@@ -3509,5 +3515,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 364
  },
- "updated": "2026-12-23T13:59:00+00:00"
+ "updated": "2026-12-23T14:16:50+00:00"
 }
