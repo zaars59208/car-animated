@@ -1,0 +1,693 @@
+{
+  "version": 1,
+  "title": "トヨタ クラウン",
+  "tagline": "",
+  "vehicleType": "sedan",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "トヨタ クラウン",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Toyota_Crown_%28S120%29_en_Tjumeno.jpg/1920px-Toyota_Crown_%28S120%29_en_Tjumeno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Toyota_Crown_%28S120%29_en_Tjumeno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/TOYOTA_CROWN_SEDAN_%28S230%29_CHINA_SPECIFICATION_INTERIOR.jpg/1920px-TOYOTA_CROWN_SEDAN_%28S230%29_CHINA_SPECIFICATION_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/65/TOYOTA_CROWN_SEDAN_%28S230%29_CHINA_SPECIFICATION_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Toyota_Crown_Signia_Limited_%282026%29_%2855213727966%29.jpg/1920px-Toyota_Crown_Signia_Limited_%282026%29_%2855213727966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Toyota_Crown_Signia_Limited_%282026%29_%2855213727966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Toyota_Crown_Crossover_RS_Advanced_interior.jpg/1920px-Toyota_Crown_Crossover_RS_Advanced_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Toyota_Crown_Crossover_RS_Advanced_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Toyota_Crown_Sedan_FCEV_interior.jpg/1920px-Toyota_Crown_Sedan_FCEV_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/02/Toyota_Crown_Sedan_FCEV_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Toyota_Crown_Sport_Z_interior.jpg/1920px-Toyota_Crown_Sport_Z_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/51/Toyota_Crown_Sport_Z_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Toyota_Crown_Platinum_%282024%29_%2853618559377%29.jpg/1920px-Toyota_Crown_Platinum_%282024%29_%2853618559377%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Toyota_Crown_Platinum_%282024%29_%2853618559377%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/TOYOTA_CROWN_CROSSOVER_CHINA_VERSION_INTERIOR.jpg/1920px-TOYOTA_CROWN_CROSSOVER_CHINA_VERSION_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/20/TOYOTA_CROWN_CROSSOVER_CHINA_VERSION_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Nissan_CBA-Z33_Fairlady_Z_Version_S_-_Toyota_E-GS110G_Crown_Wagon_%2823052112484%29.jpg/1920px-Nissan_CBA-Z33_Fairlady_Z_Version_S_-_Toyota_E-GS110G_Crown_Wagon_%2823052112484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Nissan_CBA-Z33_Fairlady_Z_Version_S_-_Toyota_E-GS110G_Crown_Wagon_%2823052112484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2023_Toyota_Crown_interior.jpg/1920px-2023_Toyota_Crown_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9a/2023_Toyota_Crown_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Toyota_Crown_S130_Royal_Saloon_interior.jpg/1920px-Toyota_Crown_S130_Royal_Saloon_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/49/Toyota_Crown_S130_Royal_Saloon_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/TOYOTA_CROWN_KLUGER_%2811%29.jpg/1920px-TOYOTA_CROWN_KLUGER_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f8/TOYOTA_CROWN_KLUGER_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/WMC_P_TMS17_Toyota_Crown_Concept_1.jpg/1920px-WMC_P_TMS17_Toyota_Crown_Concept_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c1/WMC_P_TMS17_Toyota_Crown_Concept_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Toyota_Crown_Royal_1003.JPG/1920px-Toyota_Crown_Royal_1003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Toyota_Crown_Royal_1003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/TOYOTA_CROWN_GRS210_Royal_Saloon_03.JPG/1920px-TOYOTA_CROWN_GRS210_Royal_Saloon_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/64/TOYOTA_CROWN_GRS210_Royal_Saloon_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/TOYOTA_CROWN_GRS210_Royal_Saloon_04.JPG/1920px-TOYOTA_CROWN_GRS210_Royal_Saloon_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/34/TOYOTA_CROWN_GRS210_Royal_Saloon_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Toyota_Crown_%28S120%29_%288201550123%29.jpg/1920px-Toyota_Crown_%28S120%29_%288201550123%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/28/Toyota_Crown_%28S120%29_%288201550123%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Crown_that_almost_got_away..._%286809006596%29.jpg/1920px-The_Crown_that_almost_got_away..._%286809006596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d3/The_Crown_that_almost_got_away..._%286809006596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/The_interior_of_Toyota_CROWN%22SPORT_Z%22_%286AA-AZSH36W-BNXGB%29.jpg/1920px-The_interior_of_Toyota_CROWN%22SPORT_Z%22_%286AA-AZSH36W-BNXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2c/The_interior_of_Toyota_CROWN%22SPORT_Z%22_%286AA-AZSH36W-BNXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Toyota_CROWN_%22ESTATE_Z%22_%286AA-AZSH38W-CNXGB%29_interior.jpg/1920px-Toyota_CROWN_%22ESTATE_Z%22_%286AA-AZSH38W-CNXGB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Toyota_CROWN_%22ESTATE_Z%22_%286AA-AZSH38W-CNXGB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Toyota_CROWN%22CROSSOVER_Z%22_%286AA-AZSH35-AEXGB%29_interior.jpg/1920px-Toyota_CROWN%22CROSSOVER_Z%22_%286AA-AZSH35-AEXGB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Toyota_CROWN%22CROSSOVER_Z%22_%286AA-AZSH35-AEXGB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/The_interior_of_Toyota_CROWN_ESTATE_PHEV_PROTOTYPE.jpg/1920px-The_interior_of_Toyota_CROWN_ESTATE_PHEV_PROTOTYPE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b7/The_interior_of_Toyota_CROWN_ESTATE_PHEV_PROTOTYPE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/The_%22CROWN%22_emblem_of_Toyota_CROWN_2.5_HYBRID_RS_%286AA-AZSH20-AEXAB%29.jpg/1920px-The_%22CROWN%22_emblem_of_Toyota_CROWN_2.5_HYBRID_RS_%286AA-AZSH20-AEXAB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/24/The_%22CROWN%22_emblem_of_Toyota_CROWN_2.5_HYBRID_RS_%286AA-AZSH20-AEXAB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Toyota_Crown_%283%29.jpg/1920px-Toyota_Crown_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Toyota_Crown_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://live.staticflickr.com/3563/3501073460_95c7ea9548_b.jpg",
+      "fallback": "https://live.staticflickr.com/3563/3501073460_95c7ea9548_b.jpg"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://live.staticflickr.com/8511/8428133816_e0b6af7969_b.jpg",
+      "fallback": "https://live.staticflickr.com/8511/8428133816_e0b6af7969_b.jpg"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://live.staticflickr.com/7489/15923125265_8e5421ff19_b.jpg",
+      "fallback": "https://live.staticflickr.com/7489/15923125265_8e5421ff19_b.jpg"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/1967_Toyota_Crown_Eight_engine.jpg/1920px-1967_Toyota_Crown_Eight_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e4/1967_Toyota_Crown_Eight_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/1964_Toyota_Crown_S40_Wagon_%2830797896917%29.jpg/1920px-1964_Toyota_Crown_S40_Wagon_%2830797896917%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ac/1964_Toyota_Crown_S40_Wagon_%2830797896917%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/1982_Toyota_Crown_Super_Saloon_Extra_engine.jpg/1920px-1982_Toyota_Crown_Super_Saloon_Extra_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/67/1982_Toyota_Crown_Super_Saloon_Extra_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/1978_Toyota_Crown_2.6_%2832319008213%29.jpg/1920px-1978_Toyota_Crown_2.6_%2832319008213%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/12/1978_Toyota_Crown_2.6_%2832319008213%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/1979_Toyota_Crown_2600_Royal_Saloon_%286962869752%29.jpg/1920px-1979_Toyota_Crown_2600_Royal_Saloon_%286962869752%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/52/1979_Toyota_Crown_2600_Royal_Saloon_%286962869752%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Toyota_Crown_LS110_FL_2.2_Super_Saloon_Diesel_Victoria_Deep_Red_Metallic.jpg/1920px-Toyota_Crown_LS110_FL_2.2_Super_Saloon_Diesel_Victoria_Deep_Red_Metallic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/13/Toyota_Crown_LS110_FL_2.2_Super_Saloon_Diesel_Victoria_Deep_Red_Metallic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Toyota_Crown_LS110_FL_2.2_Super_Saloon_Diesel_Victoria_Deep_Red_Metallic_01.jpg/1920px-Toyota_Crown_LS110_FL_2.2_Super_Saloon_Diesel_Victoria_Deep_Red_Metallic_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/25/Toyota_Crown_LS110_FL_2.2_Super_Saloon_Diesel_Victoria_Deep_Red_Metallic_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Toyota_Crown_LS110_FL_2.2_Super_Saloon_Diesel_Victoria_Deep_Red_Metallic_02.jpg/1920px-Toyota_Crown_LS110_FL_2.2_Super_Saloon_Diesel_Victoria_Deep_Red_Metallic_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Toyota_Crown_LS110_FL_2.2_Super_Saloon_Diesel_Victoria_Deep_Red_Metallic_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/TOYOTA_CROWN_SEDAN_%28S230%29_China_%282%29.jpg/1920px-TOYOTA_CROWN_SEDAN_%28S230%29_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/30/TOYOTA_CROWN_SEDAN_%28S230%29_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Toyota_Crown_Sedan_Z_Hybrid_front_left.jpg/1920px-Toyota_Crown_Sedan_Z_Hybrid_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Toyota_Crown_Sedan_Z_Hybrid_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/TOYOTA_CROWN_%28S210%29_China_%2899%29.jpg/1920px-TOYOTA_CROWN_%28S210%29_China_%2899%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2e/TOYOTA_CROWN_%28S210%29_China_%2899%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Toyota_Crown_%28S120%29_in_Seria%2C_Brunei.jpg/1920px-Toyota_Crown_%28S120%29_in_Seria%2C_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Toyota_Crown_%28S120%29_in_Seria%2C_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/TOYOTA_CROWN_%28S180%29_China_%28232%29.jpg/1920px-TOYOTA_CROWN_%28S180%29_China_%28232%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/21/TOYOTA_CROWN_%28S180%29_China_%28232%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Toyota_Crown_Crossover_RS.jpg/1920px-Toyota_Crown_Crossover_RS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/35/Toyota_Crown_Crossover_RS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Toyota_Crown_Crossover_RS_rear.jpg/1920px-Toyota_Crown_Crossover_RS_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Toyota_Crown_Crossover_RS_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Toyota_E-MS112_Crown_4Door_Hardtop_Royal_Saloon_%2825051111343%29.jpg/1920px-Toyota_E-MS112_Crown_4Door_Hardtop_Royal_Saloon_%2825051111343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Toyota_E-MS112_Crown_4Door_Hardtop_Royal_Saloon_%2825051111343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2025_Toyota_Crown_Signia_Limited_in_Storm_Cloud%2C_front_right%2C_2025-04-14.jpg/1920px-2025_Toyota_Crown_Signia_Limited_in_Storm_Cloud%2C_front_right%2C_2025-04-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/10/2025_Toyota_Crown_Signia_Limited_in_Storm_Cloud%2C_front_right%2C_2025-04-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2025_Toyota_Crown_Estate_RS.jpg/1920px-2025_Toyota_Crown_Estate_RS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/77/2025_Toyota_Crown_Estate_RS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Toyota_Crown_Sedan_Hybrid_with_Modellista_parts.jpg/1920px-Toyota_Crown_Sedan_Hybrid_with_Modellista_parts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Toyota_Crown_Sedan_Hybrid_with_Modellista_parts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Toyota_Crown_Sport_Z_rear.jpg/1920px-Toyota_Crown_Sport_Z_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Toyota_Crown_Sport_Z_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Toyota_Crown_2.4L_HEV_E-Four_Dual_Boost_S230_Precious_Metal_%2857%29.jpg/1920px-Toyota_Crown_2.4L_HEV_E-Four_Dual_Boost_S230_Precious_Metal_%2857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/be/Toyota_Crown_2.4L_HEV_E-Four_Dual_Boost_S230_Precious_Metal_%2857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2024_Toyota_Crown_Crossover_RS_in_Black_and_Precious_Bronze%2C_front_left.jpg/1920px-2024_Toyota_Crown_Crossover_RS_in_Black_and_Precious_Bronze%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c7/2024_Toyota_Crown_Crossover_RS_in_Black_and_Precious_Bronze%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/2024_Toyota_Crown_Crossover_RS_in_Black_and_Precious_Bronze%2C_rear_left.jpg/1920px-2024_Toyota_Crown_Crossover_RS_in_Black_and_Precious_Bronze%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/99/2024_Toyota_Crown_Crossover_RS_in_Black_and_Precious_Bronze%2C_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Toyota_Crown_Royal_Saloon_%28S180_facelift%29_in_White_Pearl_Crystal_Shine%2C_front_right.jpg/1920px-Toyota_Crown_Royal_Saloon_%28S180_facelift%29_in_White_Pearl_Crystal_Shine%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/63/Toyota_Crown_Royal_Saloon_%28S180_facelift%29_in_White_Pearl_Crystal_Shine%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Toyota_E-MS106_Crown_4Door_Pillared_Hardtop_2600_ROYAL_SALOON_%2824091414541%29.jpg/1920px-Toyota_E-MS106_Crown_4Door_Pillared_Hardtop_2600_ROYAL_SALOON_%2824091414541%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Toyota_E-MS106_Crown_4Door_Pillared_Hardtop_2600_ROYAL_SALOON_%2824091414541%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Toyota_E-MS106_Crown_4Door_Pillared_Hardtop_2600_ROYAL_SALOON_%2824091414542%29.jpg/1920px-Toyota_E-MS106_Crown_4Door_Pillared_Hardtop_2600_ROYAL_SALOON_%2824091414542%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Toyota_E-MS106_Crown_4Door_Pillared_Hardtop_2600_ROYAL_SALOON_%2824091414542%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Toyota_E-MS106_Crown_4Door_Pillared_Hardtop_2600_ROYAL_SALOON_%2824091414543%29.jpg/1920px-Toyota_E-MS106_Crown_4Door_Pillared_Hardtop_2600_ROYAL_SALOON_%2824091414543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/18/Toyota_E-MS106_Crown_4Door_Pillared_Hardtop_2600_ROYAL_SALOON_%2824091414543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/TOYOTA_CROWN_VELLFIRE_%28AH40%29_China_%282%29.jpg/1920px-TOYOTA_CROWN_VELLFIRE_%28AH40%29_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fb/TOYOTA_CROWN_VELLFIRE_%28AH40%29_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/TOYOTA_CROWN_%28S200%29_China_%2884%29.jpg/1920px-TOYOTA_CROWN_%28S200%29_China_%2884%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ec/TOYOTA_CROWN_%28S200%29_China_%2884%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Toyota_MS70_Crown_HARDTOP_SUPER_DELUXE_%28No.246%29_%2824042811240%29.jpg/1920px-Toyota_MS70_Crown_HARDTOP_SUPER_DELUXE_%28No.246%29_%2824042811240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/90/Toyota_MS70_Crown_HARDTOP_SUPER_DELUXE_%28No.246%29_%2824042811240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nissan_E-33X_Gloria_4_Door_Hardtop_%28No.499%29_-_Toyota_E-MS112_Crown_4Door_Hardtop_Royal_Saloon_%28No.%29_%2824042812021%29.jpg/1920px-Nissan_E-33X_Gloria_4_Door_Hardtop_%28No.499%29_-_Toyota_E-MS112_Crown_4Door_Hardtop_Royal_Saloon_%28No.%29_%2824042812021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/34/Nissan_E-33X_Gloria_4_Door_Hardtop_%28No.499%29_-_Toyota_E-MS112_Crown_4Door_Hardtop_Royal_Saloon_%28No.%29_%2824042812021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Toyota_E-MS112_Crown_4Door_Hardtop_Royal_Saloon_%28No.%29_%2824042812092%29.jpg/1920px-Toyota_E-MS112_Crown_4Door_Hardtop_Royal_Saloon_%28No.%29_%2824042812092%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Toyota_E-MS112_Crown_4Door_Hardtop_Royal_Saloon_%28No.%29_%2824042812092%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Toyota_E-MS112_Crown_4Door_Hardtop_Royal_Saloon_%28No.442%29_%2824042812294%29.jpg/1920px-Toyota_E-MS112_Crown_4Door_Hardtop_Royal_Saloon_%28No.442%29_%2824042812294%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Toyota_E-MS112_Crown_4Door_Hardtop_Royal_Saloon_%28No.442%29_%2824042812294%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "2026 Toyota Spark Hybrid 初登場！",
+  "hashtags": [
+    "#トヨタクラウン",
+    "#Crown",
+    "#ToyotaCrown",
+    "#Toyota",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "RG72 (Wikimedia Commons): CC BY-SA 4.0",
+    "Dinkun Chen (Wikimedia Commons): CC BY-SA 4.0 ×8",
+    "Charles from Port Chester, New York (Wikimedia Commons): CC0, CC BY 2.0",
+    "Oq10pass (Wikimedia Commons): CC0",
+    "TTTNIS (Wikimedia Commons): CC0 ×9, Public domain",
+    "先従隗始 (Wikimedia Commons): CC0 ×9",
+    "deathpallie325 (Wikimedia Commons): CC BY-SA 4.0",
+    "TKOIII (Wikimedia Commons): CC BY-SA 4.0",
+    "Shirley 501JFW (Wikimedia Commons): CC BY-SA 4.0",
+    "Soji Hitotose (Wikimedia Commons): CC0",
+    "CEFICEFI (Wikimedia Commons): CC BY-SA 3.0 ×2",
+    "Riley from Christchurch, New Zealand (Wikimedia Commons): CC BY 2.0 ×4",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC0 ×2, CC BY-SA 4.0 ×3",
+    "FotoSleuth (Wikimedia Commons): CC BY 2.0",
+    "MIKI Yoshihito. (#mikiyoshihito) (Flickr): CC BY 2.0",
+    "markyharky (Flickr): CC BY 2.0",
+    "nakhon100 (Flickr): CC BY 2.0",
+    "Sicnag (Wikimedia Commons): CC BY 2.0",
+    "Ethan Llamas (Wikimedia Commons): CC BY-SA 4.0 ×3",
+    "Yu Chu Chin (Wikimedia Commons): CC BY-SA 4.0",
+    "Elise240SX (Wikimedia Commons): CC BY-SA 4.0",
+    "Damian B Oh (Wikimedia Commons): CC BY-SA 4.0",
+    "Mr.choppers (Wikimedia Commons): CC BY-SA 4.0 ×3",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-G61y0f3Ix-M/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "G61y0f3Ix-M",
+  "youtube": {
+    "queueId": "G61y0f3Ix-M",
+    "title": "2026 Toyota Spark Hybrid 初登場！",
+    "tags": [
+      "トヨタクラウン",
+      "Crown",
+      "ToyotaCrown",
+      "Toyota",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-26T09:00:00Z"
+  }
+}
