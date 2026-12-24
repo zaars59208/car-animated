@@ -538,14 +538,16 @@
    "title": "２０２６トヨタ新型スパーキーハイブリッド新登場、モダンな外観と内観、燃費35km/リットル！",
    "url": "https://www.youtube.com/watch?v=G61y0f3Ix-M",
    "durationSec": 739,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-26T09:00:00Z",
    "refPublished": null,
    "job": "yt-G61y0f3Ix-M",
    "startedAt": "2026-12-24T19:02:40+00:00",
    "car": "Toyota Crown",
    "myTitle": "2026 Toyota Spark Hybrid 初登場！",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-G61y0f3Ix-M",
+   "madeAt": "2026-12-24T19:34:13.460800+00:00"
   },
   {
    "id": "hRWvyUKYsqo",
