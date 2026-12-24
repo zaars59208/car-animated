@@ -3510,12 +3510,21 @@
    "durationSec": 914,
    "status": "queued",
    "publishAt": "2027-11-21T09:00:00Z"
+  },
+  {
+   "id": "ZODOcWSUhTs",
+   "order": 365,
+   "title": "最後に全貌を公開！マツダの新型K360クロスが復活か！？わずか26万円から、革新的なロータリー技術を搭載し、驚異の航続距離590kmを実現！",
+   "url": "https://www.youtube.com/watch?v=ZODOcWSUhTs",
+   "durationSec": 729,
+   "status": "queued",
+   "publishAt": "2027-11-22T09:00:00Z"
   }
  ],
  "reference": {
   "url": "https://www.youtube.com/@DmAutoreviews-p9m",
   "name": "Dm Auto reviews . 78K views ",
-  "count": 364
+  "count": 365
  },
- "updated": "2026-12-23T23:10:37+00:00"
+ "updated": "2026-12-24T06:19:10+00:00"
 }
