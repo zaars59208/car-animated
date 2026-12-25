@@ -3536,12 +3536,30 @@
    "durationSec": 1040,
    "status": "queued",
    "publishAt": "2027-11-23T09:00:00Z"
+  },
+  {
+   "id": "naNI39SN9HA",
+   "order": 367,
+   "title": "トヨタの未来型ミニカーがたったの120万円!? ついに全貌公開！880ccエンジン・車重550kg・2人乗り・上開きドア・鮮やかなレッドの内装！",
+   "url": "https://www.youtube.com/watch?v=naNI39SN9HA",
+   "durationSec": 811,
+   "status": "queued",
+   "publishAt": "2027-11-24T09:00:00Z"
+  },
+  {
+   "id": "qemBsozNs7E",
+   "order": 368,
+   "title": "ホンダの超個性的な600cc・3輪SUVが230万円で復活！密閉型ネオウィングが再登場、航続距離は400km！",
+   "url": "https://www.youtube.com/watch?v=qemBsozNs7E",
+   "durationSec": 760,
+   "status": "queued",
+   "publishAt": "2027-11-25T09:00:00Z"
   }
  ],
  "reference": {
   "url": "https://www.youtube.com/@DmAutoreviews-p9m",
   "name": "Dm Auto reviews . 78K views ",
-  "count": 366
+  "count": 368
  },
- "updated": "2026-12-25T06:21:17+00:00"
+ "updated": "2026-12-25T18:47:58+00:00"
 }
