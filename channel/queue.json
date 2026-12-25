@@ -555,8 +555,14 @@
    "title": "ついに公開！2026年型ホンダ・フィット 完全レビュー｜誰も教えてくれなかった衝撃の真実",
    "url": "https://www.youtube.com/watch?v=hRWvyUKYsqo",
    "durationSec": 1050,
-   "status": "queued",
-   "publishAt": "2026-12-27T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-27T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-hRWvyUKYsqo",
+   "startedAt": "2026-12-25T19:00:00+00:00",
+   "car": "Honda Fit",
+   "myTitle": "2026年型ホンダフィット徹底解剖！",
+   "note": ""
   },
   {
    "id": "-7OyzfuLs2c",
@@ -3561,5 +3567,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 368
  },
- "updated": "2026-12-25T18:47:58+00:00"
+ "updated": "2026-12-25T19:00:00+00:00"
 }

@@ -1,0 +1,694 @@
+{
+  "version": 1,
+  "title": "ホンダ フィット",
+  "tagline": "",
+  "vehicleType": "suv",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "ホンダ フィット",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Honda_Fit_IV_MY2026_IMG01.jpg/1920px-Honda_Fit_IV_MY2026_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/78/Honda_Fit_IV_MY2026_IMG01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Honda_Fit_Basic_L13B_engine.jpg/1920px-Honda_Fit_Basic_L13B_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Honda_Fit_Basic_L13B_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Honda_Fit_Basic_interior.jpg/1920px-Honda_Fit_Basic_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Honda_Fit_Basic_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Honda_Fit_Aria_%2842176800920%29.jpg/1920px-Honda_Fit_Aria_%2842176800920%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Honda_Fit_Aria_%2842176800920%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Honda_Fit_EV_engine_%28blue%29.jpg/1920px-Honda_Fit_EV_engine_%28blue%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Honda_Fit_EV_engine_%28blue%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Nissan_DBA-E12_Note_NISMO_-_Honda_DBA-GK5_Fit_RS_-_Mazda_DBA-NCEC_Roadster_RS_%2823031019125%29.jpg/1920px-Nissan_DBA-E12_Note_NISMO_-_Honda_DBA-GK5_Fit_RS_-_Mazda_DBA-NCEC_Roadster_RS_%2823031019125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nissan_DBA-E12_Note_NISMO_-_Honda_DBA-GK5_Fit_RS_-_Mazda_DBA-NCEC_Roadster_RS_%2823031019125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Moscow%2C_Honda_Fit_%281st_generation%29_beaten%2C_Sept_2025_02.jpg/1920px-Moscow%2C_Honda_Fit_%281st_generation%29_beaten%2C_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Moscow%2C_Honda_Fit_%281st_generation%29_beaten%2C_Sept_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/1st_gen_Honda_Fit_cockpit.jpg/1920px-1st_gen_Honda_Fit_cockpit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/24/1st_gen_Honda_Fit_cockpit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/The_tire_wheel_of_Honda_FIT_LUXE_2WD_%286BA-GR1%29.jpg/1920px-The_tire_wheel_of_Honda_FIT_LUXE_2WD_%286BA-GR1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ec/The_tire_wheel_of_Honda_FIT_LUXE_2WD_%286BA-GR1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Honda_FIT_HYBRID%E3%83%BBL_Honda_SENSING_%28DAA-GP5%29_interior.jpg/1920px-Honda_FIT_HYBRID%E3%83%BBL_Honda_SENSING_%28DAA-GP5%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/83/Honda_FIT_HYBRID%E3%83%BBL_Honda_SENSING_%28DAA-GP5%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Fit_Rear_Seats_Raised.jpg/1920px-Fit_Rear_Seats_Raised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Fit_Rear_Seats_Raised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Fit_Steering_Wheel.jpg/1920px-Fit_Steering_Wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/81/Fit_Steering_Wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Fit_luggage_compartment.jpg/1920px-Fit_luggage_compartment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Fit_luggage_compartment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Honda_Fit_13G-L_Package_%28GK%29_Interior1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Honda_Fit_13G-L_Package_%28GK%29_Interior1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Honda_Fit_Sport_%28US%29_-_Flickr_-_skinnylawyer_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Honda_Fit_Sport_%28US%29_-_Flickr_-_skinnylawyer_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Honda_Fit_-_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/45/Honda_Fit_-_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Honda_Fit_-_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/05/Honda_Fit_-_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Honda_Fit_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/30/Honda_Fit_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Honda_Fit_L13A_i-DSI_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Honda_Fit_L13A_i-DSI_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/1st_gen_Honda_Fit_manual_air_conditioner_console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/66/1st_gen_Honda_Fit_manual_air_conditioner_console.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Honda_Fit_13G-L_Package_%28GK%29_Interior2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/84/Honda_Fit_13G-L_Package_%28GK%29_Interior2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ford_F-350_5th_Wheel_towing_a_Honda_Fit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Ford_F-350_5th_Wheel_towing_a_Honda_Fit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://live.staticflickr.com/4142/4918090284_978ac34a5e_b.jpg",
+      "fallback": "https://live.staticflickr.com/4142/4918090284_978ac34a5e_b.jpg"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://live.staticflickr.com/5223/5685696746_ecea952f94_b.jpg",
+      "fallback": "https://live.staticflickr.com/5223/5685696746_ecea952f94_b.jpg"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Honda_Fit_EV_with_badge_WAS_2012_0776.jpg/1920px-Honda_Fit_EV_with_badge_WAS_2012_0776.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/29/Honda_Fit_EV_with_badge_WAS_2012_0776.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Honda_Fit_Main_Street_downtown_Montpelier_VT_July_2016.jpg/1920px-Honda_Fit_Main_Street_downtown_Montpelier_VT_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Honda_Fit_Main_Street_downtown_Montpelier_VT_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Honda_Fit_Flex_with_badge_SAO_12_2010_740.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/55/Honda_Fit_Flex_with_badge_SAO_12_2010_740.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Honda_Fit_EV_badge_WAS_2012_0772.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Honda_Fit_EV_badge_WAS_2012_0772.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://live.staticflickr.com/5549/9683614586_d3eb59cf85_b.jpg",
+      "fallback": "https://live.staticflickr.com/5549/9683614586_d3eb59cf85_b.jpg"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://live.staticflickr.com/7333/9683614008_cb151750d5_b.jpg",
+      "fallback": "https://live.staticflickr.com/7333/9683614008_cb151750d5_b.jpg"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/HONDA_L15B_ENGINE_01.jpg/1920px-HONDA_L15B_ENGINE_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3c/HONDA_L15B_ENGINE_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/LEA-MF6_Engine.jpg/1920px-LEA-MF6_Engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/69/LEA-MF6_Engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/HONDA_FIT_%28GD%2CGE%29_China_%2830%29.jpg/1920px-HONDA_FIT_%28GD%2CGE%29_China_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/87/HONDA_FIT_%28GD%2CGE%29_China_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/HONDA_FIT_%28GD%2CGE%29_China_%2831%29.jpg/1920px-HONDA_FIT_%28GD%2CGE%29_China_%2831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0d/HONDA_FIT_%28GD%2CGE%29_China_%2831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/HONDA_FIT_%28GE%29_China_%2830%29.jpg/1920px-HONDA_FIT_%28GE%29_China_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c3/HONDA_FIT_%28GE%29_China_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/HONDA_FIT_%28GE%29_China_%2831%29.jpg/1920px-HONDA_FIT_%28GE%29_China_%2831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5e/HONDA_FIT_%28GE%29_China_%2831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Moscow%2C_Honda_Fit_blue%2C_May_2026_02.jpg/1920px-Moscow%2C_Honda_Fit_blue%2C_May_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/34/Moscow%2C_Honda_Fit_blue%2C_May_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Moscow%2C_Honda_Fit_silver%2C_May_2026_1.jpg/1920px-Moscow%2C_Honda_Fit_silver%2C_May_2026_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Moscow%2C_Honda_Fit_silver%2C_May_2026_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/HONDA_FIT_%28GD%2CGE%29_China_%2828%29.jpg/1920px-HONDA_FIT_%28GD%2CGE%29_China_%2828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/74/HONDA_FIT_%28GD%2CGE%29_China_%2828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/HONDA_FIT_%28GD%2CGE%29_China_%2829%29.jpg/1920px-HONDA_FIT_%28GD%2CGE%29_China_%2829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/19/HONDA_FIT_%28GD%2CGE%29_China_%2829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/HONDA_FIT_%28GD%2CGE%29_China_%2826%29.jpg/1920px-HONDA_FIT_%28GD%2CGE%29_China_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1c/HONDA_FIT_%28GD%2CGE%29_China_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/HONDA_FIT_%28GD%2CGE%29_China_%2827%29.jpg/1920px-HONDA_FIT_%28GD%2CGE%29_China_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fb/HONDA_FIT_%28GD%2CGE%29_China_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/HONDA_FIT_%28GE%29_China_%2828%29.jpg/1920px-HONDA_FIT_%28GE%29_China_%2828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/16/HONDA_FIT_%28GE%29_China_%2828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/HONDA_FIT_%28GE%29_China_%2829%29.jpg/1920px-HONDA_FIT_%28GE%29_China_%2829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fa/HONDA_FIT_%28GE%29_China_%2829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Honda_Fit_GD1_1.3_Y_Milano_Red.jpg/1920px-Honda_Fit_GD1_1.3_Y_Milano_Red.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Honda_Fit_GD1_1.3_Y_Milano_Red.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/HONDA_FIT_%28GE%29_China_%2827%29.jpg/1920px-HONDA_FIT_%28GE%29_China_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/83/HONDA_FIT_%28GE%29_China_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/HONDA_FIT_%28GD%2CGE%29_China_%2824%29.jpg/1920px-HONDA_FIT_%28GD%2CGE%29_China_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a8/HONDA_FIT_%28GD%2CGE%29_China_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/HONDA_FIT_%28GD%2CGE%29_China_%2825%29.jpg/1920px-HONDA_FIT_%28GD%2CGE%29_China_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/77/HONDA_FIT_%28GD%2CGE%29_China_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/HONDA_FIT_%28GE%29_China_%2825%29.jpg/1920px-HONDA_FIT_%28GE%29_China_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9f/HONDA_FIT_%28GE%29_China_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/HONDA_FIT_%28GE%29_China_%2826%29.jpg/1920px-HONDA_FIT_%28GE%29_China_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8a/HONDA_FIT_%28GE%29_China_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/HONDA_FIT_%28GD%2CGE%29_China_%2822%29.jpg/1920px-HONDA_FIT_%28GD%2CGE%29_China_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2e/HONDA_FIT_%28GD%2CGE%29_China_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/HONDA_FIT_%28GD%2CGE%29_China_%2823%29.jpg/1920px-HONDA_FIT_%28GD%2CGE%29_China_%2823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/10/HONDA_FIT_%28GD%2CGE%29_China_%2823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/HONDA_FIT_%28GD%2CGE%29_China_%2820%29.jpg/1920px-HONDA_FIT_%28GD%2CGE%29_China_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3f/HONDA_FIT_%28GD%2CGE%29_China_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/HONDA_FIT_%28GD%2CGE%29_China_%2821%29.jpg/1920px-HONDA_FIT_%28GD%2CGE%29_China_%2821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4d/HONDA_FIT_%28GD%2CGE%29_China_%2821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2013_Honda_Fit_LX_in_Cool_Turquoise_Metallic%2C_front_left%2C_2025-05-17.jpg/1920px-2013_Honda_Fit_LX_in_Cool_Turquoise_Metallic%2C_front_left%2C_2025-05-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/25/2013_Honda_Fit_LX_in_Cool_Turquoise_Metallic%2C_front_left%2C_2025-05-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2013_Honda_Fit_LX_in_Cool_Turquoise_Metallic%2C_rear_left%2C_2025-05-17.jpg/1920px-2013_Honda_Fit_LX_in_Cool_Turquoise_Metallic%2C_rear_left%2C_2025-05-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e4/2013_Honda_Fit_LX_in_Cool_Turquoise_Metallic%2C_rear_left%2C_2025-05-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/HONDA_FIT_%28GE%29_China_%2823%29.jpg/1920px-HONDA_FIT_%28GE%29_China_%2823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3d/HONDA_FIT_%28GE%29_China_%2823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/HONDA_FIT_%28GE%29_China_%2824%29.jpg/1920px-HONDA_FIT_%28GE%29_China_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f6/HONDA_FIT_%28GE%29_China_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/HONDA_FIT_%28GD%2CGE%29_China_%2818%29.jpg/1920px-HONDA_FIT_%28GD%2CGE%29_China_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/84/HONDA_FIT_%28GD%2CGE%29_China_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/HONDA_FIT_%28GD%2CGE%29_China_%2819%29.jpg/1920px-HONDA_FIT_%28GD%2CGE%29_China_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HONDA_FIT_%28GD%2CGE%29_China_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "2026年型ホンダフィット徹底解剖！",
+  "hashtags": [
+    "#ホンダフィット",
+    "#Fit",
+    "#HondaFit",
+    "#Honda",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Poprace (Wikimedia Commons): CC0",
+    "TTTNIS (Wikimedia Commons): CC0 ×2",
+    "Jason Lawrence from New York (Wikimedia Commons): CC BY 2.0",
+    "Mr.choppers (Wikimedia Commons): CC BY-SA 3.0",
+    "先従隗始 (Wikimedia Commons): CC0",
+    "Retired electrician (Wikimedia Commons): CC0 ×3",
+    "photo: Qurren (talk) Taken with Canon IXY Digital 70 (Digita (Wikimedia Commons): CC BY-SA 3.0 ×2",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Eliazar Parra Cardenas (Wikimedia Commons): CC BY 2.0 ×3",
+    "DY5W-sport (Wikimedia Commons): CC BY-SA 3.0 ×2",
+    "skinnylawyer from Los Angeles, California, USA (Wikimedia Commons): CC BY-SA 2.0",
+    "Irvin Chen (Wikimedia Commons): CC BY 2.0 ×3",
+    "Qurren (Wikimedia Commons): CC BY-SA 3.0",
+    "DanTD (Wikimedia Commons): CC BY-SA 4.0",
+    "NatalieMaynor (Flickr): CC BY 2.0",
+    "cbb4104 (Flickr): CC BY 2.0",
+    "Mariordo - Mario Roberto Durán Ortiz (Wikimedia Commons): CC BY-SA 3.0 ×2",
+    "Artaxerxes (Wikimedia Commons): CC BY-SA 3.0",
+    "Mariordo (Mario Roberto Duran Ortiz) (Wikimedia Commons): CC BY-SA 3.0",
+    "THE SMADE JOURNAL (Flickr): CC BY 2.0 ×2",
+    "Maechan0360 (Wikimedia Commons): CC BY-SA 4.0, CC BY 3.0",
+    "Dinkun Chen (Wikimedia Commons): CC BY-SA 4.0 ×23",
+    "Ethan Llamas (Wikimedia Commons): CC BY-SA 4.0",
+    "Elise240SX (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-hRWvyUKYsqo/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "hRWvyUKYsqo",
+  "youtube": {
+    "queueId": "hRWvyUKYsqo",
+    "title": "2026年型ホンダフィット徹底解剖！",
+    "tags": [
+      "ホンダフィット",
+      "Fit",
+      "HondaFit",
+      "Honda",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-27T09:00:00Z"
+  }
+}
