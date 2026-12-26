@@ -572,14 +572,16 @@
    "title": "シャオミがテスラを殺した！YU7 MAX—3.23秒・760KM・なぜBMWは震えているのか？",
    "url": "https://www.youtube.com/watch?v=-7OyzfuLs2c",
    "durationSec": 894,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-28T09:00:00Z",
    "refPublished": null,
    "job": "yt--7OyzfuLs2c",
    "startedAt": "2026-12-26T13:34:58+00:00",
    "car": "Xiaomi Apple Watch",
    "myTitle": "シャオミYU7MAX電動車解説",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt--7OyzfuLs2c",
+   "madeAt": "2026-12-26T14:08:20.101608+00:00"
   },
   {
    "id": "97tJ06pIeqA",
