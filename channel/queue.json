@@ -3562,12 +3562,21 @@
    "durationSec": 760,
    "status": "queued",
    "publishAt": "2027-11-25T09:00:00Z"
+  },
+  {
+   "id": "x1rOksEblJE",
+   "order": 369,
+   "title": "【ついに全貌公開！】マツダ新型AZ-Zero登場！わずか12.8万円の1人乗りミニカー？！車検不要・年間税金わずか1,700円！伝説のガルウィングドア復活＆ロータリー発電で航続距離420kmを実現！",
+   "url": "https://www.youtube.com/watch?v=x1rOksEblJE",
+   "durationSec": 702,
+   "status": "queued",
+   "publishAt": "2027-11-26T09:00:00Z"
   }
  ],
  "reference": {
   "url": "https://www.youtube.com/@DmAutoreviews-p9m",
   "name": "Dm Auto reviews . 78K views ",
-  "count": 368
+  "count": 369
  },
- "updated": "2026-12-25T19:00:00+00:00"
+ "updated": "2026-12-26T06:08:32+00:00"
 }
