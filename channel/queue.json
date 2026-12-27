@@ -3588,12 +3588,30 @@
    "durationSec": 737,
    "status": "queued",
    "publishAt": "2027-11-27T09:00:00Z"
+  },
+  {
+   "id": "bfI6CWX7_QA",
+   "order": 371,
+   "title": "【初公開！】新型2027年式スバル・レヴォーグがわずか320万円で登場！驚異の新デザイン、1600ccエンジン、航続距離1190kmのハイブリッド、2.4Lターボ＆革命的な後席ガルウィングドア！",
+   "url": "https://www.youtube.com/watch?v=bfI6CWX7_QA",
+   "durationSec": 820,
+   "status": "queued",
+   "publishAt": "2027-11-28T09:00:00Z"
+  },
+  {
+   "id": "4blSgLvSfjs",
+   "order": 372,
+   "title": "【ついに初公開！】トヨタの未来型ミニカーがわずか110万円！驚きの美しさ、1200ccエンジン搭載＆次世代都市型モビリティ！",
+   "url": "https://www.youtube.com/watch?v=4blSgLvSfjs",
+   "durationSec": 784,
+   "status": "queued",
+   "publishAt": "2027-11-29T09:00:00Z"
   }
  ],
  "reference": {
   "url": "https://www.youtube.com/@DmAutoreviews-p9m",
   "name": "Dm Auto reviews . 78K views ",
-  "count": 370
+  "count": 372
  },
- "updated": "2026-12-27T05:56:47+00:00"
+ "updated": "2026-12-27T13:32:40+00:00"
 }
