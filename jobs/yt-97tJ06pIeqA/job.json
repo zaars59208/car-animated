@@ -1,0 +1,694 @@
+{
+  "version": 1,
+  "title": "ホンダ HR-V",
+  "tagline": "",
+  "vehicleType": "suv",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "ホンダ HR-V",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/CIIMO_X-NV_%28HONDA_XR-V%2C_HONDA_VEZEL_HR-V_%28RU%29_%29_%284%29.jpg/1920px-CIIMO_X-NV_%28HONDA_XR-V%2C_HONDA_VEZEL_HR-V_%28RU%29_%29_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/44/CIIMO_X-NV_%28HONDA_XR-V%2C_HONDA_VEZEL_HR-V_%28RU%29_%29_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/2022_Honda_HR-V_1.5_Turbo_RS_RV3_L15C1_engine_%2820220405%29.jpg/1920px-2022_Honda_HR-V_1.5_Turbo_RS_RV3_L15C1_engine_%2820220405%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d8/2022_Honda_HR-V_1.5_Turbo_RS_RV3_L15C1_engine_%2820220405%29.jpg"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Honda_HR-V_RV4_1.5_RS_e-HEV_interior.jpg/1920px-Honda_HR-V_RV4_1.5_RS_e-HEV_interior.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/43/Honda_HR-V_RV4_1.5_RS_e-HEV_interior.jpg"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/HONDA_HR-V_%28THIRD_GENERATION%2C_CHINA%29_INTERIOR.jpg/1920px-HONDA_HR-V_%28THIRD_GENERATION%2C_CHINA%29_INTERIOR.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/25/HONDA_HR-V_%28THIRD_GENERATION%2C_CHINA%29_INTERIOR.jpg"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/HONDA_VEZEL_HR-V_%28RV%29_CHINA_VERSION_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/1920px-HONDA_VEZEL_HR-V_%28RV%29_CHINA_VERSION_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ca/HONDA_VEZEL_HR-V_%28RV%29_CHINA_VERSION_INTERIOR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/2022_Honda_HR-V_1.5_Turbo_RS_RV3_interior_%2820220405%29.jpg/1920px-2022_Honda_HR-V_1.5_Turbo_RS_RV3_interior_%2820220405%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/79/2022_Honda_HR-V_1.5_Turbo_RS_RV3_interior_%2820220405%29.jpg"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Honda_HR-V_RV4_1.5_S_Platinum_White_Pearl_03.jpg/1920px-Honda_HR-V_RV4_1.5_S_Platinum_White_Pearl_03.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Honda_HR-V_RV4_1.5_S_Platinum_White_Pearl_03.jpg"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/2023_Honda_HR-V_Sport_%28United_States%29_interior.png/1920px-2023_Honda_HR-V_Sport_%28United_States%29_interior.png",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/65/2023_Honda_HR-V_Sport_%28United_States%29_interior.png"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Second_generation_Honda_HR-V_keyfobs.jpg/1920px-Second_generation_Honda_HR-V_keyfobs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/98/Second_generation_Honda_HR-V_keyfobs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/HondaHRV17RU1MugenRed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bd/HondaHRV17RU1MugenRed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://live.staticflickr.com/7750/18047511609_578d7da088_b.jpg",
+      "fallback": "https://live.staticflickr.com/7750/18047511609_578d7da088_b.jpg"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/HONDA_HR-V_%28THIRD_GENERATION%2C_CHINA%29_INTERIOR_%282%29.jpg/1920px-HONDA_HR-V_%28THIRD_GENERATION%2C_CHINA%29_INTERIOR_%282%29.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/91/HONDA_HR-V_%28THIRD_GENERATION%2C_CHINA%29_INTERIOR_%282%29.jpg"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/HONDA_VEZEL_HR-V_%28RV%29_CHINA_VERSION_INTERIOR_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/1920px-HONDA_VEZEL_HR-V_%28RV%29_CHINA_VERSION_INTERIOR_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3e/HONDA_VEZEL_HR-V_%28RV%29_CHINA_VERSION_INTERIOR_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/HONDA_VEZEL_HR-V_%28RV%29_CHINA_VERSION_INTERIOR_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original/1920px-HONDA_VEZEL_HR-V_%28RV%29_CHINA_VERSION_INTERIOR_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HONDA_VEZEL_HR-V_%28RV%29_CHINA_VERSION_INTERIOR_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Honda_HR-V_%282004%29_%2852206475082%29.jpg/1920px-Honda_HR-V_%282004%29_%2852206475082%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/61/Honda_HR-V_%282004%29_%2852206475082%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/2019_Honda_HR-V_1.8_E_%2810%29.jpg/1920px-2019_Honda_HR-V_1.8_E_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6e/2019_Honda_HR-V_1.8_E_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2019_Honda_HR-V_1.8_E_%2811%29.jpg/1920px-2019_Honda_HR-V_1.8_E_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/04/2019_Honda_HR-V_1.8_E_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2019_Honda_HR-V_1.8_E_%2813%29.jpg/1920px-2019_Honda_HR-V_1.8_E_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b6/2019_Honda_HR-V_1.8_E_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2019_Honda_HR-V_1.8_E_%2814%29.jpg/1920px-2019_Honda_HR-V_1.8_E_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/10/2019_Honda_HR-V_1.8_E_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2019_Honda_HR-V_1.8_E_%2815%29.jpg/1920px-2019_Honda_HR-V_1.8_E_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fe/2019_Honda_HR-V_1.8_E_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2019_Honda_HR-V_1.8_E_%2816%29.jpg/1920px-2019_Honda_HR-V_1.8_E_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4b/2019_Honda_HR-V_1.8_E_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2019_Honda_HR-V_1.8_E_%2817%29.jpg/1920px-2019_Honda_HR-V_1.8_E_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/88/2019_Honda_HR-V_1.8_E_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2019_Honda_HR-V_1.8_E_%2818%29.jpg/1920px-2019_Honda_HR-V_1.8_E_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/38/2019_Honda_HR-V_1.8_E_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/2019_Honda_HR-V_Sport_Turbo_facelift_1.5_Interior.jpg/1920px-2019_Honda_HR-V_Sport_Turbo_facelift_1.5_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/06/2019_Honda_HR-V_Sport_Turbo_facelift_1.5_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/2017_Honda_HR-V_Interior.jpg/1920px-2017_Honda_HR-V_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ad/2017_Honda_HR-V_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2016_Honda_HR-V_EX-L_dashboard_%2821045738681%29.jpg/1920px-2016_Honda_HR-V_EX-L_dashboard_%2821045738681%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/82/2016_Honda_HR-V_EX-L_dashboard_%2821045738681%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Honda_R18Z9_Engine.jpg/1920px-Honda_R18Z9_Engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Honda_R18Z9_Engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/EVERUS_VE-1%28HONDA_VEZEL_HR-V_%28RU%29%29_%285%29.jpg/1920px-EVERUS_VE-1%28HONDA_VEZEL_HR-V_%28RU%29%29_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/68/EVERUS_VE-1%28HONDA_VEZEL_HR-V_%28RU%29%29_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/EVERUS_VE-1%28HONDA_VEZEL_HR-V_%28RU%29%29_%286%29.jpg/1920px-EVERUS_VE-1%28HONDA_VEZEL_HR-V_%28RU%29%29_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fd/EVERUS_VE-1%28HONDA_VEZEL_HR-V_%28RU%29%29_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Honda_HR-V_e-HEV_Advance_Plus_%28III%2C_Facelift%29_%E2%80%93_f_30032025.jpg/1920px-Honda_HR-V_e-HEV_Advance_Plus_%28III%2C_Facelift%29_%E2%80%93_f_30032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Honda_HR-V_e-HEV_Advance_Plus_%28III%2C_Facelift%29_%E2%80%93_f_30032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Honda_HR-V_e-HEV_Advance_Plus_%28III%2C_Facelift%29_%E2%80%93_h_30032025.jpg/1920px-Honda_HR-V_e-HEV_Advance_Plus_%28III%2C_Facelift%29_%E2%80%93_h_30032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/da/Honda_HR-V_e-HEV_Advance_Plus_%28III%2C_Facelift%29_%E2%80%93_h_30032025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2019_Honda_HR-V_Sport_i-VTEC_-_1498cc_1.5_%28182PS%29_Petrol_-_Black_-_02-2024%2C_Front.jpg/1920px-2019_Honda_HR-V_Sport_i-VTEC_-_1498cc_1.5_%28182PS%29_Petrol_-_Black_-_02-2024%2C_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/69/2019_Honda_HR-V_Sport_i-VTEC_-_1498cc_1.5_%28182PS%29_Petrol_-_Black_-_02-2024%2C_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2019_Honda_HR-V_Sport_i-VTEC_-_1498cc_1.5_%28182PS%29_Petrol_-_Black_-_02-2024%2C_Rear.jpg/1920px-2019_Honda_HR-V_Sport_i-VTEC_-_1498cc_1.5_%28182PS%29_Petrol_-_Black_-_02-2024%2C_Rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6d/2019_Honda_HR-V_Sport_i-VTEC_-_1498cc_1.5_%28182PS%29_Petrol_-_Black_-_02-2024%2C_Rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Honda_HR-V_eHEV_Advance_%28III%29_%E2%80%93_f_31122023.jpg/1920px-Honda_HR-V_eHEV_Advance_%28III%29_%E2%80%93_f_31122023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/64/Honda_HR-V_eHEV_Advance_%28III%29_%E2%80%93_f_31122023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Honda_HR-V_eHEV_Advance_%28III%29_%E2%80%93_h_31122023.jpg/1920px-Honda_HR-V_eHEV_Advance_%28III%29_%E2%80%93_h_31122023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Honda_HR-V_eHEV_Advance_%28III%29_%E2%80%93_h_31122023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2023_Honda_HR-V_Advance_i-MMD_CVT_1.5.jpg/1920px-2023_Honda_HR-V_Advance_i-MMD_CVT_1.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/71/2023_Honda_HR-V_Advance_i-MMD_CVT_1.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/21_Honda_HR-V_LX.jpg/1920px-21_Honda_HR-V_LX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c0/21_Honda_HR-V_LX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/2023_Honda_HR-V_LX_AWD%2C_front_right%2C_11-13-2022.jpg/1920px-2023_Honda_HR-V_LX_AWD%2C_front_right%2C_11-13-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5a/2023_Honda_HR-V_LX_AWD%2C_front_right%2C_11-13-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2023_Honda_HR-V_LX_AWD%2C_rear_right%2C_11-13-2022.jpg/1920px-2023_Honda_HR-V_LX_AWD%2C_rear_right%2C_11-13-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d4/2023_Honda_HR-V_LX_AWD%2C_rear_right%2C_11-13-2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/EVERUS_VE-1%28HONDA_VEZEL_HR-V_%28RU%29%29.jpg/1920px-EVERUS_VE-1%28HONDA_VEZEL_HR-V_%28RU%29%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/06/EVERUS_VE-1%28HONDA_VEZEL_HR-V_%28RU%29%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Honda_HR-V_Hybrid_1X7A0427.jpg/1920px-Honda_HR-V_Hybrid_1X7A0427.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Honda_HR-V_Hybrid_1X7A0427.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Honda_HR-V%2C_PIA.jpg/1920px-Honda_HR-V%2C_PIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/73/Honda_HR-V%2C_PIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Honda_HR-V_%2853541730273%29.jpg/1920px-Honda_HR-V_%2853541730273%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/db/Honda_HR-V_%2853541730273%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/TRA_S302%2C_Yue_Loong_Sunny_and_Honda_HR-V_20210312.jpg/1920px-TRA_S302%2C_Yue_Loong_Sunny_and_Honda_HR-V_20210312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/eb/TRA_S302%2C_Yue_Loong_Sunny_and_Honda_HR-V_20210312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Rear_and_side_of_a_2nd_generation_Honda_HR-V.jpg/1920px-Rear_and_side_of_a_2nd_generation_Honda_HR-V.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Rear_and_side_of_a_2nd_generation_Honda_HR-V.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/A_Honda_HR-V_in_Taichung.jpg/1920px-A_Honda_HR-V_in_Taichung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/81/A_Honda_HR-V_in_Taichung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Honda_HR-V_1.5_VTEC_Turbo_Sport_%28II%29_%E2%80%93_f_26122020.jpg/1920px-Honda_HR-V_1.5_VTEC_Turbo_Sport_%28II%29_%E2%80%93_f_26122020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Honda_HR-V_1.5_VTEC_Turbo_Sport_%28II%29_%E2%80%93_f_26122020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Honda_HR-V_1.5_VTEC_Turbo_Sport_%28II%29_%E2%80%93_h_26122020.jpg/1920px-Honda_HR-V_1.5_VTEC_Turbo_Sport_%28II%29_%E2%80%93_h_26122020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/16/Honda_HR-V_1.5_VTEC_Turbo_Sport_%28II%29_%E2%80%93_h_26122020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Honda_HR-V_and_Honda_CR-V_%281%29.jpg/1920px-Honda_HR-V_and_Honda_CR-V_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/95/Honda_HR-V_and_Honda_CR-V_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Honda_City%2C_Honda_HR-V_and_Honda_Jazz_%281%29.jpg/1920px-Honda_City%2C_Honda_HR-V_and_Honda_Jazz_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Honda_City%2C_Honda_HR-V_and_Honda_Jazz_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Honda_Jazz%2C_Honda_City_and_Honda_HR-V_%281%29.jpg/1920px-Honda_Jazz%2C_Honda_City_and_Honda_HR-V_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Honda_Jazz%2C_Honda_City_and_Honda_HR-V_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Honda_Jazz%2C_Honda_HR-V_and_Honda_City_%281%29.jpg/1920px-Honda_Jazz%2C_Honda_HR-V_and_Honda_City_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Honda_Jazz%2C_Honda_HR-V_and_Honda_City_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Peugeot_3008%2C_Honda_HR-V%2C_Subaru_Forester_and_Perodua_Aruz_%281%29.jpg/1920px-Peugeot_3008%2C_Honda_HR-V%2C_Subaru_Forester_and_Perodua_Aruz_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Peugeot_3008%2C_Honda_HR-V%2C_Subaru_Forester_and_Perodua_Aruz_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Honda_HR-V_Filderstadt_1Y7A4852.jpg/1920px-Honda_HR-V_Filderstadt_1Y7A4852.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/09/Honda_HR-V_Filderstadt_1Y7A4852.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/DSC06547-Honda_HR-V_phase_2.jpg/1920px-DSC06547-Honda_HR-V_phase_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/dc/DSC06547-Honda_HR-V_phase_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/DSC06548-Honda_HR-V_phase_2.jpg/1920px-DSC06548-Honda_HR-V_phase_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/80/DSC06548-Honda_HR-V_phase_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Honda_HR-V_-_lewy_prz%C3%B3d_%28MSP17%29.jpg/1920px-Honda_HR-V_-_lewy_prz%C3%B3d_%28MSP17%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Honda_HR-V_-_lewy_prz%C3%B3d_%28MSP17%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Honda_HR-V_-_lewy_ty%C5%82_%28MSP17%29.jpg/1920px-Honda_HR-V_-_lewy_ty%C5%82_%28MSP17%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Honda_HR-V_-_lewy_ty%C5%82_%28MSP17%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Honda_HR-V_-_wn%C4%99trze_%28MSP17%29.jpg/1920px-Honda_HR-V_-_wn%C4%99trze_%28MSP17%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Honda_HR-V_-_wn%C4%99trze_%28MSP17%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Honda_HR-V_-_prz%C3%B3d_%28MSP16%29.jpg/1920px-Honda_HR-V_-_prz%C3%B3d_%28MSP16%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Honda_HR-V_-_prz%C3%B3d_%28MSP16%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "2026式 ホンダHR-V 完全レビュー",
+  "hashtags": [
+    "#ホンダHRV",
+    "#HRV",
+    "#HondaHRV",
+    "#Honda",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Dinkun Chen (Wikimedia Commons): CC BY-SA 4.0 ×9",
+    "オーバードライブ83 (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Ethan Llamas (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Gold Pony (Wikimedia Commons): CC BY 3.0",
+    "MoCars (Wikimedia Commons): CC0",
+    "Celica21gtfour (Wikimedia Commons): CC BY-SA 4.0",
+    "leighklotz (Flickr): CC BY 2.0",
+    "Charles from Port Chester, New York (Wikimedia Commons): CC BY 2.0",
+    "Bindydad123 (Wikimedia Commons): CC BY-SA 4.0 ×13",
+    "Vauxford (Wikimedia Commons): CC BY-SA 4.0 ×3",
+    "Zytonits (Wikimedia Commons): CC BY-SA 2.0",
+    "Iamjosemom (Wikimedia Commons): CC BY 4.0",
+    "© M 93 (Wikimedia Commons): CC BY-SA 3.0 de ×6",
+    "Harvey Bold (Wikimedia Commons): CC BY 4.0 ×2",
+    "HJUdall (Wikimedia Commons): CC0",
+    "MercurySable99 (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Alexander Migl (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Raf24~commonswiki (Wikimedia Commons): CC BY-SA 4.0",
+    "crash71100 (Wikimedia Commons): CC0",
+    "Lokseng01 (Wikimedia Commons): CC BY-SA 4.0",
+    "WC-QHS (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Y.Leclercq (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Jakub \"flyz1\" Maciejewski (Wikimedia Commons): CC BY-SA 3.0 ×3",
+    "Jakub \"Flyz1\" Maciejewski (Wikimedia Commons): CC BY-SA 4.0",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-97tJ06pIeqA/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "97tJ06pIeqA",
+  "youtube": {
+    "queueId": "97tJ06pIeqA",
+    "title": "2026式 ホンダHR-V 完全レビュー",
+    "tags": [
+      "ホンダHRV",
+      "HRV",
+      "HondaHRV",
+      "Honda",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-29T09:00:00Z"
+  }
+}

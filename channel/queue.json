@@ -589,8 +589,14 @@
    "title": "ついに公開！2026年式ホンダHR-V — 大人のための最強ミニSUV完全レビュー",
    "url": "https://www.youtube.com/watch?v=97tJ06pIeqA",
    "durationSec": 799,
-   "status": "queued",
-   "publishAt": "2026-12-29T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-29T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-97tJ06pIeqA",
+   "startedAt": "2026-12-27T13:40:06+00:00",
+   "car": "Honda HR-V",
+   "myTitle": "2026式 ホンダHR-V 完全レビュー",
+   "note": ""
   },
   {
    "id": "lRM9mMlccCQ",
@@ -3613,5 +3619,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 372
  },
- "updated": "2026-12-27T13:32:40+00:00"
+ "updated": "2026-12-27T13:40:06+00:00"
 }
