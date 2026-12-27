@@ -589,14 +589,16 @@
    "title": "ついに公開！2026年式ホンダHR-V — 大人のための最強ミニSUV完全レビュー",
    "url": "https://www.youtube.com/watch?v=97tJ06pIeqA",
    "durationSec": 799,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-29T09:00:00Z",
    "refPublished": null,
    "job": "yt-97tJ06pIeqA",
    "startedAt": "2026-12-27T13:40:06+00:00",
    "car": "Honda HR-V",
    "myTitle": "2026式 ホンダHR-V 完全レビュー",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-97tJ06pIeqA",
+   "madeAt": "2026-12-27T14:10:00.297334+00:00"
   },
   {
    "id": "lRM9mMlccCQ",
