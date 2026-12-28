@@ -606,14 +606,16 @@
    "title": "ついに発表 — ダイハツ ウェイク 真実の全記録 2026年版 完全解説",
    "url": "https://www.youtube.com/watch?v=lRM9mMlccCQ",
    "durationSec": 699,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-30T09:00:00Z",
    "refPublished": null,
    "job": "yt-lRM9mMlccCQ",
    "startedAt": "2026-12-28T22:50:11+00:00",
    "car": "Daihatsu Wake",
    "myTitle": "ダイハツ ウェイク 2026年版 評価",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-lRM9mMlccCQ",
+   "madeAt": "2026-12-28T23:18:04.976387+00:00"
   },
   {
    "id": "S_IzwIhhE60",
