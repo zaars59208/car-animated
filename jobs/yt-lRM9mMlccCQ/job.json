@@ -1,0 +1,603 @@
+{
+  "version": 1,
+  "title": "ダイハツ ウェイク",
+  "tagline": "",
+  "vehicleType": "suv",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "ダイハツ ウェイク",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Daihatsu_Wake%2C_Washinomiya%2C_Saitama%2C_Japan_%28front%29.jpg/1920px-Daihatsu_Wake%2C_Washinomiya%2C_Saitama%2C_Japan_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/68/Daihatsu_Wake%2C_Washinomiya%2C_Saitama%2C_Japan_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/2016-2022_Daihatsu_Wake_G_Turbo.jpg/1920px-2016-2022_Daihatsu_Wake_G_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/40/2016-2022_Daihatsu_Wake_G_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/The_tire_wheel_of_Daihatsu_WAKE_G_Turbo%22SA_II%22_%28DBA-LA700S-GBVZ%29.jpg/1920px-The_tire_wheel_of_Daihatsu_WAKE_G_Turbo%22SA_II%22_%28DBA-LA700S-GBVZ%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4a/The_tire_wheel_of_Daihatsu_WAKE_G_Turbo%22SA_II%22_%28DBA-LA700S-GBVZ%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/The_tire_wheel_of_Daihatsu_WAKE_G_Turbo%22SA_II%222WD_%28DBA-LA700S-GBVZ%29.jpg/1920px-The_tire_wheel_of_Daihatsu_WAKE_G_Turbo%22SA_II%222WD_%28DBA-LA700S-GBVZ%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/dd/The_tire_wheel_of_Daihatsu_WAKE_G_Turbo%22SA_II%222WD_%28DBA-LA700S-GBVZ%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Daihatsu_WAKE_G_Turbo%22SA_II%22_%28DBA-LA700S-GBVZ%29_interior.jpg/1920px-Daihatsu_WAKE_G_Turbo%22SA_II%22_%28DBA-LA700S-GBVZ%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Daihatsu_WAKE_G_Turbo%22SA_II%22_%28DBA-LA700S-GBVZ%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Daihatsu_WAKE_G_Turbo%22SA_II%222WD_%28DBA-LA700S-GBVZ%29_interior.jpg/1920px-Daihatsu_WAKE_G_Turbo%22SA_II%222WD_%28DBA-LA700S-GBVZ%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Daihatsu_WAKE_G_Turbo%22SA_II%222WD_%28DBA-LA700S-GBVZ%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Daihatsu_Wake_LA700S_G_Turbo_Pearl_White_02.jpg/1920px-Daihatsu_Wake_LA700S_G_Turbo_Pearl_White_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Daihatsu_Wake_LA700S_G_Turbo_Pearl_White_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Moscow%2C_Daihatsu_Wake_orange%2C_Mar_2026_01.jpg/1920px-Moscow%2C_Daihatsu_Wake_orange%2C_Mar_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Moscow%2C_Daihatsu_Wake_orange%2C_Mar_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Moscow%2C_Daihatsu_Wake_orange%2C_Mar_2026_02.jpg/1920px-Moscow%2C_Daihatsu_Wake_orange%2C_Mar_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/95/Moscow%2C_Daihatsu_Wake_orange%2C_Mar_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Moscow%2C_Daihatsu_Wake_orange%2C_Mar_2026_04.jpg/1920px-Moscow%2C_Daihatsu_Wake_orange%2C_Mar_2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Moscow%2C_Daihatsu_Wake_orange%2C_Mar_2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Daihatsu_Wake%2C_Washinomiya%2C_Saitama%2C_Japan_%28rear%29.jpg/1920px-Daihatsu_Wake%2C_Washinomiya%2C_Saitama%2C_Japan_%28rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Daihatsu_Wake%2C_Washinomiya%2C_Saitama%2C_Japan_%28rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Daihatsu_Wake_LA700S_G_Turbo_Pearl_White_01.jpg/1920px-Daihatsu_Wake_LA700S_G_Turbo_Pearl_White_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Daihatsu_Wake_LA700S_G_Turbo_Pearl_White_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Daihatsu_WAKE_G_Turbo%22SA_II%222WD_%28DBA-LA700S-GBVZ%29_front.jpg/1920px-Daihatsu_WAKE_G_Turbo%22SA_II%222WD_%28DBA-LA700S-GBVZ%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Daihatsu_WAKE_G_Turbo%22SA_II%222WD_%28DBA-LA700S-GBVZ%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Daihatsu_WAKE_G_Turbo%22SA_II%22_%28DBA-LA700S-GBVZ%29_front.jpg/1920px-Daihatsu_WAKE_G_Turbo%22SA_II%22_%28DBA-LA700S-GBVZ%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Daihatsu_WAKE_G_Turbo%22SA_II%22_%28DBA-LA700S-GBVZ%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/The_frontview_of_WAREABLE_WAKE.JPG/1920px-The_frontview_of_WAREABLE_WAKE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/64/The_frontview_of_WAREABLE_WAKE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Daihatsu_WAKE_G_%22SA%22_%28LA700S%29_rear.JPG/1920px-Daihatsu_WAKE_G_%22SA%22_%28LA700S%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/92/Daihatsu_WAKE_G_%22SA%22_%28LA700S%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Daihatsu_WAKE_X_%22mont-bell_version_SA%22_%28LA700S%29_front.JPG/1920px-Daihatsu_WAKE_X_%22mont-bell_version_SA%22_%28LA700S%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/72/Daihatsu_WAKE_X_%22mont-bell_version_SA%22_%28LA700S%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Daihatsu_WAKE_G_Turbo%22SA_II%222WD_%28DBA-LA700S-GBVZ%29_rear.jpg/1920px-Daihatsu_WAKE_G_Turbo%22SA_II%222WD_%28DBA-LA700S-GBVZ%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Daihatsu_WAKE_G_Turbo%22SA_II%222WD_%28DBA-LA700S-GBVZ%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Daihatsu_WAKE_X_%22mont-bell_version_SA%22_%28LA700S%29_rear.JPG/1920px-Daihatsu_WAKE_X_%22mont-bell_version_SA%22_%28LA700S%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Daihatsu_WAKE_X_%22mont-bell_version_SA%22_%28LA700S%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Daihatsu_WAKE_%28DBA-LA700S%29_%26_HIJET_Caddie_%28HBD-LA700V%29.jpg/1920px-Daihatsu_WAKE_%28DBA-LA700S%29_%26_HIJET_Caddie_%28HBD-LA700V%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Daihatsu_WAKE_%28DBA-LA700S%29_%26_HIJET_Caddie_%28HBD-LA700V%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Daihatsu_WAKE_G_Turbo%22SA_II%22_%28DBA-LA700S-GBVZ%29_rear.jpg/1920px-Daihatsu_WAKE_G_Turbo%22SA_II%22_%28DBA-LA700S-GBVZ%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Daihatsu_WAKE_G_Turbo%22SA_II%22_%28DBA-LA700S-GBVZ%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/The_rearview_of_WAREABLE_WAKE.JPG/1920px-The_rearview_of_WAREABLE_WAKE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2f/The_rearview_of_WAREABLE_WAKE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Daihatsu_WAKE_G_%22SA%22_%28LA700S%29_front.JPG/1920px-Daihatsu_WAKE_G_%22SA%22_%28LA700S%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Daihatsu_WAKE_G_%22SA%22_%28LA700S%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Daihatsu_Wake_106_220520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Daihatsu_Wake_106_220520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Daihatsu_Wake_103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/33/Daihatsu_Wake_103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Daihatsu_Wake_104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Daihatsu_Wake_104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Daihatsu_Wake_102.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/97/Daihatsu_Wake_102.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Daihatsu_Wake_104_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/67/Daihatsu_Wake_104_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Daihatsu_Wake_103_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Daihatsu_Wake_103_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Daihatsu_Wake_in_Sydney%2C_Australia%2C_New_South_Wales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/11/Daihatsu_Wake_in_Sydney%2C_Australia%2C_New_South_Wales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Daihatsu_Wake_in_Sydney%2C_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/51/Daihatsu_Wake_in_Sydney%2C_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://live.staticflickr.com/1802/43023297011_629091d90e_b.jpg",
+      "fallback": "https://live.staticflickr.com/1802/43023297011_629091d90e_b.jpg"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://live.staticflickr.com/1772/28154547117_4d96b80d69_b.jpg",
+      "fallback": "https://live.staticflickr.com/1772/28154547117_4d96b80d69_b.jpg"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Daihatsu_WAKE_X_%22mont-bell_version_SA%22_%28DBA-LA700S%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Daihatsu_WAKE_X_%22mont-bell_version_SA%22_%28DBA-LA700S%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Daihatsu_WAKE_X_%22namidensetsu_version_SA%22_%28DBA-LA700S%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/de/Daihatsu_WAKE_X_%22namidensetsu_version_SA%22_%28DBA-LA700S%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Daihatsu_WAKE_X_%22namidensetsu_version_SA%22_%28LA700S%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Daihatsu_WAKE_X_%22namidensetsu_version_SA%22_%28LA700S%29_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Daihatsu_WAKE_X_%22mont-bell_version_SA%22_%28DBA-LA700S%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Daihatsu_WAKE_X_%22mont-bell_version_SA%22_%28DBA-LA700S%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2016_Daihatsu_Wake_X_in_Fiesta_Yellow%2C_front_right.jpg/1920px-2016_Daihatsu_Wake_X_in_Fiesta_Yellow%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ca/2016_Daihatsu_Wake_X_in_Fiesta_Yellow%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2016_Daihatsu_Wake_X_in_Fiesta_Yellow%2C_rear_right.jpg/1920px-2016_Daihatsu_Wake_X_in_Fiesta_Yellow%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/59/2016_Daihatsu_Wake_X_in_Fiesta_Yellow%2C_rear_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2015_Daihatsu_Wake_X_in_Black_Mica_Metallic%2C_front_left.jpg/1920px-2015_Daihatsu_Wake_X_in_Black_Mica_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/41/2015_Daihatsu_Wake_X_in_Black_Mica_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2018-05-27_Daihatsu_Wake.jpg/1920px-2018-05-27_Daihatsu_Wake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/26/2018-05-27_Daihatsu_Wake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2018-05-27_Daihatsu_Wake_%28rear%29.jpg/1920px-2018-05-27_Daihatsu_Wake_%28rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/19/2018-05-27_Daihatsu_Wake_%28rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/2017_Daihatsu_Wake_%2850721955488%29.jpg/1920px-2017_Daihatsu_Wake_%2850721955488%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b1/2017_Daihatsu_Wake_%2850721955488%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/2017_Daihatsu_Wake_%2850722692351%29.jpg/1920px-2017_Daihatsu_Wake_%2850722692351%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2017_Daihatsu_Wake_%2850722692351%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Osaka_Auto_Messe_2017_%28130%29_-_Daihatsu_WAKE_CROSS_FIELD_Ver.jpg/1920px-Osaka_Auto_Messe_2017_%28130%29_-_Daihatsu_WAKE_CROSS_FIELD_Ver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Osaka_Auto_Messe_2017_%28130%29_-_Daihatsu_WAKE_CROSS_FIELD_Ver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Osaka_Motor_Show_2015_%2876%29_-_Daihatsu_WAKE_X_%22SA%22_%28DBA-LA700S%29.JPG/1920px-Osaka_Motor_Show_2015_%2876%29_-_Daihatsu_WAKE_X_%22SA%22_%28DBA-LA700S%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Osaka_Motor_Show_2015_%2876%29_-_Daihatsu_WAKE_X_%22SA%22_%28DBA-LA700S%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Osaka_Motor_Show_2015_%2875%29_-_Daihatsu_WAKE_X_%22SA%22_%28DBA-LA700S%29.JPG/1920px-Osaka_Motor_Show_2015_%2875%29_-_Daihatsu_WAKE_X_%22SA%22_%28DBA-LA700S%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Osaka_Motor_Show_2015_%2875%29_-_Daihatsu_WAKE_X_%22SA%22_%28DBA-LA700S%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Osaka_Auto_Messe_2017_%28131%29_-_Daihatsu_WAKE_CROSS_FIELD_Ver.jpg/1920px-Osaka_Auto_Messe_2017_%28131%29_-_Daihatsu_WAKE_CROSS_FIELD_Ver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Osaka_Auto_Messe_2017_%28131%29_-_Daihatsu_WAKE_CROSS_FIELD_Ver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Automobiles_in_Takayama_%2823102212219%29.jpg/1920px-Automobiles_in_Takayama_%2823102212219%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Automobiles_in_Takayama_%2823102212219%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Menba_Tadokoro_sh%C5%8Dten_Nara_Nishiyamato_New_Town_shop.jpg/1920px-Menba_Tadokoro_sh%C5%8Dten_Nara_Nishiyamato_New_Town_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/57/Menba_Tadokoro_sh%C5%8Dten_Nara_Nishiyamato_New_Town_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://live.staticflickr.com/913/42330366414_d1b1237641_b.jpg",
+      "fallback": "https://live.staticflickr.com/913/42330366414_d1b1237641_b.jpg"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Tokyo_Auto_Salon_2016_Cars_%2825148000382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Tokyo_Auto_Salon_2016_Cars_%2825148000382%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "ダイハツ ウェイク 2026年版 評価",
+  "hashtags": [
+    "#ダイハツウェイク",
+    "#Wake",
+    "#DaihatsuWake",
+    "#Daihatsu",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Vasconium (Wikimedia Commons): CC BY-SA 2.0 ×4",
+    "TTTNIS (Wikimedia Commons): CC0",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC BY-SA 4.0 ×22, CC0 ×2",
+    "Ethan Llamas (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Retired electrician (Wikimedia Commons): CC0 ×3",
+    "天然ガス (Wikimedia Commons): CC BY-SA 4.0 ×5",
+    "Tennen-Gas (Wikimedia Commons): CC BY-SA 3.0",
+    "Keicarfan (Wikimedia Commons): CC0 ×2",
+    "Vasconium (Flickr): CC BY-SA 2.0 ×3",
+    "Mr.choppers (Wikimedia Commons): CC BY-SA 4.0 ×2, CC BY-SA 3.0",
+    "Jones028 from Hong Kong (Wikimedia Commons): CC BY 2.0 ×2",
+    "先従隗始 (Wikimedia Commons): CC0",
+    "Moto \"Club4AG\" Miwa from USA (Wikimedia Commons): CC BY 2.0",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-lRM9mMlccCQ/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "lRM9mMlccCQ",
+  "youtube": {
+    "queueId": "lRM9mMlccCQ",
+    "title": "ダイハツ ウェイク 2026年版 評価",
+    "tags": [
+      "ダイハツウェイク",
+      "Wake",
+      "DaihatsuWake",
+      "Daihatsu",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-30T09:00:00Z"
+  }
+}

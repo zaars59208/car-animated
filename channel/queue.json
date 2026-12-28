@@ -606,8 +606,14 @@
    "title": "ついに発表 — ダイハツ ウェイク 真実の全記録 2026年版 完全解説",
    "url": "https://www.youtube.com/watch?v=lRM9mMlccCQ",
    "durationSec": 699,
-   "status": "queued",
-   "publishAt": "2026-12-30T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-30T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-lRM9mMlccCQ",
+   "startedAt": "2026-12-28T22:50:11+00:00",
+   "car": "Daihatsu Wake",
+   "myTitle": "ダイハツ ウェイク 2026年版 評価",
+   "note": ""
   },
   {
    "id": "S_IzwIhhE60",
@@ -3639,5 +3645,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 374
  },
- "updated": "2026-12-28T22:38:17+00:00"
+ "updated": "2026-12-28T22:50:11+00:00"
 }
