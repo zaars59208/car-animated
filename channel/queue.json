@@ -3614,12 +3614,21 @@
    "durationSec": 784,
    "status": "queued",
    "publishAt": "2027-11-29T09:00:00Z"
+  },
+  {
+   "id": "f_dVhLgme9Q",
+   "order": 373,
+   "title": "【ついに全貌公開！】ダイハツ新型ミゼット・ソロ！660ccエンジン搭載、航続距離120km、車重わずか550kg！本体価格14.8万円、車検不要・年間税金1,700円！雪道対応4WDも搭載！",
+   "url": "https://www.youtube.com/watch?v=f_dVhLgme9Q",
+   "durationSec": 813,
+   "status": "queued",
+   "publishAt": "2027-11-30T09:00:00Z"
   }
  ],
  "reference": {
   "url": "https://www.youtube.com/@DmAutoreviews-p9m",
   "name": "Dm Auto reviews . 78K views ",
-  "count": 372
+  "count": 373
  },
- "updated": "2026-12-27T22:25:47+00:00"
+ "updated": "2026-12-28T06:52:34+00:00"
 }
