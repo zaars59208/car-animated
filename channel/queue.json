@@ -3623,12 +3623,21 @@
    "durationSec": 813,
    "status": "queued",
    "publishAt": "2027-11-30T09:00:00Z"
+  },
+  {
+   "id": "pnUHwkT77MI",
+   "order": 374,
+   "title": "【ついに全貌公開！】トヨタ新型K360クロスが復活か！？わずか36万円から登場！革新的なロータリー技術を搭載し、驚異の航続距離490kmを実現！",
+   "url": "https://www.youtube.com/watch?v=pnUHwkT77MI",
+   "durationSec": 844,
+   "status": "queued",
+   "publishAt": "2027-12-01T09:00:00Z"
   }
  ],
  "reference": {
   "url": "https://www.youtube.com/@DmAutoreviews-p9m",
   "name": "Dm Auto reviews . 78K views ",
-  "count": 373
+  "count": 374
  },
- "updated": "2026-12-28T06:52:34+00:00"
+ "updated": "2026-12-28T22:38:17+00:00"
 }
