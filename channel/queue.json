@@ -623,8 +623,14 @@
    "title": "ついに解禁！2026年型トヨタ カローラ ツーリング 完全レビュー｜誰も教えてくれなかった真実を暴露します",
    "url": "https://www.youtube.com/watch?v=S_IzwIhhE60",
    "durationSec": 806,
-   "status": "queued",
-   "publishAt": "2026-12-31T09:00:00Z"
+   "status": "making",
+   "publishAt": "2026-12-31T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-S_IzwIhhE60",
+   "startedAt": "2026-12-29T20:15:34+00:00",
+   "car": "Toyota Corolla Touring",
+   "myTitle": "2026年型トヨタカローラツーリング完全解禁！",
+   "note": ""
   },
   {
    "id": "_EAOg2c_tg0",
@@ -3665,5 +3671,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 376
  },
- "updated": "2026-12-29T20:06:06+00:00"
+ "updated": "2026-12-29T20:15:34+00:00"
 }

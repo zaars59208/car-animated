@@ -1,0 +1,681 @@
+{
+  "version": 1,
+  "title": "トヨタ カローラツーリング",
+  "tagline": "",
+  "vehicleType": "sedan",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "トヨタ カローラツーリング",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "exterior"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2023_Toyota_Corolla_Touring_Sports_hybrid_London_patrol_car_-_02.jpg/1920px-2023_Toyota_Corolla_Touring_Sports_hybrid_London_patrol_car_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e2/2023_Toyota_Corolla_Touring_Sports_hybrid_London_patrol_car_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Toyota_Corolla_Touring_Hybrid_%282022%29_%2853504578945%29.jpg/1920px-Toyota_Corolla_Touring_Hybrid_%282022%29_%2853504578945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Toyota_Corolla_Touring_Hybrid_%282022%29_%2853504578945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Toyota_Corolla_Touring_Sports_Hybrid_%282023%29_%2853473821179%29.jpg/1920px-Toyota_Corolla_Touring_Sports_Hybrid_%282023%29_%2853473821179%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Toyota_Corolla_Touring_Sports_Hybrid_%282023%29_%2853473821179%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/The_tire_wheel_of_Toyota_COROLLA_Touring_ACTIVE_SPORT_2WD_%286AA-ZWE219W-AWXGB%29.jpg/1920px-The_tire_wheel_of_Toyota_COROLLA_Touring_ACTIVE_SPORT_2WD_%286AA-ZWE219W-AWXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9b/The_tire_wheel_of_Toyota_COROLLA_Touring_ACTIVE_SPORT_2WD_%286AA-ZWE219W-AWXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_E-four_%286AA-ZWE215W-AWXSB%29.jpg/1920px-The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_E-four_%286AA-ZWE215W-AWXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/da/The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_E-four_%286AA-ZWE215W-AWXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Toyota_COROLLA_Touring_HYBRID_W%C3%97B_E-Four_%286AA-ZWE215W-AWXSB%29_interior.jpg/1920px-Toyota_COROLLA_Touring_HYBRID_W%C3%97B_E-Four_%286AA-ZWE215W-AWXSB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Toyota_COROLLA_Touring_HYBRID_W%C3%97B_E-Four_%286AA-ZWE215W-AWXSB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W%29_interior.jpg/1920px-Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_G-X_2WD_%286AA-ZWE211W-AWXNB%29.jpg/1920px-The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_G-X_2WD_%286AA-ZWE211W-AWXNB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d0/The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_G-X_2WD_%286AA-ZWE211W-AWXNB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_engineroom_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg/1920px-The_engineroom_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/94/The_engineroom_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg/1920px-The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4f/The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/The_trunkroom_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg/1920px-The_trunkroom_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_trunkroom_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_S_2WD_%286AA-ZWE211W-AWXEB%29.jpg/1920px-The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_S_2WD_%286AA-ZWE211W-AWXEB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/62/The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_S_2WD_%286AA-ZWE211W-AWXEB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29_interior.jpg/1920px-Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/04/Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/The_meter_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg/1920px-The_meter_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1d/The_meter_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W%29.jpg/1920px-The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d2/The_tire_wheel_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/The_center_console_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/76/The_center_console_of_Toyota_COROLLA_Touring_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Toyota_Auris_2.0_Hybrid_%282020%29_%2852094779858%29.jpg/1920px-Toyota_Auris_2.0_Hybrid_%282020%29_%2852094779858%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Toyota_Auris_2.0_Hybrid_%282020%29_%2852094779858%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2023_Toyota_Corolla_Touring_Sports_hybrid_London_patrol_car_-_03.jpg/1920px-2023_Toyota_Corolla_Touring_Sports_hybrid_London_patrol_car_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5c/2023_Toyota_Corolla_Touring_Sports_hybrid_London_patrol_car_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Toyota_Corolla_Touring_Sports_-_Radio_Elka.jpg/1920px-Toyota_Corolla_Touring_Sports_-_Radio_Elka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/23/Toyota_Corolla_Touring_Sports_-_Radio_Elka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Toyota_Corolla_Touring_Sports_2.0_Hybrid_%282024%29_%2854818204716%29.jpg/1920px-Toyota_Corolla_Touring_Sports_2.0_Hybrid_%282024%29_%2854818204716%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Toyota_Corolla_Touring_Sports_2.0_Hybrid_%282024%29_%2854818204716%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/2022_Toyota_Corolla_Touring_G.jpg/1920px-2022_Toyota_Corolla_Touring_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/56/2022_Toyota_Corolla_Touring_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2024_Toyota_Corolla_Touring_Hybrid_W%C3%97B.jpg/1920px-2024_Toyota_Corolla_Touring_Hybrid_W%C3%97B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c8/2024_Toyota_Corolla_Touring_Hybrid_W%C3%97B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2024_Toyota_Corolla_Touring_Hybrid_W%C3%97B_rear.jpg/1920px-2024_Toyota_Corolla_Touring_Hybrid_W%C3%97B_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/07/2024_Toyota_Corolla_Touring_Hybrid_W%C3%97B_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Toyota_Corolla_Touring_HEV_G_2WD_%286AA-ZWE219W%29_blue_metallic_color.jpg/1920px-Toyota_Corolla_Touring_HEV_G_2WD_%286AA-ZWE219W%29_blue_metallic_color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/03/Toyota_Corolla_Touring_HEV_G_2WD_%286AA-ZWE219W%29_blue_metallic_color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2024_Toyota_Corolla_Touring_Hybrid_W%C3%97B_in_Sensual_Red_and_Attitude_Black%2C_front_left.jpg/1920px-2024_Toyota_Corolla_Touring_Hybrid_W%C3%97B_in_Sensual_Red_and_Attitude_Black%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b9/2024_Toyota_Corolla_Touring_Hybrid_W%C3%97B_in_Sensual_Red_and_Attitude_Black%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9874.jpg/1920px-2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/01/2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9888.jpg/1920px-2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/18/2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9889.jpg/1920px-2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3a/2024_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_9889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_8123.jpg/1920px-2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_8123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/58/2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_8123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_7679.jpg/1920px-2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_7679.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/67/2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_7679.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_1X7A7081.jpg/1920px-2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_1X7A7081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f0/2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_1X7A7081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_1X7A6941.jpg/1920px-2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_1X7A6941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3b/2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_1X7A6941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_1X7A7046.jpg/1920px-2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_1X7A7046.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/74/2023_Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_1X7A7046.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_3882.jpg/1920px-Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_3882.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_3882.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_2661.jpg/1920px-Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_2661.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/95/Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_2661.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_2662.jpg/1920px-Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_2662.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Toyota_Corolla_Touring_Sports_Hybrid_%28E210%29_IMG_2662.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Toyota_Corolla_Touring_Wagon.jpg/1920px-Toyota_Corolla_Touring_Wagon.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/29/Toyota_Corolla_Touring_Wagon.jpg"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Toyota_Corolla_Touring.jpg/1920px-Toyota_Corolla_Touring.jpg",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Toyota_Corolla_Touring.jpg"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Toyota_Corolla_Touring_Sports_Hybrid_rear.jpg/1920px-Toyota_Corolla_Touring_Sports_Hybrid_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Toyota_Corolla_Touring_Sports_Hybrid_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Toyota_Corolla_Touring_Sports_Hybrid_front.jpg/1920px-Toyota_Corolla_Touring_Sports_Hybrid_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Toyota_Corolla_Touring_Sports_Hybrid_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2023_Toyota_Corolla_Touring_Sports_hybrid_London_patrol_car_-_01.jpg/1920px-2023_Toyota_Corolla_Touring_Sports_hybrid_London_patrol_car_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9b/2023_Toyota_Corolla_Touring_Sports_hybrid_London_patrol_car_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29.jpg/1920px-Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_frontview_of_Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29.jpg/1920px-The_frontview_of_Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a5/The_frontview_of_Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/The_rearview_of_Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29.jpg/1920px-The_rearview_of_Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0b/The_rearview_of_Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Toyota_COROLLA_Touring_ACTIVE_SPORT_2WD_%286AA-ZWE219W-AWXGB%29_front.jpg/1920px-Toyota_COROLLA_Touring_ACTIVE_SPORT_2WD_%286AA-ZWE219W-AWXGB%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/53/Toyota_COROLLA_Touring_ACTIVE_SPORT_2WD_%286AA-ZWE219W-AWXGB%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Toyota_COROLLA_Touring_ACTIVE_SPORT_2WD_%286AA-ZWE219W-AWXGB%29_rear.jpg/1920px-Toyota_COROLLA_Touring_ACTIVE_SPORT_2WD_%286AA-ZWE219W-AWXGB%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Toyota_COROLLA_Touring_ACTIVE_SPORT_2WD_%286AA-ZWE219W-AWXGB%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29_front.jpg/1920px-Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/14/Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29_rear.jpg/1920px-Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/28/Toyota_COROLLA_Touring_ACTIVE_SPORT_%286AA-ZWE219W-AWXGB%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Toyota_COROLLA_Touring_HEV_W%C3%97B_2WD_%286AA-ZWE219W-AWXSB%29_front.jpg/1920px-Toyota_COROLLA_Touring_HEV_W%C3%97B_2WD_%286AA-ZWE219W-AWXSB%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Toyota_COROLLA_Touring_HEV_W%C3%97B_2WD_%286AA-ZWE219W-AWXSB%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Toyota_COROLLA_Touring_HEV_W%C3%97B_2WD_%286AA-ZWE219W-AWXSB%29_rear.jpg/1920px-Toyota_COROLLA_Touring_HEV_W%C3%97B_2WD_%286AA-ZWE219W-AWXSB%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Toyota_COROLLA_Touring_HEV_W%C3%97B_2WD_%286AA-ZWE219W-AWXSB%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Toyota_COROLLA_Touring_HEV_W%C3%97B_2WD_%28front%29.jpg/1920px-Toyota_COROLLA_Touring_HEV_W%C3%97B_2WD_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/88/Toyota_COROLLA_Touring_HEV_W%C3%97B_2WD_%28front%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Toyota_COROLLA_Touring_ACTIVERIDE_%286BA-MZEA12W%29.jpg/1920px-Toyota_COROLLA_Touring_ACTIVERIDE_%286BA-MZEA12W%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Toyota_COROLLA_Touring_ACTIVERIDE_%286BA-MZEA12W%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Toyota_COROLLA_Touring_ACTIVERIDE_%286BA-MZEA12W%29_front.jpg/1920px-Toyota_COROLLA_Touring_ACTIVERIDE_%286BA-MZEA12W%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/02/Toyota_COROLLA_Touring_ACTIVERIDE_%286BA-MZEA12W%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Toyota_COROLLA_Touring_ACTIVERIDE_%286BA-MZEA12W%29_rear.jpg/1920px-Toyota_COROLLA_Touring_ACTIVERIDE_%286BA-MZEA12W%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Toyota_COROLLA_Touring_ACTIVERIDE_%286BA-MZEA12W%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Toyota_COROLLA_Touring_HYBRID_W%C3%97B_E-Four_%286AA-ZWE215W-AWXSB%29_front.jpg/1920px-Toyota_COROLLA_Touring_HYBRID_W%C3%97B_E-Four_%286AA-ZWE215W-AWXSB%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Toyota_COROLLA_Touring_HYBRID_W%C3%97B_E-Four_%286AA-ZWE215W-AWXSB%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Toyota_COROLLA_Touring_HYBRID_W%C3%97B_E-Four_%286AA-ZWE215W-AWXSB%29_rear.jpg/1920px-Toyota_COROLLA_Touring_HYBRID_W%C3%97B_E-Four_%286AA-ZWE215W-AWXSB%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/48/Toyota_COROLLA_Touring_HYBRID_W%C3%97B_E-Four_%286AA-ZWE215W-AWXSB%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Toyota_COROLLA_TOURING_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg/1920px-Toyota_COROLLA_TOURING_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Toyota_COROLLA_TOURING_HYBRID_W%C3%97B_2WD_%286AA-ZWE211W-AWXSB%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Toyota_COROLLA_Touring_W%C3%97B_%283BA-ZRE212W-AWXSP%29_front.jpg/1920px-Toyota_COROLLA_Touring_W%C3%97B_%283BA-ZRE212W-AWXSP%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/54/Toyota_COROLLA_Touring_W%C3%97B_%283BA-ZRE212W-AWXSP%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Toyota_COROLLA_Touring_W%C3%97B_%283BA-ZRE212W-AWXSP%29_rear.jpg/1920px-Toyota_COROLLA_Touring_W%C3%97B_%283BA-ZRE212W-AWXSP%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/79/Toyota_COROLLA_Touring_W%C3%97B_%283BA-ZRE212W-AWXSP%29_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Toyota_COROLLA_Touring_W%C3%97B_%28rear%29.jpg/1920px-Toyota_COROLLA_Touring_W%C3%97B_%28rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Toyota_COROLLA_Touring_W%C3%97B_%28rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "2026年型トヨタカローラツーリング完全解禁！",
+  "hashtags": [
+    "#トヨタカローラツーリング",
+    "#CorollaTouring",
+    "#ToyotaCorollaTouring",
+    "#Toyota",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "Oleg Yunakov (Wikimedia Commons): CC BY-SA 4.0 ×3",
+    "Charles from Port Chester, New York (Wikimedia Commons): CC BY 2.0 ×3, CC0",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC0 ×8, CC BY-SA 4.0 ×24",
+    "Jakub Pietrasiak (Wikimedia Commons): CC BY-SA 4.0",
+    "TTTNIS (Wikimedia Commons): CC0 ×3",
+    "掬茶 (Wikimedia Commons): CC BY-SA 4.0",
+    "Mr.choppers (Wikimedia Commons): CC BY-SA 4.0",
+    "Alexander-93 (Wikimedia Commons): CC BY-SA 4.0 ×8",
+    "Alexander Migl (Wikimedia Commons): CC BY-SA 4.0 ×3",
+    "Bene Riobó (Wikimedia Commons): CC BY-SA 4.0 ×2",
+    "Rutger van der Maar (Wikimedia Commons): CC BY 2.0 ×2",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-S_IzwIhhE60/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "S_IzwIhhE60",
+  "youtube": {
+    "queueId": "S_IzwIhhE60",
+    "title": "2026年型トヨタカローラツーリング完全解禁！",
+    "tags": [
+      "トヨタカローラツーリング",
+      "CorollaTouring",
+      "ToyotaCorollaTouring",
+      "Toyota",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2026-12-31T09:00:00Z"
+  }
+}
