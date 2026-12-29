@@ -3640,12 +3640,21 @@
    "durationSec": 844,
    "status": "queued",
    "publishAt": "2027-12-01T09:00:00Z"
+  },
+  {
+   "id": "E-Y_EIFDNBU",
+   "order": 375,
+   "title": "【ついに全貌公開！】2027年新型トヨタiQオフロード！1200ccエンジン搭載、航続距離450km、価格わずか120万円！小さなシティカーが驚きのミニアドベンチャーマシンに大変身！",
+   "url": "https://www.youtube.com/watch?v=E-Y_EIFDNBU",
+   "durationSec": 678,
+   "status": "queued",
+   "publishAt": "2027-12-02T09:00:00Z"
   }
  ],
  "reference": {
   "url": "https://www.youtube.com/@DmAutoreviews-p9m",
   "name": "Dm Auto reviews . 78K views ",
-  "count": 374
+  "count": 375
  },
- "updated": "2026-12-28T22:50:11+00:00"
+ "updated": "2026-12-29T07:20:17+00:00"
 }
