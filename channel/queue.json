@@ -623,14 +623,16 @@
    "title": "ついに解禁！2026年型トヨタ カローラ ツーリング 完全レビュー｜誰も教えてくれなかった真実を暴露します",
    "url": "https://www.youtube.com/watch?v=S_IzwIhhE60",
    "durationSec": 806,
-   "status": "making",
+   "status": "made",
    "publishAt": "2026-12-31T09:00:00Z",
    "refPublished": null,
    "job": "yt-S_IzwIhhE60",
    "startedAt": "2026-12-29T20:15:34+00:00",
    "car": "Toyota Corolla Touring",
    "myTitle": "2026年型トヨタカローラツーリング完全解禁！",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-S_IzwIhhE60",
+   "madeAt": "2026-12-29T20:47:02.787466+00:00"
   },
   {
    "id": "_EAOg2c_tg0",
