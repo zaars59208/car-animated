@@ -3649,12 +3649,21 @@
    "durationSec": 678,
    "status": "queued",
    "publishAt": "2027-12-02T09:00:00Z"
+  },
+  {
+   "id": "-TVDQTTGms8",
+   "order": 376,
+   "title": "【ついに全貌公開！】2027年新型ホンダN360！価格わずか220万円、550ccエンジン搭載、車重わずか650kg、航続距離92km！懐かしいレトロデザインと最新テクノロジーが融合！",
+   "url": "https://www.youtube.com/watch?v=-TVDQTTGms8",
+   "durationSec": 672,
+   "status": "queued",
+   "publishAt": "2027-12-03T09:00:00Z"
   }
  ],
  "reference": {
   "url": "https://www.youtube.com/@DmAutoreviews-p9m",
   "name": "Dm Auto reviews . 78K views ",
-  "count": 375
+  "count": 376
  },
- "updated": "2026-12-29T07:20:17+00:00"
+ "updated": "2026-12-29T20:06:06+00:00"
 }
