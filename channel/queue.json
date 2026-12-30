@@ -640,8 +640,14 @@
    "title": "遂に公開！2026年ホンダ・フィット5 — 6年間の沈黙を破った衝撃の全貌",
    "url": "https://www.youtube.com/watch?v=_EAOg2c_tg0",
    "durationSec": 783,
-   "status": "queued",
-   "publishAt": "2027-01-01T09:00:00Z"
+   "status": "making",
+   "publishAt": "2027-01-01T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-_EAOg2c_tg0",
+   "startedAt": "2026-12-30T19:51:44+00:00",
+   "car": "Honda Fit",
+   "myTitle": "2026 Honda Fit: 新しい冒険の始まり!",
+   "note": ""
   },
   {
    "id": "E8_L6Z9YSJA",
@@ -3691,5 +3697,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 378
  },
- "updated": "2026-12-30T19:40:41+00:00"
+ "updated": "2026-12-30T19:51:44+00:00"
 }
