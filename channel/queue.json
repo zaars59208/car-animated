@@ -640,14 +640,16 @@
    "title": "遂に公開！2026年ホンダ・フィット5 — 6年間の沈黙を破った衝撃の全貌",
    "url": "https://www.youtube.com/watch?v=_EAOg2c_tg0",
    "durationSec": 783,
-   "status": "making",
+   "status": "made",
    "publishAt": "2027-01-01T09:00:00Z",
    "refPublished": null,
    "job": "yt-_EAOg2c_tg0",
    "startedAt": "2026-12-30T19:51:44+00:00",
    "car": "Honda Fit",
    "myTitle": "2026 Honda Fit: 新しい冒険の始まり!",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-_EAOg2c_tg0",
+   "madeAt": "2026-12-30T20:21:21.659396+00:00"
   },
   {
    "id": "E8_L6Z9YSJA",
