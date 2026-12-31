@@ -657,8 +657,14 @@
    "title": "ついに公開！新型スパーキーがミニ・アルファードに進化！これは反則だ！",
    "url": "https://www.youtube.com/watch?v=E8_L6Z9YSJA",
    "durationSec": 862,
-   "status": "queued",
-   "publishAt": "2027-01-02T09:00:00Z"
+   "status": "making",
+   "publishAt": "2027-01-02T09:00:00Z",
+   "refPublished": null,
+   "job": "yt-E8_L6Z9YSJA",
+   "startedAt": "2026-12-31T20:08:06+00:00",
+   "car": "Toyota Alphard",
+   "myTitle": "新型アルファード 新進化モデル解説！",
+   "note": ""
   },
   {
    "id": "HuXgwhWT0sQ",
@@ -3717,5 +3723,5 @@
   "name": "Dm Auto reviews . 78K views ",
   "count": 380
  },
- "updated": "2026-12-31T19:57:36+00:00"
+ "updated": "2026-12-31T20:08:06+00:00"
 }
