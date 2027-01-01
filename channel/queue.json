@@ -3718,12 +3718,21 @@
    "durationSec": 727,
    "status": "queued",
    "publishAt": "2027-12-07T09:00:00Z"
+  },
+  {
+   "id": "-5wM1s5780k",
+   "order": 381,
+   "title": "【ついに全貌公開！】トヨタ新型スマートインセクトEV！価格わずか16.5万円！？1000ccエンジン搭載、車重わずか550kg！自動ガルウィングドア＆エアコン完備、車検不要の未来型1人乗りミニカー！",
+   "url": "https://www.youtube.com/watch?v=-5wM1s5780k",
+   "durationSec": 646,
+   "status": "queued",
+   "publishAt": "2027-12-08T09:00:00Z"
   }
  ],
  "reference": {
   "url": "https://www.youtube.com/@DmAutoreviews-p9m",
   "name": "Dm Auto reviews . 78K views ",
-  "count": 380
+  "count": 381
  },
- "updated": "2026-12-31T20:08:06+00:00"
+ "updated": "2027-01-01T07:09:09+00:00"
 }
