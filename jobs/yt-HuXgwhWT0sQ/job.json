@@ -1,0 +1,698 @@
+{
+  "version": 1,
+  "title": "ダイハツ ハイゼット",
+  "tagline": "",
+  "vehicleType": "truck",
+  "mode": "long",
+  "stage": "render",
+  "pace": "fast",
+  "language": "ja",
+  "burnCaptions": true,
+  "alsoShort": false,
+  "thumbnailText": "ダイハツ ハイゼット",
+  "thumbnailBadge": "徹底解説",
+  "price": "",
+  "priceLabel": "",
+  "dealer": "",
+  "contact": "",
+  "cta": "チャンネル登録お願いします",
+  "specs": [],
+  "voice": {
+    "enabled": true,
+    "voice": "am_michael",
+    "edgeVoice": "ja-JP-KeitaNeural",
+    "speed": 1.08
+  },
+  "images": [
+    {
+      "file": "01.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "02.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "03.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "04.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "05.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "06.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "07.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "08.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "09.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "10.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "11.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "12.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "13.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "14.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "15.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "16.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "17.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "18.jpg",
+      "caption": "",
+      "category": "interior"
+    },
+    {
+      "file": "19.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "20.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "21.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "22.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "23.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "24.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "25.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "26.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "27.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "28.jpg",
+      "caption": "",
+      "category": "engine"
+    },
+    {
+      "file": "29.jpg",
+      "caption": "",
+      "category": "detail"
+    },
+    {
+      "file": "30.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "31.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "32.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "33.jpg",
+      "caption": "",
+      "category": "exterior"
+    },
+    {
+      "file": "34.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "35.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "36.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "37.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "38.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "39.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "40.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "41.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "42.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "43.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "44.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "45.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "46.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "47.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "48.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "49.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "50.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "51.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "52.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "53.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "54.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "55.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "56.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "57.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "58.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "59.jpg",
+      "caption": "",
+      "category": "auto"
+    },
+    {
+      "file": "60.jpg",
+      "caption": "",
+      "category": "auto"
+    }
+  ],
+  "remoteImages": [
+    {
+      "file": "01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Daihatsu_S40P_Hijet_Super_Deluxe_%2822100915092%29.jpg/1920px-Daihatsu_S40P_Hijet_Super_Deluxe_%2822100915092%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/34/Daihatsu_S40P_Hijet_Super_Deluxe_%2822100915092%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Daihatsu_Hijet_fire_truck_%28eighth_generation%29%2C_dashboard.jpg/1920px-Daihatsu_Hijet_fire_truck_%28eighth_generation%29%2C_dashboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/74/Daihatsu_Hijet_fire_truck_%28eighth_generation%29%2C_dashboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Daihatsu_Hijet_fire_truck_%28eighth_generation%29%2C_interior.jpg/1920px-Daihatsu_Hijet_fire_truck_%28eighth_generation%29%2C_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/67/Daihatsu_Hijet_fire_truck_%28eighth_generation%29%2C_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Daihatsu_Hijet_S200V_FL_Cargo_Blue.jpg/1920px-Daihatsu_Hijet_S200V_FL_Cargo_Blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/89/Daihatsu_Hijet_S200V_FL_Cargo_Blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Daihatsu_Hijet_Cargo_Cruise_%28S321V%29_in_Bright_Silver_Metallic%2C_front_left.jpg/1920px-Daihatsu_Hijet_Cargo_Cruise_%28S321V%29_in_Bright_Silver_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Daihatsu_Hijet_Cargo_Cruise_%28S321V%29_in_Bright_Silver_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Daihatsu_Hijet_Cargo_Deluxe_SA_III_2WD_in_Silver%2C_front_left.jpg/1920px-Daihatsu_Hijet_Cargo_Deluxe_SA_III_2WD_in_Silver%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Daihatsu_Hijet_Cargo_Deluxe_SA_III_2WD_in_Silver%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Daihatsu_Hi-Jet_and_3-wheelers.jpg/1920px-Daihatsu_Hi-Jet_and_3-wheelers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Daihatsu_Hi-Jet_and_3-wheelers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Hijet_Cargo_front.JPG/1920px-Hijet_Cargo_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/42/Hijet_Cargo_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hijet_Cargo_rear.JPG/1920px-Hijet_Cargo_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Hijet_Cargo_rear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Daihatsu_3BD-S500P_Hijet_Truck_Jumbo_Extra_%28AERO_OVER_K-TRIDER_RED%29_%28Ent_No.22002%29_%2824021012524%29.jpg/1920px-Daihatsu_3BD-S500P_Hijet_Truck_Jumbo_Extra_%28AERO_OVER_K-TRIDER_RED%29_%28Ent_No.22002%29_%2824021012524%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Daihatsu_3BD-S500P_Hijet_Truck_Jumbo_Extra_%28AERO_OVER_K-TRIDER_RED%29_%28Ent_No.22002%29_%2824021012524%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Daihatsu_3BD-S500P_Hijet_Truck_Extra_%28REIZ_%E3%83%8F%E3%82%A4%E3%82%BC%E3%83%83%E3%83%88%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%29_%28Ent_No.21802%29_%2824021012423%29.jpg/1920px-Daihatsu_3BD-S500P_Hijet_Truck_Extra_%28REIZ_%E3%83%8F%E3%82%A4%E3%82%BC%E3%83%83%E3%83%88%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%29_%28Ent_No.21802%29_%2824021012423%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/25/Daihatsu_3BD-S500P_Hijet_Truck_Extra_%28REIZ_%E3%83%8F%E3%82%A4%E3%82%BC%E3%83%83%E3%83%88%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%29_%28Ent_No.21802%29_%2824021012423%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Daihatsu_3BD-S500P_Hijet_Truck_Extra_%28REIZ_%E3%83%8F%E3%82%A4%E3%82%BC%E3%83%83%E3%83%88%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%29_%28Ent_No.21802%29_%2824021012441%29.jpg/1920px-Daihatsu_3BD-S500P_Hijet_Truck_Extra_%28REIZ_%E3%83%8F%E3%82%A4%E3%82%BC%E3%83%83%E3%83%88%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%29_%28Ent_No.21802%29_%2824021012441%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Daihatsu_3BD-S500P_Hijet_Truck_Extra_%28REIZ_%E3%83%8F%E3%82%A4%E3%82%BC%E3%83%83%E3%83%88%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%29_%28Ent_No.21802%29_%2824021012441%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "13.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Daihatsu_3BD-S500P_Hijet_Truck_Jumbo_Standard_%28AGETRA_CRUISER%29_%28Ent_No.12601%29_%2824021011585%29.jpg/1920px-Daihatsu_3BD-S500P_Hijet_Truck_Jumbo_Standard_%28AGETRA_CRUISER%29_%28Ent_No.12601%29_%2824021011585%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/24/Daihatsu_3BD-S500P_Hijet_Truck_Jumbo_Standard_%28AGETRA_CRUISER%29_%28Ent_No.12601%29_%2824021011585%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "14.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Auto_Daihatsu_Hijet_Arzamas_Sobornaya_Square_%D0%A1418%D0%9E%D0%9A152_2026-08_1787324531.jpg/1920px-Auto_Daihatsu_Hijet_Arzamas_Sobornaya_Square_%D0%A1418%D0%9E%D0%9A152_2026-08_1787324531.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Auto_Daihatsu_Hijet_Arzamas_Sobornaya_Square_%D0%A1418%D0%9E%D0%9A152_2026-08_1787324531.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Daihatsu_Hijet_Cargo_Deluxe_%22SA_III%22_%2718_%282%29.png/1920px-Daihatsu_Hijet_Cargo_Deluxe_%22SA_III%22_%2718_%282%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Daihatsu_Hijet_Cargo_Deluxe_%22SA_III%22_%2718_%282%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Daihatsu_Hijet_Cargo_Deluxe_%22SA_III%22_%2718_%281%29.png/1920px-Daihatsu_Hijet_Cargo_Deluxe_%22SA_III%22_%2718_%281%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Daihatsu_Hijet_Cargo_Deluxe_%22SA_III%22_%2718_%281%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Moscow%2C_Daihatsu_Hijet_Cargo_%2810th_gen%29_Oct_2026_01.jpg/1920px-Moscow%2C_Daihatsu_Hijet_Cargo_%2810th_gen%29_Oct_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/91/Moscow%2C_Daihatsu_Hijet_Cargo_%2810th_gen%29_Oct_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "18.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Moscow%2C_Daihatsu_Hijet_Cargo_%2810th_gen%29_Oct_2026_02.jpg/1920px-Moscow%2C_Daihatsu_Hijet_Cargo_%2810th_gen%29_Oct_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Moscow%2C_Daihatsu_Hijet_Cargo_%2810th_gen%29_Oct_2026_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "19.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Daihatsu_Hijet_pickup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Daihatsu_Hijet_pickup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "20.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Daihatsu_Hijet_1011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Daihatsu_Hijet_1011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "21.jpg",
+      "url": "https://live.staticflickr.com/3182/3097684170_09c3347cbf_b.jpg",
+      "fallback": "https://live.staticflickr.com/3182/3097684170_09c3347cbf_b.jpg"
+    },
+    {
+      "file": "22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/1985-1986_Daihatsu_Hijet_%28S76%29_600_4WD_cab_chassis_%2822226394241%29.jpg/1920px-1985-1986_Daihatsu_Hijet_%28S76%29_600_4WD_cab_chassis_%2822226394241%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/0b/1985-1986_Daihatsu_Hijet_%28S76%29_600_4WD_cab_chassis_%2822226394241%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Osaka_Auto_Messe_2022_%28109%29_-_Daihatsu_HI-JET_LITE-VAN_%28S35V%29.jpg/1920px-Osaka_Auto_Messe_2022_%28109%29_-_Daihatsu_HI-JET_LITE-VAN_%28S35V%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Osaka_Auto_Messe_2022_%28109%29_-_Daihatsu_HI-JET_LITE-VAN_%28S35V%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Osaka_Auto_Messe_2022_%28110%29_-_Daihatsu_HI-JET_LITE-VAN_%28S35V%29.jpg/1920px-Osaka_Auto_Messe_2022_%28110%29_-_Daihatsu_HI-JET_LITE-VAN_%28S35V%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Osaka_Auto_Messe_2022_%28110%29_-_Daihatsu_HI-JET_LITE-VAN_%28S35V%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Osaka_Auto_Messe_2022_%28111%29_-_Daihatsu_HI-JET_LITE-VAN_%28S35V%29.jpg/1920px-Osaka_Auto_Messe_2022_%28111%29_-_Daihatsu_HI-JET_LITE-VAN_%28S35V%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Osaka_Auto_Messe_2022_%28111%29_-_Daihatsu_HI-JET_LITE-VAN_%28S35V%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/1977-78_Hijet_55_Wide_truck.jpg/1920px-1977-78_Hijet_55_Wide_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ad/1977-78_Hijet_55_Wide_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "27.jpg",
+      "url": "https://live.staticflickr.com/65535/48345109356_48320c0c56_b.jpg",
+      "fallback": "https://live.staticflickr.com/65535/48345109356_48320c0c56_b.jpg"
+    },
+    {
+      "file": "28.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%83%A6%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%EF%BC%A0%E8%B5%A4%E4%BF%A1%E5%8F%B7_%282059191355%29.jpg/1920px-%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%83%A6%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%EF%BC%A0%E8%B5%A4%E4%BF%A1%E5%8F%B7_%282059191355%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e4/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%83%A6%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%EF%BC%A0%E8%B5%A4%E4%BF%A1%E5%8F%B7_%282059191355%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Showa_era_street_scene.jpg/1920px-Showa_era_street_scene.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Showa_era_street_scene.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Daihatsu_Hijet_fire_truck_%28eighth_generation%29%2C_front_left.jpg/1920px-Daihatsu_Hijet_fire_truck_%28eighth_generation%29%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/83/Daihatsu_Hijet_fire_truck_%28eighth_generation%29%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/2026_Tokyo_Auto_Salon_Daihatsu_Hijet_S500P_Dump_truck_Dai-hatsumei_%28forward%29.jpg/1920px-2026_Tokyo_Auto_Salon_Daihatsu_Hijet_S500P_Dump_truck_Dai-hatsumei_%28forward%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ad/2026_Tokyo_Auto_Salon_Daihatsu_Hijet_S500P_Dump_truck_Dai-hatsumei_%28forward%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "32.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Rear_view_of_a_Daihatsu_Hijet_VII_in_Ostuni%2C_Italy.jpg/1920px-Rear_view_of_a_Daihatsu_Hijet_VII_in_Ostuni%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/86/Rear_view_of_a_Daihatsu_Hijet_VII_in_Ostuni%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "33.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Daihatsu_Hijet_Truck_Standard_%28S500P%29_in_Bright_Silver_Metallic%2C_front_left.jpg/1920px-Daihatsu_Hijet_Truck_Standard_%28S500P%29_in_Bright_Silver_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Daihatsu_Hijet_Truck_Standard_%28S500P%29_in_Bright_Silver_Metallic%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "34.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hijet_Mk7_in_2024.jpg/1920px-Hijet_Mk7_in_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/8/88/Hijet_Mk7_in_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "35.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Daihatsu_S38P_Hijet_%28No.097%29_%2824042109421%29.jpg/1920px-Daihatsu_S38P_Hijet_%28No.097%29_%2824042109421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/60/Daihatsu_S38P_Hijet_%28No.097%29_%2824042109421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Daihatsu_S38P_Hijet_%28No.097%29_%2824042109423%29.jpg/1920px-Daihatsu_S38P_Hijet_%28No.097%29_%2824042109423%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/97/Daihatsu_S38P_Hijet_%28No.097%29_%2824042109423%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Daihatsu_L35_Hijet_%2823110313581%29.jpg/1920px-Daihatsu_L35_Hijet_%2823110313581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Daihatsu_L35_Hijet_%2823110313581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "38.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Daihatsu_L35_Hijet_%2823110313582%29.jpg/1920px-Daihatsu_L35_Hijet_%2823110313582%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Daihatsu_L35_Hijet_%2823110313582%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Daihatsu_S40P_Hijet_Super_Deluxe_%2822100915093%29.jpg/1920px-Daihatsu_S40P_Hijet_Super_Deluxe_%2822100915093%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/73/Daihatsu_S40P_Hijet_Super_Deluxe_%2822100915093%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "40.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Daihatsu_S40P_Hijet_Super_Deluxe_%2822100915094%29.jpg/1920px-Daihatsu_S40P_Hijet_Super_Deluxe_%2822100915094%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Daihatsu_S40P_Hijet_Super_Deluxe_%2822100915094%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "41.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Daihatsu_Hijet_sold_from_Ryukyu_Daihatsu_Motor_Sales_20191109.jpg/1920px-Daihatsu_Hijet_sold_from_Ryukyu_Daihatsu_Motor_Sales_20191109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/13/Daihatsu_Hijet_sold_from_Ryukyu_Daihatsu_Motor_Sales_20191109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "42.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Daihatsu_1000_Hijet_Dealer_plate_%2828349874987%29.jpg/1920px-Daihatsu_1000_Hijet_Dealer_plate_%2828349874987%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Daihatsu_1000_Hijet_Dealer_plate_%2828349874987%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "43.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Daihatsu_1000_Hijet_Dealer_plate_%2843219732091%29.jpg/1920px-Daihatsu_1000_Hijet_Dealer_plate_%2843219732091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/35/Daihatsu_1000_Hijet_Dealer_plate_%2843219732091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Daihatsu_Hijet_%2816019389762%29.jpg/1920px-Daihatsu_Hijet_%2816019389762%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Daihatsu_Hijet_%2816019389762%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Daihatsu_Hijet_2026_at_Shin-Osaka_Station1.jpg/1920px-Daihatsu_Hijet_2026_at_Shin-Osaka_Station1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Daihatsu_Hijet_2026_at_Shin-Osaka_Station1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "46.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Daihatsu_Hijet_2026_at_Shin-Osaka_Station2.jpg/1920px-Daihatsu_Hijet_2026_at_Shin-Osaka_Station2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/23/Daihatsu_Hijet_2026_at_Shin-Osaka_Station2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Daihatsu_Hijet_-_54133656492.jpg/1920px-Daihatsu_Hijet_-_54133656492.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Daihatsu_Hijet_-_54133656492.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "48.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Daihatsu_Hijet_Van_%287th_generation%29_in_Switzerland.jpg/1920px-Daihatsu_Hijet_Van_%287th_generation%29_in_Switzerland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/1/15/Daihatsu_Hijet_Van_%287th_generation%29_in_Switzerland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "49.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Daihatsu_Hijet_%2840911131242%29.jpg/1920px-Daihatsu_Hijet_%2840911131242%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/2/25/Daihatsu_Hijet_%2840911131242%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Daihatsu_Hijet_%286138667548%29.jpg/1920px-Daihatsu_Hijet_%286138667548%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Daihatsu_Hijet_%286138667548%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "51.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Daihatsu_Hijet_%286138668730%29.jpg/1920px-Daihatsu_Hijet_%286138668730%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Daihatsu_Hijet_%286138668730%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Daihatsu_Hijet_%285141229385%29.jpg/1920px-Daihatsu_Hijet_%285141229385%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Daihatsu_Hijet_%285141229385%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "53.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Daihatsu_HiJet_%284500946659%29.jpg/1920px-Daihatsu_HiJet_%284500946659%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Daihatsu_HiJet_%284500946659%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "54.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Daihatsu_HiJet_%284501581442%29.jpg/1920px-Daihatsu_HiJet_%284501581442%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/3/39/Daihatsu_HiJet_%284501581442%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "55.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Daihatsu_Hijet_4WD_%283989469541%29.jpg/1920px-Daihatsu_Hijet_4WD_%283989469541%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/9/98/Daihatsu_Hijet_4WD_%283989469541%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "56.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Daihatsu_Hijet_1000_Van_%2840964448172%29.jpg/1920px-Daihatsu_Hijet_1000_Van_%2840964448172%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/0/02/Daihatsu_Hijet_1000_Van_%2840964448172%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Daihatsu_Hijet_9th_gen_1.png/1920px-Daihatsu_Hijet_9th_gen_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Daihatsu_Hijet_9th_gen_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "58.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Hijet_Indonesian_Custom_Show_2023.jpg/1920px-Hijet_Indonesian_Custom_Show_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Hijet_Indonesian_Custom_Show_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "59.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Daihatsu_Hijet_Jumbo_SA_IIIt_%2721_%282%29.jpg/1920px-Daihatsu_Hijet_Jumbo_SA_IIIt_%2721_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/7/73/Daihatsu_Hijet_Jumbo_SA_IIIt_%2721_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "file": "60.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Daihatsu_Hijet_Jumbo_SA_IIIt_%2721_%281%29.jpg/1920px-Daihatsu_Hijet_Jumbo_SA_IIIt_%2721_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fallback": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Daihatsu_Hijet_Jumbo_SA_IIIt_%2721_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "heroIndex": 0,
+  "facts": {},
+  "pros": "",
+  "cons": "",
+  "descriptionTitle": "2026 Daihatsu Hoidesu Truck 全面解説",
+  "hashtags": [
+    "#ダイハツハイゼット",
+    "#Hijet",
+    "#DaihatsuHijet",
+    "#Daihatsu",
+    "#新型車",
+    "#車レビュー",
+    "#自動車"
+  ],
+  "credits": [
+    "先従隗始 (Wikimedia Commons): CC0 ×11",
+    "Mr.choppers (Wikimedia Commons): CC BY-SA 4.0 ×3, CC BY-SA 3.0 ×4",
+    "Ethan Llamas (Wikimedia Commons): CC BY-SA 4.0",
+    "MikaPr65 (Wikimedia Commons): CC BY-SA 4.0",
+    "Tommi Nummelin (Wikimedia Commons): CC BY-SA 3.0 ×2",
+    "Artyom Svetlov (Wikimedia Commons): CC BY 4.0",
+    "Oq10pass (Wikimedia Commons): CC0 ×4",
+    "Retired electrician (Wikimedia Commons): CC0 ×2",
+    "No machine-readable author provided. Dbenbenn assumed (based (Wikimedia Commons): CC BY-SA 3.0",
+    "天然ガス (Wikimedia Commons): CC BY-SA 4.0",
+    "SqueakyMarmot (Flickr): CC BY-SA 2.0",
+    "Jeremy from Sydney, Australia (Wikimedia Commons): CC BY 2.0",
+    "Tokumeigakarinoaoshima (Wikimedia Commons): CC BY-SA 4.0 ×3",
+    "andreboeni (Flickr): CC BY 2.0",
+    "ketou-daisuki from Kyoto, japansko (Wikimedia Commons): CC BY-SA 2.0",
+    "Yasuhiko Ito from Sendai, Japan (Wikimedia Commons): CC BY 2.0",
+    "Comyu (Wikimedia Commons): CC0",
+    "2538O (Wikimedia Commons): CC0",
+    "Hd207 (Wikimedia Commons): CC0",
+    "Solomon203 (Wikimedia Commons): CC BY-SA 4.0",
+    "Guillaume Vachey from Chalon sur Saone, France (Wikimedia Commons): CC0 ×3",
+    "Dennis Elzinga (Wikimedia Commons): CC BY 2.0 ×2",
+    "Mr.ちゅらさん (Wikimedia Commons): CC BY-SA 3.0 ×2",
+    "crash71100 (Wikimedia Commons): CC0",
+    "JoachimKohler-HB (Wikimedia Commons): CC BY-SA 4.0",
+    "dave_7 from Lethbridge, Canada (Wikimedia Commons): CC BY 2.0 ×6",
+    "Kalmarle (Wikimedia Commons): CC BY-SA 4.0",
+    "Candramawa99 (Wikimedia Commons): CC BY 4.0",
+    "全写真クレジット: https://github.com/zaars59208/car-animated/blob/main/jobs/yt-HuXgwhWT0sQ/credits.txt"
+  ],
+  "decor": {
+    "frame": true,
+    "stickers": true,
+    "stickerEvery": 60,
+    "maxStickers": 1
+  },
+  "transitionSfx": 0.35,
+  "sourceVideo": "HuXgwhWT0sQ",
+  "youtube": {
+    "queueId": "HuXgwhWT0sQ",
+    "title": "2026 Daihatsu Hoidesu Truck 全面解説",
+    "tags": [
+      "ダイハツハイゼット",
+      "Hijet",
+      "DaihatsuHijet",
+      "Daihatsu",
+      "新型車",
+      "車レビュー",
+      "自動車"
+    ],
+    "categoryId": "2",
+    "publishAt": "2027-01-03T09:00:00Z"
+  }
+}
