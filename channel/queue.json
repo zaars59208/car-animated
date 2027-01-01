@@ -674,14 +674,16 @@
    "title": "ついに公開！2026年最新ダイハツ・ハイゼットトラック完全解説｜60年の進化がここに集結",
    "url": "https://www.youtube.com/watch?v=HuXgwhWT0sQ",
    "durationSec": 693,
-   "status": "making",
+   "status": "made",
    "publishAt": "2027-01-03T09:00:00Z",
    "refPublished": null,
    "job": "yt-HuXgwhWT0sQ",
    "startedAt": "2027-01-01T20:10:04+00:00",
    "car": "Daihatsu Hijet",
    "myTitle": "2026 Daihatsu Hoidesu Truck 全面解説",
-   "note": ""
+   "note": "",
+   "release": "https://github.com/zaars59208/car-animated/releases/tag/video-yt-HuXgwhWT0sQ",
+   "madeAt": "2027-01-01T20:37:10.063602+00:00"
   },
   {
    "id": "vgirrCuoWXI",
