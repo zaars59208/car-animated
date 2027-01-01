@@ -3727,12 +3727,21 @@
    "durationSec": 646,
    "status": "queued",
    "publishAt": "2027-12-08T09:00:00Z"
+  },
+  {
+   "id": "9GIxS1rRWYw",
+   "order": 382,
+   "title": "【ついに全貌公開！】スズキ新型1人乗りミニカー！価格わずか22.8万円！？航続距離580km、車重わずか550kg！未来的なガルウィングドア搭載＆車検不要！",
+   "url": "https://www.youtube.com/watch?v=9GIxS1rRWYw",
+   "durationSec": 727,
+   "status": "queued",
+   "publishAt": "2027-12-09T09:00:00Z"
   }
  ],
  "reference": {
   "url": "https://www.youtube.com/@DmAutoreviews-p9m",
   "name": "Dm Auto reviews . 78K views ",
-  "count": 381
+  "count": 382
  },
- "updated": "2027-01-01T07:09:09+00:00"
+ "updated": "2027-01-01T19:58:28+00:00"
 }
